@@ -2,6 +2,8 @@
 
 # Histórico do acervo
 
+Em dezembro de 2026, a página inicial ganhou um índice bilíngue por área. Os estudos BSL e BSA continuam em uma seção própria; esta atualização não publicou novos experimentos nem medições.
+
 Capa e navegação revisadas em dezembro de 2026. O guia e os três relatórios ganharam versões em português; código, medições e metadados de citação não mudaram.
 
 Em dezembro de 2026, o repositório público passou de `bsl-v2-research` para `Neckermen-Research`. Os scripts agora ficam em [compression/](compression/). O conteúdo do README original está no [estudo BSL2](compression/BSL2_RESEARCH.pt-BR.md).

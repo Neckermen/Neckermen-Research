@@ -1,18 +1,16 @@
-[Neckermen Research](README.md) / **Community** · [Português](CONTRIBUTING.pt-BR.md)
+[Archive](README.md) · [Português](CONTRIBUTING.pt-BR.md)
 
-# Reproduce a study
+# Contribute to the archive
 
-Use [Discussions](https://github.com/Neckermen/Neckermen-Research/discussions) for questions, interpretations and independent measurements. Open an [issue](https://github.com/Neckermen/Neckermen-Research/issues/new) for a reproducible bug.
+Use [Discussions](https://github.com/Neckermen/Neckermen-Research/discussions) for questions, ideas, replications, and negative results. Open an [issue](https://github.com/Neckermen/Neckermen-Research/issues/new) for a reproducible bug in the public archive.
 
-## What to include
+## Reporting an experiment
 
-- Study name, commit and exact command.
-- Operating system, processor, Python, NumPy and library versions.
-- Input type, length and SHA-256. A public source or a small synthetic example helps.
-- Encoded size including headers, baseline settings and byte comparison outcome.
-- For timings, report repetitions and whether file I/O was included.
+1. Name the study and link to the exact commit. State the question or claim you tested.
+2. Describe the environment, inputs, and steps or commands. Link public inputs or provide a small synthetic example.
+3. Report the result, what you compared it with, and where it stopped holding. For timings, state how many repetitions you ran and whether file I/O was counted.
+4. Separate what you measured from your interpretation. A result that contradicts the original is useful too.
 
-A negative result is useful. Include cases where the original file was smaller or another method won. Remove personal paths, credentials and private data before posting.
+Each new study should stand on its own: a question, a method, evidence, limitations, and references or credits. Write only what the evidence supports, and remove credentials, personal paths, private data, and unpublished material before submitting.
 
-
-[First experiment](guides/README.md)
+[Example: reproduce a compression study](guides/README.md)

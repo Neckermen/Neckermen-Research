@@ -1,32 +1,31 @@
-![Neckermen Research archive](assets/research-en.svg)
+![Neckermen Research: a map of independent research](assets/research-en.svg)
 
-[English](README.md) · [Português](README.pt-BR.md) · [Reproduce](guides/README.md) · [Discussions](https://github.com/Neckermen/Neckermen-Research/discussions) · [Cite](AUTHORS.md)
+**English** · [Português](README.pt-BR.md) · [Discussions](https://github.com/Neckermen/Neckermen-Research/discussions) · [How to cite](AUTHORS.md)
 
 # Neckermen Research
 
-## Can a different representation make the same data smaller?
+An independent public archive for mathematics, algorithms, and computer science. Find a study, inspect the evidence, and pick up where it left off.
 
-This collection follows one question from raw bytes to audio samples. Every experiment has the same constraint. **The decoder must recover every original byte**, including the WAV metadata.
+## Browse by field
 
-### 01 · Compression studies
+| Field | What's in the archive |
+| :--- | :--- |
+| **Mathematics** | No public entries yet |
+| **Algorithms & data structures** | No public entries yet |
+| **Statistics** | No public entries yet |
+| **Distributed systems** | No public entries yet |
+| **Artificial intelligence** | No public entries yet |
+| **Data compression** | [Published studies: BSL and BSA](compression/) |
 
-| Study | Question | Evidence |
-| :--- | :--- | :--- |
-| [**BSL2** · Block transforms](compression/BSL2_RESEARCH.md) | Which of 24 reversible transforms helps Zstandard on a given block? | [8 files](compression/results.json) |
-| [**BSL3** · Streaming](compression/BSL3_RESEARCH.md) | Can a small sample guide compression across larger blocks? | [11 files + 2 controls](compression/BSL3_RESEARCH.md#benchmarks) |
-| [**BSA2** · Audio channels](compression/AUDIO_RESEARCH.md) | How much can nearby samples and channels predict? | [Predictor](compression/bsl_audio.py) |
-| [**BSA3** · Periodic audio](compression/AUDIO_RESEARCH.md) | What changes when the predictor looks further back? | [6 WAV files](compression/audio_study_results.json) |
+The index grows as new work is selected for publication. A field with no public entries is not an announcement of results.
 
-### 02 · What the results show
+## Use the archive
 
-Across six PCM16 WAV files, BSA3 saved **135,456 bytes** over BSA2. FLAC still produced the smallest file in every comparison. The samples were reused during development, so the next useful test is a fresh set of recordings.
+| If you want to… | Start here |
+| :--- | :--- |
+| Check a claim | Open the study for its question, method, evidence, and limitations. |
+| Reproduce a result | Follow the study's own instructions. The [first published guide](guides/README.md) covers the BSL and BSA collection. |
+| Share a replication, a question, or a negative result | Use [Discussions](https://github.com/Neckermen/Neckermen-Research/discussions) and the [contribution guide](CONTRIBUTING.md). |
+| Credit the work | See [authorship and citation](AUTHORS.md); include the study and exact commit in your reference. |
 
-[View the comparison](compression/README.md#pcm16-audio)　·　[Run a first experiment](guides/README.md)　·　[Share a replication](CONTRIBUTING.md)
-
----
-
-Maintained by [@Neckermen](https://github.com/Neckermen) · [Credits and citation](AUTHORS.md) · [Archive history](CHANGELOG.md)
-
-**Coming from bsl-v2-research?** Run the original commands from [compression/](compression/). The [original layout](https://github.com/Neckermen/Neckermen-Research/tree/0aa6a7090c2bb538d9db67bb66f57db4f0b0a875) remains available.
-
-[View the original animated cover](assets/cover.svg)
+[Archive history](CHANGELOG.md) · Maintained by [@Neckermen](https://github.com/Neckermen)

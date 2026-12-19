@@ -1,5 +1,9 @@
 [Neckermen Research](README.md) / **Archive history** · [Português](CHANGELOG.pt-BR.md)
 
+## December 2026 · Multidisciplinary index
+
+The home page now leads with a bilingual subject index. The BSL and BSA work remains in its own section; no new experiments or measurements were published in this update.
+
 ## December 2026 · Bilingual archive
 
 Refreshed the cover and navigation; added Portuguese versions of the guides and all three reports. Code, published measurements, and citation metadata are unchanged.

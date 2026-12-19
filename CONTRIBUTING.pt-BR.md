@@ -1,14 +1,16 @@
-[Início](README.pt-BR.md) · [English](CONTRIBUTING.md)
+[Acervo](README.pt-BR.md) · [English](CONTRIBUTING.md)
 
-# Como contribuir
+# Contribua com o acervo
 
-Use o [fórum](https://github.com/Neckermen/Neckermen-Research/discussions) para perguntas, interpretações e medições independentes. Para relatar uma falha reproduzível, abra uma [issue](https://github.com/Neckermen/Neckermen-Research/issues/new).
+Use o [fórum](https://github.com/Neckermen/Neckermen-Research/discussions) para dúvidas, ideias, reproduções e resultados negativos. Abra uma [issue](https://github.com/Neckermen/Neckermen-Research/issues/new) para registrar um erro reproduzível no acervo público.
 
-- Informe estudo, commit, comando, sistema operacional, processador e versões das dependências.
-- Registre tipo, tamanho e SHA-256 da entrada. Prefira uma fonte pública ou um exemplo sintético pequeno.
-- Informe o tamanho total da saída, os parâmetros da comparação e se os bytes foram restaurados corretamente.
-- Para medições de tempo, indique quantas vezes repetiu e se incluiu leitura e escrita no disco.
+## Como relatar um experimento
 
-Resultados negativos são úteis. Mostre também os casos em que outro método venceu. Remova dados privados, caminhos pessoais e credenciais antes de publicar.
+1. Dê o nome do estudo e inclua um link para o commit exato. Diga qual pergunta ou conclusão você testou.
+2. Descreva o ambiente, as entradas e os passos ou comandos. Aponte para entradas públicas ou forneça um exemplo sintético pequeno.
+3. Mostre o resultado, com o que você comparou e em quais condições ele deixou de valer. Se mediu tempo, diga quantas vezes repetiu o teste e se contou leitura e gravação de arquivos.
+4. Separe o que você mediu da sua interpretação. Um resultado que contraria o original também é útil.
 
-[Reproduza o primeiro experimento](guides/README.pt-BR.md)
+Cada novo estudo deve permitir que o leitor entenda a pergunta, o método, as evidências, as limitações e os créditos ou referências. Afirme só o que as evidências sustentam e retire senhas, caminhos pessoais, dados privados e material não publicado antes de enviar.
+
+[Exemplo: reproduzir um estudo de compactação](guides/README.pt-BR.md)
