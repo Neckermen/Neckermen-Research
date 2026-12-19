@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this archive and include the study name and exact commit you used."
+title: "Neckermen Research"
+type: software
+authors:
+  - name: Neckermen
+    website: "https://github.com/Neckermen"
+repository-code: "https://github.com/Neckermen/Neckermen-Research"
+keywords:
+  - lossless compression
+  - audio prediction
+  - reproducibility
