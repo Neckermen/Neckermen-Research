@@ -1,3 +1,5 @@
+[Compression index](README.md) · [Português](BSL3_RESEARCH.pt-BR.md)
+
 # BSL3 — multiscale streaming experiment
 
 BSL3 is a separate experimental format. BSL2, BSA2 and BSA3 are unchanged.
@@ -34,7 +36,8 @@ Eight unit tests passed, covering transform inversion, boundaries, wraparound, p
 
 ## Reproduction
 
-Install the existing BSL2 dependencies (NumPy and libzstd). Run:
+Install the existing BSL2 dependencies (NumPy and libzstd). Run the commands below from `compression/`:
+
     python -m unittest test_bsl3 -v
     python bsl3.py encode input.bin output.bsl3
     python bsl3.py decode output.bsl3 restored.bin

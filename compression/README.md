@@ -1,4 +1,4 @@
-[Neckermen Research](../README.md) / **Lossless compression**　·　[Guia em português](../guides/README.md#português)
+[Neckermen Research](../README.md) / **Lossless compression** · [Português](README.pt-BR.md)
 
 # Two ways to expose a pattern
 

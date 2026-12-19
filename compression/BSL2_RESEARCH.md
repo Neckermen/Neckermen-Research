@@ -1,3 +1,5 @@
+[Compression index](README.md) · [Português](BSL2_RESEARCH.pt-BR.md)
+
 # BSL v2 — Adaptive Bit Relationship Research
 
 **Exploratory research note and reproducibility prototype · December 2026**
@@ -61,7 +63,7 @@ Two additional WAV assets from Gradio were tested separately using the same unch
 
 ## Reproduce
 
-Requires Python 3, NumPy and a system `libzstd` shared library (for example, `libzstd1` on Debian/Ubuntu). Linux is the reference platform. On Windows, a compatible Zstandard DLL must be discoverable; WSL is recommended for reproduction.
+Requires Python 3, NumPy and a system `libzstd` shared library (for example, `libzstd1` on Debian/Ubuntu). Run the commands below from `compression/`. Linux is the reference platform. On Windows, a compatible Zstandard DLL must be discoverable; WSL is recommended for reproduction.
 
 ```bash
 python -m pip install -r requirements.txt

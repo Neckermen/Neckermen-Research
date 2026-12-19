@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 254" role="img" aria-labelledby="t d"><title id="t">Neckermen Research</title><desc id="d">Audio signals and data blocks on a blue grid.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#0a1221"/><stop offset="1" stop-color="#142f45"/></linearGradient><linearGradient id="signal"><stop stop-color="#98a9ff"/><stop offset="1" stop-color="#61efce"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8ac3df" stroke-opacity=".16"/></pattern></defs>
+<rect x="1" y="1" width="958" height="252" rx="18" fill="url(#bg)" stroke="#28445c"/>
+<rect x="592" y="19" width="345" height="215" rx="10" fill="url(#grid)"/>
+<path d="M597 126h331M762 32v187" stroke="#537189" opacity=".65"/>
+<path d="M597 126l19-10 18 28 20-43 19 28 17-40 20 70 18-99 20 121 19-102 19 53 17-27 19 32 19-50 18 37 18-14 20 8 20-5" fill="none" stroke="url(#signal)" stroke-width="3" stroke-linejoin="round"/>
+<path d="M602 190h45m7 0h25m7 0h40m7 0h16m7 0h29m7 0h38m7 0h17m7 0h66" stroke="#74bce0" opacity=".55" stroke-width="4"/>
+<text x="36" y="62" fill="#65e6c7" font-size="18" letter-spacing="3" font-family="monospace">RESEARCH ARCHIVE</text>
+<text x="33" y="127" fill="#f2f7ff" font-size="49" font-weight="700" font-family="system-ui, sans-serif">Neckermen Research</text>
+<text x="36" y="169" fill="#bdcbe0" font-size="22" font-family="system-ui, sans-serif">Lossless compression and audio prediction</text>
+<path d="M36 203h112" stroke="#65e6c7" stroke-width="2"/>
+</svg>

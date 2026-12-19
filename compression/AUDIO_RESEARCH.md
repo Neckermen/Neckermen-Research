@@ -1,3 +1,5 @@
+[Compression index](README.md) · [Português](AUDIO_RESEARCH.pt-BR.md)
+
 # Audio research: experiments 003–004
 
 This independent research branch extends BSL v2 to reversible PCM16 WAV compression. The general-purpose prototype remains unchanged. BSA2 and BSA3 are experimental formats, not production codecs.
@@ -28,7 +30,7 @@ BSA3 is 30.43% smaller than BSL v2 and 10.03% smaller than BSA2 in aggregate, bu
 
 ## Reproduction
 
-Install the root requirements and libzstd. From the repository root:
+Install the [dependencies](../guides/README.md) and run these commands from `compression/`:
 
     python bsl_audio.py encode input.wav out.bsa2
     python bsl_audio.py decode out.bsa2 restored.wav

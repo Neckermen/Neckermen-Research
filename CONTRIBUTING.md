@@ -1,4 +1,4 @@
-[Neckermen Research](README.md) / **Community**
+[Neckermen Research](README.md) / **Community** · [Português](CONTRIBUTING.pt-BR.md)
 
 # Reproduce a study
 
@@ -14,12 +14,5 @@ Use [Discussions](https://github.com/Neckermen/Neckermen-Research/discussions) f
 
 A negative result is useful. Include cases where the original file was smaller or another method won. Remove personal paths, credentials and private data before posting.
 
-## Como participar
 
-Use o [fórum](https://github.com/Neckermen/Neckermen-Research/discussions) para perguntas e resultados independentes. Para relatar uma falha, abra uma [issue](https://github.com/Neckermen/Neckermen-Research/issues/new).
-
-Informe o estudo, o commit, o comando e as versões do ambiente. Registre tamanho e SHA-256 da entrada, tamanho total da saída, método de comparação e resultado da verificação byte a byte. Se medir tempo, indique quantas vezes repetiu e se incluiu a leitura e a escrita em disco.
-
-Resultados negativos também ajudam. Remova caminhos pessoais, credenciais e dados privados. Prefira um exemplo sintético ou uma fonte pública.
-
-[First experiment / Primeiro teste](guides/README.md)
+[First experiment](guides/README.md)

@@ -1,0 +1,19 @@
+[Início](README.pt-BR.md) · [English](CHANGELOG.md)
+
+# Histórico do acervo
+
+Capa e navegação revisadas em dezembro de 2026. O guia e os três relatórios ganharam versões em português; código, medições e metadados de citação não mudaram.
+
+Em dezembro de 2026, o repositório público passou de `bsl-v2-research` para `Neckermen-Research`. Os scripts agora ficam em [compression/](compression/). O conteúdo do README original está no [estudo BSL2](compression/BSL2_RESEARCH.pt-BR.md).
+
+Se o clone local ainda aponta para o endereço anterior, confira `git remote get-url origin` antes de atualizar:
+
+```bash
+git remote set-url origin https://github.com/Neckermen/Neckermen-Research.git
+```
+
+| Versão | Contribuição |
+|---|---|
+| [BSL3](compression/BSL3_RESEARCH.pt-BR.md) | Blocos em múltiplas escalas, processamento em fluxo e controles sintéticos |
+| [BSA2 e BSA3](compression/AUDIO_RESEARCH.pt-BR.md) | Previsão PCM16 e comparação com FLAC |
+| [BSL2](compression/BSL2_RESEARCH.pt-BR.md) | Transformações adaptativas de blocos e medições exploratórias |

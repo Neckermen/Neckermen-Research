@@ -1,4 +1,8 @@
-[Neckermen Research](README.md) / **Archive history**
+[Neckermen Research](README.md) / **Archive history** · [Português](CHANGELOG.pt-BR.md)
+
+## December 2026 · Bilingual archive
+
+Refreshed the cover and navigation; added Portuguese versions of the guides and all three reports. Code, published measurements, and citation metadata are unchanged.
 
 ## December 2026 · Neckermen Research
 
