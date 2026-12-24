@@ -8,16 +8,73 @@ An independent public archive for mathematics, algorithms, and computer science.
 
 ## Browse by field
 
-| Field | What's in the archive |
-| :--- | :--- |
-| **Mathematics** | [NKR-HYP-001: Contextual utility and composition](mathematics/contextual-utility/) — open hypothesis and mathematical examples |
-| **Algorithms & data structures** | [NKR-HYP-001: Contextual utility and composition](mathematics/contextual-utility/) — open hypothesis and mathematical examples |
-| **Statistics** | No public entries yet |
-| **Distributed systems** | No public entries yet |
-| **Artificial intelligence** | No public entries yet |
-| **Data compression** | [Published studies: BSL and BSA](compression/) |
+Expand a field to browse its catalogue. Expand a study to read its summary.
 
-The index grows as new work is selected for publication. A field with no public entries is not an announcement of results.
+<details>
+<summary><strong>Mathematics · 1 study</strong></summary>
+
+<details>
+<summary><strong>NKR-HYP-001 — Contextual utility and composition</strong></summary>
+
+**Status:** open hypothesis with demonstrated examples.
+
+Investigates the limits of utility assessment and how operations can gain value through composition.
+
+[Read the full study](mathematics/contextual-utility/README.md)
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Algorithms & data structures</strong></summary>
+
+Related topic: [contextual utility and composition](mathematics/contextual-utility/README.md). The study is catalogued under Mathematics without duplication.
+
+</details>
+
+<details>
+<summary><strong>Statistics</strong></summary>
+
+No public studies catalogued.
+
+</details>
+
+<details>
+<summary><strong>Distributed systems</strong></summary>
+
+No public studies catalogued.
+
+</details>
+
+<details>
+<summary><strong>Artificial intelligence</strong></summary>
+
+No public studies catalogued.
+
+</details>
+
+<details>
+<summary><strong>Data compression</strong></summary>
+
+BSL and BSA studies, documentation and replication guidance.
+
+[Explore collection](compression/) · [Guide](guides/README.md)
+
+</details>
+
+<details>
+<summary><strong>Understanding identifiers and statuses</strong></summary>
+
+| Code | Meaning |
+| :--- | :--- |
+| NKR | Neckermen Research |
+| HYP | Research hypothesis |
+| 001 | Sequential identifier |
+
+An open hypothesis is not an established result. Demonstrated examples do not imply scientific novelty.
+
+</details>
 
 ## Use the archive
 
