@@ -8,16 +8,73 @@ Um acervo público de pesquisa independente em matemática, algoritmos e ciênci
 
 ## Explore por área
 
-| Área | O que está no acervo |
-| :--- | :--- |
-| **Matemática** | [NKR-HYP-001: Utilidade contextual e composição](mathematics/contextual-utility/README.pt-BR.md) — hipótese aberta e exemplos matemáticos |
-| **Algoritmos e estruturas de dados** | [NKR-HYP-001: Utilidade contextual e composição](mathematics/contextual-utility/README.pt-BR.md) — hipótese aberta e exemplos matemáticos |
-| **Estatística** | Sem publicações no acervo por enquanto |
-| **Sistemas distribuídos** | Sem publicações no acervo por enquanto |
-| **Inteligência artificial** | Sem publicações no acervo por enquanto |
-| **Compactação de dados** | [Estudos publicados: BSL e BSA](compression/README.pt-BR.md) |
+Selecione uma área para abrir seu catálogo. Selecione um estudo para consultar seu resumo.
 
-O índice cresce conforme novos trabalhos são selecionados para publicação. Uma área sem publicações não é um anúncio de resultados.
+<details>
+<summary><strong>Matemática · 1 estudo</strong></summary>
+
+<details>
+<summary><strong>NKR-HYP-001 — Utilidade contextual e composição</strong></summary>
+
+**Estado:** hipótese aberta, com exemplos demonstrados.
+
+Investiga os limites da avaliação de utilidade e como operações podem adquirir valor quando combinadas.
+
+[Leia o estudo completo](mathematics/contextual-utility/README.pt-BR.md)
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Algoritmos e estruturas de dados</strong></summary>
+
+Tema relacionado: [utilidade contextual e composição](mathematics/contextual-utility/README.pt-BR.md). O estudo está catalogado em Matemática, sem duplicação.
+
+</details>
+
+<details>
+<summary><strong>Estatística</strong></summary>
+
+Nenhum estudo público catalogado.
+
+</details>
+
+<details>
+<summary><strong>Sistemas distribuídos</strong></summary>
+
+Nenhum estudo público catalogado.
+
+</details>
+
+<details>
+<summary><strong>Inteligência artificial</strong></summary>
+
+Nenhum estudo público catalogado.
+
+</details>
+
+<details>
+<summary><strong>Compactação de dados</strong></summary>
+
+Estudos sobre BSL e BSA, com documentação e orientações de reprodução.
+
+[Explorar coleção](compression/README.pt-BR.md) · [Guia](guides/README.pt-BR.md)
+
+</details>
+
+<details>
+<summary><strong>Como interpretar os códigos e estados</strong></summary>
+
+| Código | Significado |
+| :--- | :--- |
+| NKR | Neckermen Research |
+| HYP | Hipótese de pesquisa |
+| 001 | Identificador sequencial |
+
+Uma hipótese aberta não equivale a um resultado comprovado. Exemplos demonstrados não implicam novidade científica.
+
+</details>
 
 ## Use o acervo
 
