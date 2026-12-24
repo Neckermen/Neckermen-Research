@@ -2,9 +2,13 @@
 
 **English** · [Português](README.pt-BR.md) · [Discussions](https://github.com/Neckermen/Neckermen-Research/discussions) · [How to cite](AUTHORS.md)
 
-# Neckermen Research
+# Neckermen Research Lab
 
 An independent public archive for mathematics, algorithms, and computer science. Find a study, inspect the evidence, and pick up where it left off.
+
+<p align="center"><a href="#browse-by-field"><strong>Research catalogue</strong></a> · <a href="https://github.com/Neckermen/Neckermen-Research/discussions"><strong>Community</strong></a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="CHANGELOG.md">Archive history</a></p>
+
+> **Open research, verifiable evidence.** Hypotheses, negative results and replications all have a place in the lab.
 
 ## Browse by field
 
@@ -86,3 +90,13 @@ An open hypothesis is not an established result. Demonstrated examples do not im
 | Credit the work | See [authorship and citation](AUTHORS.md); include the study and exact commit in your reference. |
 
 [Archive history](CHANGELOG.md) · Maintained by [@Neckermen](https://github.com/Neckermen)
+
+## Scientific community
+
+| Space | Purpose |
+| :--- | :--- |
+| [Discussions](https://github.com/Neckermen/Neckermen-Research/discussions) | Questions, hypotheses, criticism and negative results |
+| [Issues](https://github.com/Neckermen/Neckermen-Research/issues) | Reproducible bugs and archive improvements |
+| [Pull requests](https://github.com/Neckermen/Neckermen-Research/pulls) | Reviews and proposed contributions |
+
+Before posting, consult the [contribution protocol](CONTRIBUTING.md).
