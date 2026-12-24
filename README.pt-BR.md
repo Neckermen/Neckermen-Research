@@ -10,8 +10,8 @@ Um acervo público de pesquisa independente em matemática, algoritmos e ciênci
 
 | Área | O que está no acervo |
 | :--- | :--- |
-| **Matemática** | Sem publicações no acervo por enquanto |
-| **Algoritmos e estruturas de dados** | Sem publicações no acervo por enquanto |
+| **Matemática** | [NKR-HYP-001: Utilidade contextual e composição](mathematics/contextual-utility/README.pt-BR.md) — hipótese aberta e exemplos matemáticos |
+| **Algoritmos e estruturas de dados** | [NKR-HYP-001: Utilidade contextual e composição](mathematics/contextual-utility/README.pt-BR.md) — hipótese aberta e exemplos matemáticos |
 | **Estatística** | Sem publicações no acervo por enquanto |
 | **Sistemas distribuídos** | Sem publicações no acervo por enquanto |
 | **Inteligência artificial** | Sem publicações no acervo por enquanto |
