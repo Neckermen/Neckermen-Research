@@ -2,9 +2,13 @@
 
 [English](README.md) · **Português** · [Fórum](https://github.com/Neckermen/Neckermen-Research/discussions) · [Como citar](AUTHORS.pt-BR.md)
 
-# Neckermen Research
+# Neckermen Research Lab
 
 Um acervo público de pesquisa independente em matemática, algoritmos e ciência da computação. Encontre um estudo, confira as evidências e retome o trabalho de onde ele parou.
+
+<p align="center"><a href="#explore-por-área"><strong>Catálogo científico</strong></a> · <a href="https://github.com/Neckermen/Neckermen-Research/discussions"><strong>Comunidade</strong></a> · <a href="CONTRIBUTING.pt-BR.md">Contribuir</a> · <a href="CHANGELOG.pt-BR.md">Histórico</a></p>
+
+> **Pesquisa aberta, evidência verificável.** Hipóteses, resultados negativos e reproduções têm espaço no laboratório.
 
 ## Explore por área
 
@@ -86,3 +90,13 @@ Uma hipótese aberta não equivale a um resultado comprovado. Exemplos demonstra
 | Dar crédito ao trabalho | Veja [autoria e citação](AUTHORS.pt-BR.md) e inclua na referência o estudo e o commit exato. |
 
 [Histórico do acervo](CHANGELOG.pt-BR.md) · Curadoria de [@Neckermen](https://github.com/Neckermen)
+
+## Comunidade científica
+
+| Espaço | Finalidade |
+| :--- | :--- |
+| [Discussões](https://github.com/Neckermen/Neckermen-Research/discussions) | Perguntas, hipóteses, críticas e resultados negativos |
+| [Issues](https://github.com/Neckermen/Neckermen-Research/issues) | Erros reproduzíveis e melhorias do acervo |
+| [Pull requests](https://github.com/Neckermen/Neckermen-Research/pulls) | Revisões e propostas de contribuição |
+
+Antes de publicar, consulte o [protocolo de contribuição](CONTRIBUTING.pt-BR.md).
