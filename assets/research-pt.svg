@@ -12,7 +12,7 @@
  <circle cx="781" cy="118" r="27" fill="none" stroke="#8cf4d9" opacity=".45"/>
  <circle cx="680" cy="55" r="5" fill="#101e34" stroke="#b9adff" stroke-width="2"/><circle cx="765" cy="41" r="5" fill="#101e34" stroke="#7cf8da" stroke-width="2"/><circle cx="863" cy="77" r="5" fill="#101e34" stroke="#b9adff" stroke-width="2"/><circle cx="902" cy="142" r="5" fill="#101e34" stroke="#7cf8da" stroke-width="2"/><circle cx="842" cy="193" r="5" fill="#101e34" stroke="#b9adff" stroke-width="2"/><circle cx="744" cy="199" r="5" fill="#101e34" stroke="#7cf8da" stroke-width="2"/><circle cx="655" cy="146" r="5" fill="#101e34" stroke="#b9adff" stroke-width="2"/><circle cx="781" cy="118" r="8" fill="#7cf8da" stroke="#7cf8da" stroke-width="2"/>
  <text x="38" y="62" font-family="monospace" font-size="17" letter-spacing="2.5" fill="#7cf8da">ACERVO PÚBLICO DE PESQUISA</text>
- <text x="34" y="124" font-family="system-ui, sans-serif" font-weight="750" font-size="56" fill="#f4f6ff">Neckermen Research</text>
- <text x="38" y="165" font-family="system-ui, sans-serif" font-size="21" fill="#c8d4ea">Matemática · Algoritmos · Ciência da computação</text>
+ <text x="34" y="124" font-family="system-ui, sans-serif" font-weight="750" font-size="43" fill="#f4f6ff">Neckermen Research Lab</text>
+ <text x="38" y="165" font-family="system-ui, sans-serif" font-size="19" fill="#c8d4ea">Matemática · Algoritmos · Ciência da computação</text>
  <path d="M38 200h48m7 0h29m7 0h13" stroke="url(#ink)" stroke-width="2"/>
  </svg>
