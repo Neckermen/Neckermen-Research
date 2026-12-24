@@ -10,8 +10,8 @@ An independent public archive for mathematics, algorithms, and computer science.
 
 | Field | What's in the archive |
 | :--- | :--- |
-| **Mathematics** | No public entries yet |
-| **Algorithms & data structures** | No public entries yet |
+| **Mathematics** | [NKR-HYP-001: Contextual utility and composition](mathematics/contextual-utility/) — open hypothesis and mathematical examples |
+| **Algorithms & data structures** | [NKR-HYP-001: Contextual utility and composition](mathematics/contextual-utility/) — open hypothesis and mathematical examples |
 | **Statistics** | No public entries yet |
 | **Distributed systems** | No public entries yet |
 | **Artificial intelligence** | No public entries yet |
