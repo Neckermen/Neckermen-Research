@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 120" width="620" height="120" role="img">
+<title>9 / 107 → 18 / 107</title>
+<style>text{font:600 18px monospace;fill:#ecf6ff}.track{fill:#30435c}</style>
+<rect width="620" height="120" rx="16" fill="#111e34"/>
+<g transform="translate(26 26)">
+<rect class="track" width="428" height="24" rx="5"/><rect width="36" height="24" rx="5" fill="#b9adff"/><text x="450" y="19">09 / 107</text>
+<rect class="track" y="44" width="428" height="24" rx="5"/><rect y="44" width="72" height="24" rx="5" fill="#77efd1"/><text x="450" y="63">18 / 107</text>
+</g></svg>

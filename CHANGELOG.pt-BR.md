@@ -1,5 +1,9 @@
 [Início](README.pt-BR.md) · [English](CHANGELOG.md)
 
+## 24 de dezembro de 2026 · Catálogo por perguntas
+
+Incluímos dois resumos de ensaios anteriores, exemplos sobre cobertura e dados ausentes e uma edição HTML bilíngue. As medições originais continuam intactas.
+
 # Histórico do acervo
 
 Em dezembro de 2026, a página inicial ganhou um índice bilíngue por área. Os estudos BSL e BSA continuam em uma seção própria; esta atualização não publicou novos experimentos nem medições.

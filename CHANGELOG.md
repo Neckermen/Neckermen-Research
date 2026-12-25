@@ -1,5 +1,9 @@
 [Neckermen Research](README.md) / **Archive history** · [Português](CHANGELOG.pt-BR.md)
 
+## 24 December 2026 · Questions by field
+
+Added two summaries of earlier trials, worked examples on coverage and missing data, and a bilingual HTML edition. Original measurements remain unchanged.
+
 ## December 2026 · Multidisciplinary index
 
 The home page now leads with a bilingual subject index. The BSL and BSA work remains in its own section; no new experiments or measurements were published in this update.
