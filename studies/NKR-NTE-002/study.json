@@ -1,0 +1,21 @@
+{
+  "id": "NKR-NTE-002",
+  "order": 11,
+  "field": "dist",
+  "subfield": "ledger",
+  "evidence": "example",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+    "en": "Missing is not zero",
+    "pt": "Ausente não é zero"
+  },
+  "question": {
+    "en": "Does a missing fee count as zero?",
+    "pt": "Uma taxa ausente vale zero?"
+  },
+  "answer": {
+    "en": "No. Report the known sum with its coverage, or give an interval.",
+    "pt": "Não. Informe a soma conhecida com a cobertura, ou dê um intervalo."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "NKR-EXP-003",
+  "order": 14,
+  "field": "comp",
+  "subfield": "codec",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-24",
+  "title": {
+    "en": "BSL3: differences of differences",
+    "pt": "BSL3: diferenças das diferenças"
+  },
+  "question": {
+    "en": "Did larger blocks make every file smaller?",
+    "pt": "Blocos maiores deixaram todos os arquivos menores?"
+  },
+  "answer": {
+    "en": "No. The total fell 4.91% against BSL2, but a PNG grew by 49 bytes.",
+    "pt": "Não. O total caiu 4,91% em relação ao BSL2, mas um PNG cresceu 49 bytes."
+  }
+}

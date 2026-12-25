@@ -1,0 +1,21 @@
+{
+  "id": "NKR-PRP-005",
+  "order": 3,
+  "field": "math",
+  "subfield": "number",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+    "en": "From subtraction to remainder",
+    "pt": "Da subtração ao resto"
+  },
+  "question": {
+    "en": "What does a division skip in Euclid’s algorithm?",
+    "pt": "O que uma divisão pula no algoritmo de Euclides?"
+  },
+  "answer": {
+    "en": "Whole runs of repeated subtraction: on average 65 steps become 8 for n = 30,000.",
+    "pt": "Fases inteiras de subtração repetida: em média, 65 passos viram 8 para n = 30.000."
+  }
+}

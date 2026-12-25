@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When failures share a cause | Neckermen Research Lab</title><meta name="description" content="Are four reliable machines as safe as they look? Not if they can fail together. The better the machines, the more the shared cause dominates.">
+<meta property="og:title" content="When failures share a cause | Neckermen Research Lab"><meta property="og:description" content="Are four reliable machines as safe as they look? Not if they can fail together. The better the machines, the more the shared cause dominates."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-PRP-006.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/en/NKR-PRP-006.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../pt/NKR-PRP-006.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Archive</a> / Distributed systems / NKR-PRP-006</p><h1>When failures share a cause</h1><p class="ask">Are four reliable machines as safe as they look?</p><p class="answer">Not if they can fail together. The better the machines, the more the shared cause dominates.</p>
+<p class="state"><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><strong>Proved.</strong> Known result, rederived or explained here. Recorded on 24 December 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-006/README.md">Source on GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="In this study"><p>In this study</p><ol><li><a href="#summary">Summary</a></li><li><a href="#problem">Problem</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#proof">Proof</a></li><li><a href="#results">Results</a></li><li><a href="#limits">Limits</a></li><li><a href="#open-questions">Open questions</a></li><li><a href="#references">References</a></li></ol></nav><div class="text"><details class="sec" id="summary" open><summary><h2>Summary</h2></summary><div class="prose"><p>Four servers that each fail 1% of the time look very safe together: two failing at once should happen about 0.06% of the time. Now suppose that in one case out of ten, whatever hits one hits all of them. The chance of losing two rises to 0.15%. The more reliable the machines, the more the shared cause dominates.</p></div></details><div class="play" data-widget="machines"></div><figure class="chart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 752 420" role="img" aria-label="Chance of losing two of four machines" font-family="Archivo, Helvetica, Arial, sans-serif"><title>Chance of losing two of four machines</title><rect x="-16" y="-10" width="752" height="420" fill="var(--bg)"/><text x="0.0" y="22.0" font-size="17" fill="var(--ink)" text-anchor="start" font-weight="600">Chance of losing two of four machines</text><text x="0.0" y="48.0" font-size="13" fill="var(--soft)" text-anchor="start" font-weight="400">Chance of losing at least two</text><line x1="74" x2="550" y1="340.0" y2="340.0" stroke="var(--line)"/><text x="66.0" y="345.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0.0001%</text><line x1="74" x2="550" y1="286.4" y2="286.4" stroke="var(--line)"/><text x="66.0" y="291.4" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0.001%</text><line x1="74" x2="550" y1="232.8" y2="232.8" stroke="var(--line)"/><text x="66.0" y="237.8" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0.01%</text><line x1="74" x2="550" y1="179.2" y2="179.2" stroke="var(--line)"/><text x="66.0" y="184.2" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0.1%</text><line x1="74" x2="550" y1="125.6" y2="125.6" stroke="var(--line)"/><text x="66.0" y="130.6" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">1%</text><line x1="74" x2="550" y1="72.0" y2="72.0" stroke="var(--line)"/><text x="66.0" y="77.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">10%</text><text x="82.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">0.1%</text><text x="191.7" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">0.3%</text><text x="312.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">1%</text><text x="421.7" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">3%</text><text x="542.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">10%</text><text x="312.0" y="390.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">Chance that each machine fails</text><polyline points="82.0,179.2 101.2,174.7 120.3,170.3 139.5,165.8 158.7,161.3 177.8,156.9 197.0,152.4 216.2,147.9 235.3,143.5 254.5,139.0 273.7,134.5 292.8,130.1 312.0,125.6 331.2,121.1 350.3,116.7 369.5,112.2 388.7,107.7 407.8,103.3 427.0,98.8 446.2,94.3 465.3,89.9 484.5,85.4 503.7,80.9 522.8,76.5 542.0,72.0" fill="none" stroke="var(--alt)" stroke-width="2.5" stroke-dasharray=""/><text x="554.0" y="61.0" font-size="14" fill="var(--alt)" text-anchor="start" font-weight="600">Always shared</text><polyline points="82.0,231.6 101.2,226.9 120.3,222.1 139.5,217.3 158.7,212.4 177.8,207.4 197.0,202.3 216.2,197.2 235.3,191.9 254.5,186.5 273.7,180.9 292.8,175.2 312.0,169.3 331.2,163.2 350.3,156.9 369.5,150.4 388.7,143.7 407.8,136.9 427.0,129.8 446.2,122.6 465.3,115.3 484.5,107.8 503.7,100.3 522.8,92.7 542.0,85.1" fill="none" stroke="var(--third)" stroke-width="2.5" stroke-dasharray="9 5"/><text x="554.0" y="92.1" font-size="14" fill="var(--third)" text-anchor="start" font-weight="600">One in ten shared</text><polyline points="82.0,298.3 101.2,289.4 120.3,280.5 139.5,271.5 158.7,262.6 177.8,253.7 197.0,244.8 216.2,235.9 235.3,227.0 254.5,218.1 273.7,209.2 292.8,200.3 312.0,191.4 331.2,182.5 350.3,173.7 369.5,164.8 388.7,156.0 407.8,147.2 427.0,138.5 446.2,129.8 465.3,121.1 484.5,112.5 503.7,103.9 522.8,95.4 542.0,87.1" fill="none" stroke="var(--main)" stroke-width="2.5" stroke-dasharray="2 4"/><text x="554.0" y="112.1" font-size="14" fill="var(--main)" text-anchor="start" font-weight="600">Independent</text></svg></figure><details class="sec" id="problem" open><summary><h2>Problem</h2></summary><div class="prose"><p>A system stops when at least k of its n machines are down. Each machine fails with probability p. How much does the answer depend on whether the failures are independent?</p></div></details><details class="sec" id="foundation" open><summary><h2>Foundation</h2></summary><div class="prose"><p>If failures are independent, the chance of at least k failures is the binomial tail</p>
+<p>I = Σ C(n, i)·pⁱ·(1 − p)ⁿ⁻ⁱ, for i from k to n.</p>
+<p>For a shared cause, use the simplest mixture. With probability β the whole group shares one fate, and all machines fail together with probability p. With probability 1 − β the machines are independent. This is a version of the beta-factor model used in reliability engineering. Each machine still fails with probability p, so tests on single machines cannot reveal β.</p></div></details><details class="sec" id="proof" open><summary><h2>Proof</h2></summary><div class="prose"><p>Splitting on whether the fate is shared gives P = β·p + (1 − β)·I.</p>
+<p>For small p, I ≈ C(n, k)·pᵏ. With k ≥ 2 the first term shrinks like p and the second like pᵏ. So for any fixed β &gt; 0 the ratio P / I grows without limit as p tends to 0. ∎</p></div></details><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><p>Chance of losing at least two machines out of four:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Each machine fails</th>
+<th style="text-align: right;">Independent</th>
+<th style="text-align: right;">One in ten shared</th>
+<th style="text-align: right;">Always shared</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">3.44%</td>
+<td style="text-align: right;">3.90%</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td style="text-align: right;">1%</td>
+<td style="text-align: right;">0.0592%</td>
+<td style="text-align: right;">0.1533%</td>
+<td style="text-align: right;">1%</td>
+</tr>
+<tr>
+<td style="text-align: right;">0.1%</td>
+<td style="text-align: right;">0.0006%</td>
+<td style="text-align: right;">0.0105%</td>
+<td style="text-align: right;">0.1%</td>
+</tr>
+</tbody>
+</table></div>
+<p>At 0.1%, a one-in-ten shared cause makes the double failure 17.6 times more likely.</p></div></details><details class="sec" id="limits" open><summary><h2>Limits</h2></summary><div class="prose"><p>The effect is well known in reliability engineering, and this record only makes it easy to see. The probabilities are examples and were not measured on any real system. Real shared causes often hit only part of a group, which calls for richer models.</p></div></details><details class="sec" id="open-questions" open><summary><h2>Open questions</h2></summary><div class="prose"><ul>
+<li>How many joint observations are needed to estimate β when failures are rare?</li>
+</ul></div></details><details class="sec" id="references" open><summary><h2>References</h2></summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1016/0951-8320%2891%2990104-f">Mosleh (1991). Common cause failures: an analysis methodology and examples</a></li>
+<li><a href="https://ntrs.nasa.gov/citations/20240013164">Jones (2025). Common cause failures dominate and defeat redundancy</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Run the check</h2></summary><div class="prose"><p>This program recomputes the numbers quoted here. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-006/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-006/results.json">saved results</a>.</p><pre><code>python studies/NKR-PRP-006/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-CEX-002.html"><span>Previous</span>Running totals that cannot be undone</a><a class="next" href="NKR-NTE-002.html"><span>Next</span>Missing is not zero</a></nav></article>
+</main>
+<footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "id": "NKR-EXP-002",
+  "order": 13,
+  "field": "comp",
+  "subfield": "codec",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-24",
+  "title": {
+    "en": "BSA: storing only the surprise",
+    "pt": "BSA: guardar só a surpresa"
+  },
+  "question": {
+    "en": "How close can simple prediction get to FLAC?",
+    "pt": "Até onde uma previsão simples chega perto do FLAC?"
+  },
+  "answer": {
+    "en": "Within 5.51% on six recordings. FLAC won on every one.",
+    "pt": "A 5,51% em seis gravações. O FLAC venceu em todas."
+  }
+}

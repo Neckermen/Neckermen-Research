@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quando as falhas têm a mesma causa | Neckermen Research Lab</title><meta name="description" content="Quatro máquinas confiáveis são tão seguras quanto parecem? Não, se puderem falhar juntas. Quanto melhores as máquinas, mais a causa comum domina.">
+<meta property="og:title" content="Quando as falhas têm a mesma causa | Neckermen Research Lab"><meta property="og:description" content="Quatro máquinas confiáveis são tão seguras quanto parecem? Não, se puderem falhar juntas. Quanto melhores as máquinas, mais a causa comum domina."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-pt.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://neckermen.github.io/Neckermen-Research/en/NKR-PRP-006.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-PRP-006.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Acervo</a><a href="index.html#how">Como ler um registro</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../en/NKR-PRP-006.html" lang="en" hreflang="en">English</a><button type="button" id="theme">Tema</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Acervo</a> / Sistemas distribuídos / NKR-PRP-006</p><h1>Quando as falhas têm a mesma causa</h1><p class="ask">Quatro máquinas confiáveis são tão seguras quanto parecem?</p><p class="answer">Não, se puderem falhar juntas. Quanto melhores as máquinas, mais a causa comum domina.</p>
+<p class="state"><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><strong>Demonstrado.</strong> Resultado conhecido, deduzido de novo ou explicado aqui. Registrado em 24 de dezembro de 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-006/README.pt-BR.md">Fonte no GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="Neste estudo"><p>Neste estudo</p><ol><li><a href="#resumo">Resumo</a></li><li><a href="#problema">Problema</a></li><li><a href="#fundamentação">Fundamentação</a></li><li><a href="#demonstração">Demonstração</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#limitações">Limitações</a></li><li><a href="#questões-abertas">Questões abertas</a></li><li><a href="#referências">Referências</a></li></ol></nav><div class="text"><details class="sec" id="resumo" open><summary><h2>Resumo</h2></summary><div class="prose"><p>Quatro servidores que falham 1% do tempo parecem muito seguros juntos: dois caírem ao mesmo tempo deveria acontecer cerca de 0,06% do tempo. Agora suponha que, em um caso a cada dez, o que atinge um atinge todos. A chance de perder dois sobe para 0,15%. Quanto mais confiáveis as máquinas, mais a causa comum domina.</p></div></details><div class="play" data-widget="machines"></div><figure class="chart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 752 420" role="img" aria-label="Chance de perder duas de quatro máquinas" font-family="Archivo, Helvetica, Arial, sans-serif"><title>Chance de perder duas de quatro máquinas</title><rect x="-16" y="-10" width="752" height="420" fill="var(--bg)"/><text x="0.0" y="22.0" font-size="17" fill="var(--ink)" text-anchor="start" font-weight="600">Chance de perder duas de quatro máquinas</text><text x="0.0" y="48.0" font-size="13" fill="var(--soft)" text-anchor="start" font-weight="400">Chance de perder pelo menos duas</text><line x1="74" x2="550" y1="340.0" y2="340.0" stroke="var(--line)"/><text x="66.0" y="345.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0,0001%</text><line x1="74" x2="550" y1="286.4" y2="286.4" stroke="var(--line)"/><text x="66.0" y="291.4" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0,001%</text><line x1="74" x2="550" y1="232.8" y2="232.8" stroke="var(--line)"/><text x="66.0" y="237.8" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0,01%</text><line x1="74" x2="550" y1="179.2" y2="179.2" stroke="var(--line)"/><text x="66.0" y="184.2" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0,1%</text><line x1="74" x2="550" y1="125.6" y2="125.6" stroke="var(--line)"/><text x="66.0" y="130.6" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">1%</text><line x1="74" x2="550" y1="72.0" y2="72.0" stroke="var(--line)"/><text x="66.0" y="77.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">10%</text><text x="82.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">0,1%</text><text x="191.7" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">0,3%</text><text x="312.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">1%</text><text x="421.7" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">3%</text><text x="542.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">10%</text><text x="312.0" y="390.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">Chance de cada máquina falhar</text><polyline points="82.0,179.2 101.2,174.7 120.3,170.3 139.5,165.8 158.7,161.3 177.8,156.9 197.0,152.4 216.2,147.9 235.3,143.5 254.5,139.0 273.7,134.5 292.8,130.1 312.0,125.6 331.2,121.1 350.3,116.7 369.5,112.2 388.7,107.7 407.8,103.3 427.0,98.8 446.2,94.3 465.3,89.9 484.5,85.4 503.7,80.9 522.8,76.5 542.0,72.0" fill="none" stroke="var(--alt)" stroke-width="2.5" stroke-dasharray=""/><text x="554.0" y="61.0" font-size="14" fill="var(--alt)" text-anchor="start" font-weight="600">Sempre comum</text><polyline points="82.0,231.6 101.2,226.9 120.3,222.1 139.5,217.3 158.7,212.4 177.8,207.4 197.0,202.3 216.2,197.2 235.3,191.9 254.5,186.5 273.7,180.9 292.8,175.2 312.0,169.3 331.2,163.2 350.3,156.9 369.5,150.4 388.7,143.7 407.8,136.9 427.0,129.8 446.2,122.6 465.3,115.3 484.5,107.8 503.7,100.3 522.8,92.7 542.0,85.1" fill="none" stroke="var(--third)" stroke-width="2.5" stroke-dasharray="9 5"/><text x="554.0" y="92.1" font-size="14" fill="var(--third)" text-anchor="start" font-weight="600">Uma em dez comum</text><polyline points="82.0,298.3 101.2,289.4 120.3,280.5 139.5,271.5 158.7,262.6 177.8,253.7 197.0,244.8 216.2,235.9 235.3,227.0 254.5,218.1 273.7,209.2 292.8,200.3 312.0,191.4 331.2,182.5 350.3,173.7 369.5,164.8 388.7,156.0 407.8,147.2 427.0,138.5 446.2,129.8 465.3,121.1 484.5,112.5 503.7,103.9 522.8,95.4 542.0,87.1" fill="none" stroke="var(--main)" stroke-width="2.5" stroke-dasharray="2 4"/><text x="554.0" y="112.1" font-size="14" fill="var(--main)" text-anchor="start" font-weight="600">Independentes</text></svg></figure><details class="sec" id="problema" open><summary><h2>Problema</h2></summary><div class="prose"><p>Um sistema para quando pelo menos k de suas n máquinas estão fora. Cada máquina falha com probabilidade p. Quanto a resposta depende de as falhas serem independentes?</p></div></details><details class="sec" id="fundamentação" open><summary><h2>Fundamentação</h2></summary><div class="prose"><p>Se as falhas são independentes, a chance de pelo menos k falhas é a cauda binomial</p>
+<p>I = Σ C(n, i)·pⁱ·(1 − p)ⁿ⁻ⁱ, para i de k até n.</p>
+<p>Para a causa comum, use a mistura mais simples. Com probabilidade β, o grupo inteiro tem um destino só, e todas as máquinas falham juntas com probabilidade p. Com probabilidade 1 − β, as máquinas são independentes. É uma versão do modelo do fator beta, usado na engenharia de confiabilidade. Cada máquina continua falhando com probabilidade p, então testes em máquinas isoladas não revelam β.</p></div></details><details class="sec" id="demonstração" open><summary><h2>Demonstração</h2></summary><div class="prose"><p>Separar os casos com e sem destino comum dá P = β·p + (1 − β)·I.</p>
+<p>Para p pequeno, I ≈ C(n, k)·pᵏ. Com k ≥ 2, o primeiro termo diminui como p e o segundo como pᵏ. Logo, para qualquer β &gt; 0 fixo, a razão P / I cresce sem limite quando p tende a 0. ∎</p></div></details><details class="sec" id="resultados" open><summary><h2>Resultados</h2></summary><div class="prose"><p>Chance de perder pelo menos duas máquinas em quatro:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Cada máquina falha</th>
+<th style="text-align: right;">Independentes</th>
+<th style="text-align: right;">Uma em dez é comum</th>
+<th style="text-align: right;">Sempre comum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">3,44%</td>
+<td style="text-align: right;">3,90%</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td style="text-align: right;">1%</td>
+<td style="text-align: right;">0,0592%</td>
+<td style="text-align: right;">0,1533%</td>
+<td style="text-align: right;">1%</td>
+</tr>
+<tr>
+<td style="text-align: right;">0,1%</td>
+<td style="text-align: right;">0,0006%</td>
+<td style="text-align: right;">0,0105%</td>
+<td style="text-align: right;">0,1%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Com 0,1%, uma causa comum em um a cada dez casos torna a falha dupla 17,6 vezes mais provável.</p></div></details><details class="sec" id="limitações" open><summary><h2>Limitações</h2></summary><div class="prose"><p>O efeito é bem conhecido na engenharia de confiabilidade, e este registro só o torna fácil de ver. As probabilidades são exemplos e não foram medidas em nenhum sistema real. Causas comuns reais costumam atingir só parte do grupo, o que pede modelos mais ricos.</p></div></details><details class="sec" id="questões-abertas" open><summary><h2>Questões abertas</h2></summary><div class="prose"><ul>
+<li>Quantas observações conjuntas são necessárias para estimar β quando falhas são raras?</li>
+</ul></div></details><details class="sec" id="referências" open><summary><h2>Referências</h2></summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1016/0951-8320%2891%2990104-f">Mosleh (1991). Common cause failures: an analysis methodology and examples</a></li>
+<li><a href="https://ntrs.nasa.gov/citations/20240013164">Jones (2025). Common cause failures dominate and defeat redundancy</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Rodar a verificação</h2></summary><div class="prose"><p>Este programa recalcula os números citados aqui. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-006/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-006/results.json">resultados salvos</a>.</p><pre><code>python studies/NKR-PRP-006/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-CEX-002.html"><span>Anterior</span>Acumulados que não se desfazem</a><a class="next" href="NKR-NTE-002.html"><span>Próximo</span>Ausente não é zero</a></nav></article>
+</main>
+<footer><p>Mantido por Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.pt-BR.md">Como citar</a></p></footer>
+</body>
+</html>

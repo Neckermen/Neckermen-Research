@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Da subtração ao resto | Neckermen Research Lab</title><meta name="description" content="O que uma divisão pula no algoritmo de Euclides? Fases inteiras de subtração repetida: em média, 65 passos viram 8 para n = 30.000.">
+<meta property="og:title" content="Da subtração ao resto | Neckermen Research Lab"><meta property="og:description" content="O que uma divisão pula no algoritmo de Euclides? Fases inteiras de subtração repetida: em média, 65 passos viram 8 para n = 30.000."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-pt.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://neckermen.github.io/Neckermen-Research/en/NKR-PRP-005.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-PRP-005.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Acervo</a><a href="index.html#how">Como ler um registro</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../en/NKR-PRP-005.html" lang="en" hreflang="en">English</a><button type="button" id="theme">Tema</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Acervo</a> / Matemática / NKR-PRP-005</p><h1>Da subtração ao resto</h1><p class="ask">O que uma divisão pula no algoritmo de Euclides?</p><p class="answer">Fases inteiras de subtração repetida: em média, 65 passos viram 8 para n = 30.000.</p>
+<p class="state"><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><strong>Demonstrado.</strong> Resultado conhecido, deduzido de novo ou explicado aqui. Registrado em 24 de dezembro de 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-005/README.pt-BR.md">Fonte no GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="Neste estudo"><p>Neste estudo</p><ol><li><a href="#resumo">Resumo</a></li><li><a href="#problema">Problema</a></li><li><a href="#fundamentação">Fundamentação</a></li><li><a href="#demonstração">Demonstração</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#limitações">Limitações</a></li><li><a href="#questões-abertas">Questões abertas</a></li><li><a href="#referências">Referências</a></li></ol></nav><div class="text"><details class="sec" id="resumo" open><summary><h2>Resumo</h2></summary><div class="prose"><p>Para achar o maior número que divide a e b, dá para subtrair o menor do maior repetidas vezes. Olhando de perto, quase todo o trabalho é repetição: subtrair o mesmo número de novo e de novo. Pular essa repetição é exatamente o que faz uma divisão com resto. Este registro deduz o atalho, prova que ele é seguro e conta quanto economiza.</p></div></details><div class="play" data-widget="euclid"></div><figure class="chart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 752 420" role="img" aria-label="Média de passos até achar o divisor comum" font-family="Archivo, Helvetica, Arial, sans-serif"><title>Média de passos até achar o divisor comum</title><rect x="-16" y="-10" width="752" height="420" fill="var(--bg)"/><text x="0.0" y="22.0" font-size="17" fill="var(--ink)" text-anchor="start" font-weight="600">Média de passos até achar o divisor comum</text><text x="0.0" y="48.0" font-size="13" fill="var(--soft)" text-anchor="start" font-weight="400">Média de passos</text><line x1="74" x2="650" y1="340.0" y2="340.0" stroke="var(--line)"/><text x="66.0" y="345.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0</text><line x1="74" x2="650" y1="273.0" y2="273.0" stroke="var(--line)"/><text x="66.0" y="278.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">20</text><line x1="74" x2="650" y1="206.0" y2="206.0" stroke="var(--line)"/><text x="66.0" y="211.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">40</text><line x1="74" x2="650" y1="139.0" y2="139.0" stroke="var(--line)"/><text x="66.0" y="144.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">60</text><line x1="74" x2="650" y1="72.0" y2="72.0" stroke="var(--line)"/><text x="66.0" y="77.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">80</text><text x="82.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">10</text><text x="222.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">100</text><text x="362.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">1.000</text><text x="502.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">10.000</text><text x="642.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">100.000</text><text x="362.0" y="390.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">n (cada marca à direita multiplica n por 10)</text><polyline points="82.0,322.2 148.8,310.6 222.0,287.1 288.8,269.0 362.0,231.1 428.8,206.3 502.0,153.7 568.8,122.2" fill="none" stroke="var(--alt)" stroke-width="2.5" stroke-dasharray=""/><circle cx="82.0" cy="322.2" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="148.8" cy="310.6" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="222.0" cy="287.1" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="288.8" cy="269.0" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="362.0" cy="231.1" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="428.8" cy="206.3" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="502.0" cy="153.7" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="568.8" cy="122.2" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><text x="580.8" y="127.2" font-size="14" fill="var(--alt)" text-anchor="start" font-weight="600">Subtrações</text><polyline points="82.0,334.0 148.8,332.0 222.0,328.0 288.8,326.1 362.0,321.8 428.8,319.7 502.0,315.4 568.8,313.3" fill="none" stroke="var(--main)" stroke-width="2.5" stroke-dasharray=""/><rect x="78.0" y="330.0" width="8" height="8" fill="var(--main)"/><rect x="144.8" y="328.0" width="8" height="8" fill="var(--main)"/><rect x="218.0" y="324.0" width="8" height="8" fill="var(--main)"/><rect x="284.8" y="322.1" width="8" height="8" fill="var(--main)"/><rect x="358.0" y="317.8" width="8" height="8" fill="var(--main)"/><rect x="424.8" y="315.7" width="8" height="8" fill="var(--main)"/><rect x="498.0" y="311.4" width="8" height="8" fill="var(--main)"/><rect x="564.8" y="309.3" width="8" height="8" fill="var(--main)"/><text x="580.8" y="318.3" font-size="14" fill="var(--main)" text-anchor="start" font-weight="600">Divisões</text></svg></figure><details class="sec" id="problema" open><summary><h2>Problema</h2></summary><div class="prose"><p>Quando um laço de subtrações repetidas se reduz a um único passo, e quanto isso economiza?</p></div></details><details class="sec" id="fundamentação" open><summary><h2>Fundamentação</h2></summary><div class="prose"><p>Para inteiros a ≥ 0 e b &gt; 0, escreva a = q·b + r com 0 ≤ r &lt; b. O número q é o quociente e r é o resto.</p></div></details><details class="sec" id="demonstração" open><summary><h2>Demonstração</h2></summary><div class="prose"><p><strong>O salto.</strong> Subtrair b de a, k vezes, dá a − k·b. Enquanto k &lt; q, o valor ainda é pelo menos b e o laço continua. Em k = q o valor é r &lt; b, e o laço para. A fase inteira custa q subtrações e deixa r.</p>
+<p><strong>A resposta se conserva.</strong> Todo número que divide a e b divide r = a − q·b. Todo número que divide b e r divide a = q·b + r. Logo, os pares (a, b) e (b, r) têm os mesmos divisores comuns.</p>
+<p><strong>O processo termina.</strong> Cada passo troca o segundo número por um menor, que nunca é negativo. ∎</p>
+<p><strong>A contagem.</strong> A subtração gasta tantos passos quanto a soma de todos os quocientes. A divisão gasta tantos passos quantos são os quocientes.</p></div></details><details class="sec" id="resultados" open><summary><h2>Resultados</h2></summary><div class="prose"><p>Média de passos para todo m de 1 a n, com n fixo:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">Subtrações</th>
+<th style="text-align: right;">Divisões</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">15,79</td>
+<td style="text-align: right;">3,57</td>
+</tr>
+<tr>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">32,52</td>
+<td style="text-align: right;">5,42</td>
+</tr>
+<tr>
+<td style="text-align: right;">10.000</td>
+<td style="text-align: right;">55,62</td>
+<td style="text-align: right;">7,34</td>
+</tr>
+<tr>
+<td style="text-align: right;">30.000</td>
+<td style="text-align: right;">65,01</td>
+<td style="text-align: right;">7,97</td>
+</tr>
+</tbody>
+</table></div>
+<p>Yao e Knuth provaram que a média de subtrações cresce como (6/π²)·(ln n)². Para n = 30.000 esse termo principal vale 64,61.</p>
+<p>Os extremos contam a história. Para 1.000.000 e 1, a subtração gasta 1.000.000 de passos e a divisão gasta 1. Para os números de Fibonacci vizinhos 1.346.269 e 832.040, são 30 contra 29: todos os quocientes menos o último valem 1, e quase não há o que pular.</p></div></details><details class="sec" id="limitações" open><summary><h2>Limitações</h2></summary><div class="prose"><p>Este é o algoritmo de Euclides, com mais de dois mil anos. Nada aqui é novo. As contagens são de passos, não de tempo, pois uma divisão custa mais que uma subtração. As médias foram calculadas para valores isolados de n e oscilam de um n para o outro. O salto também exige b &gt; 0: com b = 0 a subtração não avança, e com b &lt; 0 o valor cresce.</p></div></details><details class="sec" id="questões-abertas" open><summary><h2>Questões abertas</h2></summary><div class="prose"><ul>
+<li>Que outros laços escondem uma fase que uma única operação conhecida substitui, e como reconhecer isso só pelo comportamento?</li>
+</ul></div></details><details class="sec" id="referências" open><summary><h2>Referências</h2></summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1073/pnas.72.12.4720">Yao and Knuth (1975). Analysis of the subtractive algorithm for greatest common divisors</a></li>
+<li><a href="https://www.mathstat.dal.ca/FQ/Scanned/30-1/knopfmacher.pdf">Knopfmacher (1992). Elementary properties of the subtractive Euclidean algorithm</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Rodar a verificação</h2></summary><div class="prose"><p>Este programa recalcula os números citados aqui. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-005/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-005/results.json">resultados salvos</a>.</p><pre><code>python studies/NKR-PRP-005/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-PRP-002.html"><span>Anterior</span>Multiplicar não leva a lugares novos</a><a class="next" href="NKR-PRP-003.html"><span>Próximo</span>Quando a ordem muda o segundo item</a></nav></article>
+</main>
+<footer><p>Mantido por Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.pt-BR.md">Como citar</a></p></footer>
+</body>
+</html>

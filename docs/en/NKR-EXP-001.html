@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BSL2: one file, 24 disguises | Neckermen Research Lab</title><meta name="description" content="Can rearranging bytes help a general compressor? Yes against Zstandard, by 11.85%. No against XZ or, for audio, FLAC.">
+<meta property="og:title" content="BSL2: one file, 24 disguises | Neckermen Research Lab"><meta property="og:description" content="Can rearranging bytes help a general compressor? Yes against Zstandard, by 11.85%. No against XZ or, for audio, FLAC."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-EXP-001.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/en/NKR-EXP-001.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../pt/NKR-EXP-001.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Archive</a> / Data compression / NKR-EXP-001</p><h1>BSL2: one file, 24 disguises</h1><p class="ask">Can rearranging bytes help a general compressor?</p><p class="answer">Yes against Zstandard, by 11.85%. No against XZ or, for audio, FLAC.</p>
+<p class="state"><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><strong>Measured.</strong> Original measurements of known techniques. Recorded on 24 December 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-001/README.md">Source on GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="In this study"><p>In this study</p><ol><li><a href="#summary">Summary</a></li><li><a href="#problem">Problem</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#evidence">Evidence</a></li><li><a href="#results">Results</a></li><li><a href="#limits">Limits</a></li><li><a href="#open-questions">Open questions</a></li><li><a href="#references">References</a></li></ol></nav><div class="text"><details class="sec" id="summary" open><summary><h2>Summary</h2></summary><div class="prose"><p>BSL2 rearranges the bytes of a file in 24 reversible ways, compresses each version, and keeps the smallest. On eight real files it beat the general-purpose compressor it is built on by 11.85%. It lost to XZ by 14.87%, and on the two audio recordings FLAC did much better.</p></div></details><figure class="chart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 752 264" role="img" aria-label="Eight real files" font-family="Archivo, Helvetica, Arial, sans-serif"><title>Eight real files</title><rect x="-16" y="-10" width="752" height="264" fill="var(--bg)"/><text x="0.0" y="22.0" font-size="17" fill="var(--ink)" text-anchor="start" font-weight="600">Eight real files</text><text x="178.0" y="74.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="400">XZ</text><rect x="190" y="56" width="322.3" height="26" fill="var(--pale)" stroke="var(--main)"/><text x="520.3" y="74.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="400">4,338,632</text><text x="178.0" y="114.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="700">BSL2</text><rect x="190" y="96" width="370.2" height="26" fill="var(--main)" stroke="var(--main)"/><text x="568.2" y="114.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="700">4,983,832</text><text x="178.0" y="154.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="400">Zstandard, level 9</text><rect x="190" y="136" width="392.1" height="26" fill="var(--pale)" stroke="var(--main)"/><text x="590.1" y="154.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="400">5,278,203</text><text x="178.0" y="194.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="400">Zstandard, level 3</text><rect x="190" y="176" width="420.0" height="26" fill="var(--pale)" stroke="var(--main)"/><text x="618.0" y="194.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="400">5,654,046</text><text x="190.0" y="230.0" font-size="13" fill="var(--soft)" text-anchor="start" font-weight="400">Total size in bytes. Smaller is better.</text></svg></figure><details class="sec" id="problem" open><summary><h2>Problem</h2></summary><div class="prose"><p>Can the same bytes, seen through different arithmetic relationships, reveal patterns that a general compressor misses, with the original always restored exactly?</p></div></details><details class="sec" id="foundation" open><summary><h2>Foundation</h2></summary><div class="prose"><p>The file is cut into blocks of 65,536 bytes. Each block is tried with 24 reversible transforms: grouping bits or bytes by position, XOR with the previous word, differences between neighbours, and combinations of these. Every version goes through Zstandard at level 3 and the smallest is kept, or the raw block if nothing helps. All headers are counted.</p></div></details><details class="sec" id="evidence" open><summary><h2>Evidence</h2></summary><div class="prose"><p>Total size of eight real files, 17,282,049 bytes in all:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Method</th>
+<th style="text-align: right;">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">XZ, preset 6</td>
+<td style="text-align: right;">4,338,632</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>BSL2</strong></td>
+<td style="text-align: right;"><strong>4,983,832</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Zstandard, level 9</td>
+<td style="text-align: right;">5,278,203</td>
+</tr>
+<tr>
+<td style="text-align: left;">Zstandard, level 3</td>
+<td style="text-align: right;">5,654,046</td>
+</tr>
+<tr>
+<td style="text-align: left;">Zstandard, level 3, same blocks</td>
+<td style="text-align: right;">5,896,140</td>
+</tr>
+</tbody>
+</table></div></div></details><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><p>The gain came mostly from two audio recordings, where taking differences between neighbouring samples works well. On a CSV, a Python source file and a PDF, no transform helped and BSL2 stored exactly what the block baseline stored.</p></div></details><details class="sec" id="limits" open><summary><h2>Limits</h2></summary><div class="prose"><p>The eight files are a small and convenient sample. FLAC produced 645,287 and 87,348 bytes on the two recordings, against 920,279 and 163,630 for BSL2. Timings were single observations. The decoder is a research prototype for trusted files.</p></div></details><details class="sec" id="open-questions" open><summary><h2>Open questions</h2></summary><div class="prose"><ul>
+<li>Do the gains hold on a standard collection of files chosen by someone else?</li>
+</ul></div></details><details class="sec" id="references" open><summary><h2>References</h2></summary><div class="prose"><ul>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/BSL2_RESEARCH.md">Full report, with every file and hash</a></li>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/results.json">Measurements</a> and <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl_v2.py">code</a></li>
+<li><a href="https://doi.org/10.1016/j.ascom.2015.07.002">Masui et al. (2015). A compression scheme for radio data in high performance computing</a></li>
+</ul></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-NTE-002.html"><span>Previous</span>Missing is not zero</a><a class="next" href="NKR-EXP-002.html"><span>Next</span>BSA: storing only the surprise</a></nav></article>
+</main>
+<footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
+</body>
+</html>

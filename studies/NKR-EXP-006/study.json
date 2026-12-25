@@ -1,0 +1,21 @@
+{
+  "id": "NKR-EXP-006",
+  "order": 5,
+  "field": "math",
+  "subfield": "comb",
+  "evidence": "measured",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+    "en": "The shortest way to a power",
+    "pt": "O caminho mais curto até uma potência"
+  },
+  "question": {
+    "en": "How far is the usual method from the fewest multiplications?",
+    "pt": "A que distância o método usual fica do mínimo de multiplicações?"
+  },
+  "answer": {
+    "en": "At most four steps up to exponent 256, and none for 121 of them.",
+    "pt": "No máximo quatro passos até o expoente 256, e nenhum em 121 deles."
+  }
+}

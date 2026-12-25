@@ -1,0 +1,342 @@
+[
+ {
+  "id": "NKR-PRP-002",
+  "field": "math",
+  "subfield": "number",
+  "evidence": "proved",
+  "novelty": "elementary",
+  "date": "2026-12-24",
+  "title": {
+   "en": "Multiplying takes you nowhere new",
+   "pt": "Multiplicar não leva a lugares novos"
+  },
+  "question": {
+   "en": "Which numbers can you build by adding and multiplying?",
+   "pt": "Que números dá para construir somando e multiplicando?"
+  },
+  "answer": {
+   "en": "From positive whole numbers, exactly those you can build by adding alone.",
+   "pt": "A partir de inteiros positivos, exatamente os que já se constroem só com somas."
+  }
+ },
+ {
+  "id": "NKR-PRP-005",
+  "field": "math",
+  "subfield": "number",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+   "en": "From subtraction to remainder",
+   "pt": "Da subtração ao resto"
+  },
+  "question": {
+   "en": "What does a division skip in Euclid’s algorithm?",
+   "pt": "O que uma divisão pula no algoritmo de Euclides?"
+  },
+  "answer": {
+   "en": "Whole runs of repeated subtraction: on average 65 steps become 8 for n = 30,000.",
+   "pt": "Fases inteiras de subtração repetida: em média, 65 passos viram 8 para n = 30.000."
+  }
+ },
+ {
+  "id": "NKR-PRP-003",
+  "field": "math",
+  "subfield": "algebra",
+  "evidence": "proved",
+  "novelty": "elementary",
+  "date": "2026-12-24",
+  "title": {
+   "en": "When order changes the second item",
+   "pt": "Quando a ordem muda o segundo item"
+  },
+  "question": {
+   "en": "Remove repeats, then transform, or the other way round?",
+   "pt": "Retirar repetidos e depois transformar, ou o contrário?"
+  },
+  "answer": {
+   "en": "The final set is the same. The second item changes exactly when the first two distinct values collide.",
+   "pt": "O conjunto final é o mesmo. O segundo item muda exatamente quando os dois primeiros valores distintos colidem."
+  }
+ },
+ {
+  "id": "NKR-PRP-001",
+  "field": "math",
+  "subfield": "comb",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+   "en": "What testing in pairs cannot see",
+   "pt": "O que o teste em pares não enxerga"
+  },
+  "question": {
+   "en": "If no single part and no pair works, can three together?",
+   "pt": "Se nenhuma parte e nenhum par funciona, as três juntas podem funcionar?"
+  },
+  "answer": {
+   "en": "Yes. For any n, a target can need all n parts while any n − 1 of them say nothing.",
+   "pt": "Sim. Para qualquer n, um alvo pode exigir as n partes enquanto quaisquer n − 1 não dizem nada."
+  }
+ },
+ {
+  "id": "NKR-EXP-006",
+  "field": "math",
+  "subfield": "comb",
+  "evidence": "measured",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+   "en": "The shortest way to a power",
+   "pt": "O caminho mais curto até uma potência"
+  },
+  "question": {
+   "en": "How far is the usual method from the fewest multiplications?",
+   "pt": "A que distância o método usual fica do mínimo de multiplicações?"
+  },
+  "answer": {
+   "en": "At most four steps up to exponent 256, and none for 121 of them.",
+   "pt": "No máximo quatro passos até o expoente 256, e nenhum em 121 deles."
+  }
+ },
+ {
+  "id": "NKR-HYP-001",
+  "field": "math",
+  "subfield": "context",
+  "evidence": "open",
+  "novelty": "conjecture",
+  "date": "2026-12-24",
+  "title": {
+   "en": "Two wrong moves, one right answer",
+   "pt": "Dois movimentos errados, uma resposta certa"
+  },
+  "question": {
+   "en": "Can two operations that fail alone succeed together?",
+   "pt": "Duas operações que falham sozinhas podem acertar juntas?"
+  },
+  "answer": {
+   "en": "Yes, it can happen. How to find useful pairs in new problems is still open.",
+   "pt": "Sim, pode acontecer. Como encontrar pares úteis em problemas novos ainda está em aberto."
+  }
+ },
+ {
+  "id": "NKR-PRP-004",
+  "field": "stats",
+  "subfield": "prob",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+   "en": "Jumping a thousand steps ahead",
+   "pt": "Saltar mil passos à frente"
+  },
+  "question": {
+   "en": "Must you simulate every step of a two-state system?",
+   "pt": "É preciso simular cada passo de um sistema de dois estados?"
+  },
+  "answer": {
+   "en": "No. One formula gives the state after any number of steps.",
+   "pt": "Não. Uma fórmula dá o estado depois de qualquer número de passos."
+  }
+ },
+ {
+  "id": "NKR-CEX-001",
+  "field": "stats",
+  "subfield": "infer",
+  "evidence": "refuted",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+   "en": "Right on every test and still wrong",
+   "pt": "Certa em todos os testes e mesmo assim errada"
+  },
+  "question": {
+   "en": "If a rule passes every test, is it the right rule?",
+   "pt": "Se uma regra passa em todos os testes, ela é a regra certa?"
+  },
+  "answer": {
+   "en": "Not by itself. After 100 random passes, up to 2.95% failures remain compatible.",
+   "pt": "Não só por isso. Após 100 acertos sorteados, ainda cabem até 2,95% de falhas."
+  }
+ },
+ {
+  "id": "NKR-NTE-001",
+  "field": "stats",
+  "subfield": "infer",
+  "evidence": "example",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+   "en": "Accuracy without coverage",
+   "pt": "Acerto sem cobertura"
+  },
+  "question": {
+   "en": "Is getting every attempted answer right enough?",
+   "pt": "Acertar tudo o que se tentou é suficiente?"
+  },
+  "answer": {
+   "en": "No. Say how much was attempted, then weigh the cost of a mistake.",
+   "pt": "Não. Diga quanto foi tentado e depois pese o custo de um erro."
+  }
+ },
+ {
+  "id": "NKR-CEX-002",
+  "field": "algo",
+  "subfield": "struct",
+  "evidence": "refuted",
+  "novelty": "elementary",
+  "date": "2026-12-24",
+  "title": {
+   "en": "Running totals that cannot be undone",
+   "pt": "Acumulados que não se desfazem"
+  },
+  "question": {
+   "en": "Does the trick for sums also work for the minimum?",
+   "pt": "O truque que funciona para somas funciona para o mínimo?"
+  },
+  "answer": {
+   "en": "No. It works exactly for operations in which equal results force equal parts.",
+   "pt": "Não. Funciona exatamente nas operações em que resultados iguais obrigam partes iguais."
+  }
+ },
+ {
+  "id": "NKR-PRP-006",
+  "field": "dist",
+  "subfield": "rel",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+   "en": "When failures share a cause",
+   "pt": "Quando as falhas têm a mesma causa"
+  },
+  "question": {
+   "en": "Are four reliable machines as safe as they look?",
+   "pt": "Quatro máquinas confiáveis são tão seguras quanto parecem?"
+  },
+  "answer": {
+   "en": "Not if they can fail together. The better the machines, the more the shared cause dominates.",
+   "pt": "Não, se puderem falhar juntas. Quanto melhores as máquinas, mais a causa comum domina."
+  }
+ },
+ {
+  "id": "NKR-NTE-002",
+  "field": "dist",
+  "subfield": "ledger",
+  "evidence": "example",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+   "en": "Missing is not zero",
+   "pt": "Ausente não é zero"
+  },
+  "question": {
+   "en": "Does a missing fee count as zero?",
+   "pt": "Uma taxa ausente vale zero?"
+  },
+  "answer": {
+   "en": "No. Report the known sum with its coverage, or give an interval.",
+   "pt": "Não. Informe a soma conhecida com a cobertura, ou dê um intervalo."
+  }
+ },
+ {
+  "id": "NKR-EXP-001",
+  "field": "comp",
+  "subfield": "codec",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-24",
+  "title": {
+   "en": "BSL2: one file, 24 disguises",
+   "pt": "BSL2: um arquivo, 24 disfarces"
+  },
+  "question": {
+   "en": "Can rearranging bytes help a general compressor?",
+   "pt": "Reorganizar bytes ajuda um compressor geral?"
+  },
+  "answer": {
+   "en": "Yes against Zstandard, by 11.85%. No against XZ or, for audio, FLAC.",
+   "pt": "Sim contra o Zstandard, por 11,85%. Não contra o XZ nem, em áudio, contra o FLAC."
+  }
+ },
+ {
+  "id": "NKR-EXP-002",
+  "field": "comp",
+  "subfield": "codec",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-24",
+  "title": {
+   "en": "BSA: storing only the surprise",
+   "pt": "BSA: guardar só a surpresa"
+  },
+  "question": {
+   "en": "How close can simple prediction get to FLAC?",
+   "pt": "Até onde uma previsão simples chega perto do FLAC?"
+  },
+  "answer": {
+   "en": "Within 5.51% on six recordings. FLAC won on every one.",
+   "pt": "A 5,51% em seis gravações. O FLAC venceu em todas."
+  }
+ },
+ {
+  "id": "NKR-EXP-003",
+  "field": "comp",
+  "subfield": "codec",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-24",
+  "title": {
+   "en": "BSL3: differences of differences",
+   "pt": "BSL3: diferenças das diferenças"
+  },
+  "question": {
+   "en": "Did larger blocks make every file smaller?",
+   "pt": "Blocos maiores deixaram todos os arquivos menores?"
+  },
+  "answer": {
+   "en": "No. The total fell 4.91% against BSL2, but a PNG grew by 49 bytes.",
+   "pt": "Não. O total caiu 4,91% em relação ao BSL2, mas um PNG cresceu 49 bytes."
+  }
+ },
+ {
+  "id": "NKR-EXP-004",
+  "field": "comp",
+  "subfield": "limits",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-24",
+  "title": {
+   "en": "A bad sample in the middle",
+   "pt": "Uma amostra ruim no meio"
+  },
+  "question": {
+   "en": "What if the only part you look at is the odd one out?",
+   "pt": "E se a única parte que você olha for a exceção?"
+  },
+  "answer": {
+   "en": "The wrong transform wins and the output grows almost sevenfold.",
+   "pt": "A transformação errada vence e a saída cresce quase sete vezes."
+  }
+ },
+ {
+  "id": "NKR-EXP-005",
+  "field": "comp",
+  "subfield": "limits",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-24",
+  "title": {
+   "en": "Which neighbour predicts best?",
+   "pt": "Qual vizinho prevê melhor?"
+  },
+  "question": {
+   "en": "With eight interleaved sensors, how far back should you look?",
+   "pt": "Com oito sensores intercalados, quantas posições atrás olhar?"
+  },
+  "answer": {
+   "en": "Eight. It cut the size by 72.6%, while one position back made it worse.",
+   "pt": "Oito. Isso reduziu o tamanho em 72,6%, e uma posição atrás piorou."
+  }
+ }
+]

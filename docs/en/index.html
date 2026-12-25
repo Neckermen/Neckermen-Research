@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neckermen Research Lab</title><meta name="description" content="Independent research in mathematics and computing. Each record says what was proved, what was measured, and where it stops holding.">
+<meta property="og:title" content="Neckermen Research Lab"><meta property="og:description" content="Independent research in mathematics and computing. Each record says what was proved, what was measured, and where it stops holding."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/pt/index.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/en/index.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../pt/index.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
+<main id="main">
+<section class="hero"><div class="say"><h1>Independent research in mathematics and computing</h1><p>Each record says what was proved, what was measured, and where it stops holding.</p><a class="button" href="#archive">Browse the archive</a></div>
+<figure class="play"><div data-widget="field" data-n="96" data-seeds="11 15 24"></div><figcaption>Combine the magenta numbers by adding and multiplying, as often as you like. Blue squares can be reached. Empty ones never can. <span class="hint">Press any square to add or remove a starting number.</span> <a href="NKR-PRP-002.html">Why multiplying does not help</a></figcaption></figure></section>
+<section id="archive"><h2>Browse the archive</h2><div class="filters"><label class="find"><span>Search the archive</span><input type="search" id="q" autocomplete="off"></label><div class="chips" role="group" aria-label="Evidence"><button type="button" class="chip" data-kind="" aria-pressed="true">All</button><button type="button" class="chip" data-kind="proved" aria-pressed="false"><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg>Proved</button><button type="button" class="chip" data-kind="refuted" aria-pressed="false"><svg class="mark refuted" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 2h13L2 15z"/><path d="M18 5v13H5z"/></svg>Refuted</button><button type="button" class="chip" data-kind="measured" aria-pressed="false"><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg>Measured</button><button type="button" class="chip" data-kind="open" aria-pressed="false"><svg class="mark open" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M18 7V2H2v16h16v-5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>Open hypothesis</button><button type="button" class="chip" data-kind="example" aria-pressed="false"><svg class="mark example" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="3" y="3" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="8" width="4" height="4"/></svg>Worked example</button></div></div>
+<div class="tree"><details class="field"><summary><h3>Mathematics</h3><span class="n">6 records</span></summary><div class="subs"><details class="sub" open><summary>Number theory</summary><details class="study" data-evidence="proved" data-find="nkr-prp-002 multiplying takes you nowhere new which numbers can you build by adding and multiplying? from positive whole numbers, exactly those you can build by adding alone. mathematics number theory proved"><summary><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><span class="q">Which numbers can you build by adding and multiplying?</span><span class="ev">Proved</span></summary><div class="open"><p class="answer">From positive whole numbers, exactly those you can build by adding alone.</p><a class="go" href="NKR-PRP-002.html">Read the full study</a><span class="id">NKR-PRP-002</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>Start with a few positive whole numbers and combine them as often as you like by adding and multiplying. Multiplication feels as if it should take you to new places. It never does: every number you can reach, you could already reach by adding alone. From 3 and 5, the only numbers out of reach are 1, 2, 4 and 7.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>Given starting numbers, called seeds, which numbers can be built with sums and products, in any amount? Can we tell that a target is impossible without searching?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>Let S be a set of positive integers. Write ⟨S⟩ for all the sums of one or more elements of S, repetition allowed. When the elements of S have no common divisor other than 1, ⟨S⟩ together with 0 is called a numerical semigroup, and only finitely many numbers are missing from it.</p></div></details><details class="part"><summary>Proof</summary><div class="prose"><p><strong>Proposition.</strong> The numbers reachable from S by sums and products are exactly ⟨S⟩.</p>
+<p>Everything in ⟨S⟩ is reachable, since sums are allowed. For the other direction it is enough to see that ⟨S⟩ is already closed under both operations. A sum of two sums of seeds is a sum of seeds. For a product, let a and b be in ⟨S⟩. Then a·b = b + b + … + b, with a terms, and that is again a sum of seeds. ∎</p>
+<p><strong>Two consequences.</strong> If g divides every seed, it divides everything reachable, so 7 is impossible from 2, 4 and 6. If the seeds have no common divisor, every number beyond some point is reachable. For two such seeds a and b, the last gap is a·b − a − b, a classical result.</p></div></details><details class="part"><summary>Results</summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Seeds</th>
+<th style="text-align: left;">Numbers never reached</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">3, 5</td>
+<td style="text-align: left;">1, 2, 4, 7</td>
+</tr>
+<tr>
+<td style="text-align: left;">6, 10, 15</td>
+<td style="text-align: left;">1, 2, 3, 4, 5, 7, 8, 9, 11, 13, 14, 17, 19, 23, 29</td>
+</tr>
+<tr>
+<td style="text-align: left;">2, 4, 6</td>
+<td style="text-align: left;">every odd number</td>
+</tr>
+</tbody>
+</table></div>
+<p>An independent program that really applies both operations agreed with the proposition for all 575 sets of up to three seeds between 1 and 15, checked up to 200.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>The argument needs positive integers. From −2 alone, sums give only negative even numbers, while (−2)·(−2) = 4. From 1/2, the product 1/4 is not a sum of halves. The proposition also says nothing about how many steps a target takes, and there multiplication does help.</p>
+<p>The proof is two lines long and the ingredients are standard. We did not find this exact statement in our search, and we claim no priority.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>For a given set of seeds, how much shorter do constructions get when products are allowed?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1007/978-1-4419-0160-6">Rosales and García-Sánchez (2009). Numerical semigroups</a></li>
+<li><a href="https://mathworld.wolfram.com/NumericalSemigroup.html">Numerical semigroup, MathWorld</a>, with the gaps of 3 and 5</li>
+</ul></div></details></div></div></details><details class="study" data-evidence="proved" data-find="nkr-prp-005 from subtraction to remainder what does a division skip in euclid’s algorithm? whole runs of repeated subtraction: on average 65 steps become 8 for n = 30,000. mathematics number theory proved"><summary><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><span class="q">What does a division skip in Euclid’s algorithm?</span><span class="ev">Proved</span></summary><div class="open"><p class="answer">Whole runs of repeated subtraction: on average 65 steps become 8 for n = 30,000.</p><a class="go" href="NKR-PRP-005.html">Read the full study</a><span class="id">NKR-PRP-005</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>To find the largest number that divides both a and b, you can keep subtracting the smaller from the larger. Watch closely and most of the work is repetition: subtracting the same number again and again. Skipping that repetition is exactly what a division with remainder does. This record derives the shortcut, proves that it is safe, and counts what it saves.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>When does a loop of repeated subtractions collapse into a single step, and how much does that save?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>For integers a ≥ 0 and b &gt; 0, write a = q·b + r with 0 ≤ r &lt; b. The number q is the quotient and r the remainder.</p></div></details><details class="part"><summary>Proof</summary><div class="prose"><p><strong>The jump.</strong> Subtracting b from a, k times, gives a − k·b. While k &lt; q, the value is still at least b, so the loop goes on. At k = q the value is r &lt; b, and the loop stops. The whole phase takes q subtractions and leaves r.</p>
+<p><strong>The answer is preserved.</strong> Any number that divides a and b divides r = a − q·b. Any number that divides b and r divides a = q·b + r. So the pairs (a, b) and (b, r) have the same common divisors.</p>
+<p><strong>It ends.</strong> Each step replaces the second number by a smaller one that is never negative. ∎</p>
+<p><strong>The count.</strong> Subtraction takes as many steps as the sum of all the quotients. Division takes as many steps as there are quotients.</p></div></details><details class="part"><summary>Results</summary><div class="prose"><p>Average steps over every m from 1 to n, for a fixed n:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">Subtractions</th>
+<th style="text-align: right;">Divisions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">15.79</td>
+<td style="text-align: right;">3.57</td>
+</tr>
+<tr>
+<td style="text-align: right;">1,000</td>
+<td style="text-align: right;">32.52</td>
+<td style="text-align: right;">5.42</td>
+</tr>
+<tr>
+<td style="text-align: right;">10,000</td>
+<td style="text-align: right;">55.62</td>
+<td style="text-align: right;">7.34</td>
+</tr>
+<tr>
+<td style="text-align: right;">30,000</td>
+<td style="text-align: right;">65.01</td>
+<td style="text-align: right;">7.97</td>
+</tr>
+</tbody>
+</table></div>
+<p>Yao and Knuth proved that the average number of subtractions grows like (6/π²)·(ln n)². For n = 30,000 that leading term is 64.61.</p>
+<p>The extremes tell the story. For 1,000,000 and 1, subtraction takes 1,000,000 steps and division takes 1. For the neighbouring Fibonacci numbers 1,346,269 and 832,040, it is 30 against 29: every quotient but the last is 1, so there is almost nothing to skip.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>This is Euclid’s algorithm, over two thousand years old. Nothing here is new. The counts are steps, not time, since a division costs more than a subtraction. The averages were computed for single values of n and oscillate from one n to the next. The jump also needs b &gt; 0: with b = 0 subtraction makes no progress, and with b &lt; 0 the value grows.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>Which other loops hide a phase that a single known operation can replace, and how can that be recognised from their behaviour alone?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1073/pnas.72.12.4720">Yao and Knuth (1975). Analysis of the subtractive algorithm for greatest common divisors</a></li>
+<li><a href="https://www.mathstat.dal.ca/FQ/Scanned/30-1/knopfmacher.pdf">Knopfmacher (1992). Elementary properties of the subtractive Euclidean algorithm</a></li>
+</ul></div></details></div></div></details></details><details class="sub" open><summary>Algebra</summary><details class="study" data-evidence="proved" data-find="nkr-prp-003 when order changes the second item remove repeats, then transform, or the other way round? the final set is the same. the second item changes exactly when the first two distinct values collide. mathematics algebra proved"><summary><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><span class="q">Remove repeats, then transform, or the other way round?</span><span class="ev">Proved</span></summary><div class="open"><p class="answer">The final set is the same. The second item changes exactly when the first two distinct values collide.</p><a class="go" href="NKR-PRP-003.html">Read the full study</a><span class="id">NKR-PRP-003</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>Take a list, remove the repeated values, and replace each number by its absolute value. Does it matter which you do first? For the final set of values, no. For the position of an item, yes: the second item changes exactly when the first two distinct numbers are mapped to the same value, such as −2 and 2.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>Two processing steps are often swapped because they “do the same thing in either order”. When is that true for removing repeats and applying a function?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>For a list x, let D(x) keep only the first occurrence of each value, in order. Let f(x) apply a function f to every item. So D(3, 3, −3, 5) = (3, −3, 5), and with f the absolute value, f(D(x)) = (3, 3, 5) while D(f(x)) = (3, 5).</p></div></details><details class="part"><summary>Proof</summary><div class="prose"><p><strong>1. One extra clean-up makes the order irrelevant.</strong> D(f(D(x))) = D(f(x)) for every list and every function. Removing from x a later copy of a value v removes from f(x) a later copy of f(v). Removing a later copy never changes which first occurrences exist, nor their order. ∎</p>
+<p><strong>2. When the second item differs.</strong> Let d₁ and d₂ be the first two distinct values of x. Compare the second item of f(D(x)) with the second item of D(f(x)). They differ if and only if f(d₁) = f(d₂).</p>
+<p>The second item of f(D(x)) is f(d₂). If f(d₁) ≠ f(d₂), then f(d₂) is also the second distinct value to appear in f(x), so the two agree. If f(d₁) = f(d₂), then in D(f(x)) the second item is some value different from f(d₁), or does not exist, so they differ. ∎</p>
+<p><strong>Consequence.</strong> If f never sends two different values to the same one, the order never matters.</p></div></details><details class="part"><summary>Results</summary><div class="prose"><p>On all 19,531 lists of up to six integers from −2 to 2, with f the absolute value, the second item differed in 3,900. The criterion predicted exactly those. The smallest case is (−2, 2): one order gives 2, and the other has no second item.</p>
+<p>A related trap is that removing repeats also loses quantities. The negatives of (−2, −2, 1) add up to −4. After removing repeats they add up to −2.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>Part 1 is a familiar property of list operations and part 2 is elementary. No priority is claimed. The criterion is for the second item. Later positions need the same argument applied to more values.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>What is the simplest criterion for the k-th item?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1145/99370.99404">Wadler (1989). Theorems for free!</a> General laws for swapping a function with a list operation.</li>
+</ul></div></details></div></div></details></details><details class="sub" open><summary>Combinatorics</summary><details class="study" data-evidence="proved" data-find="nkr-prp-001 what testing in pairs cannot see if no single part and no pair works, can three together? yes. for any n, a target can need all n parts while any n − 1 of them say nothing. mathematics combinatorics proved"><summary><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><span class="q">If no single part and no pair works, can three together?</span><span class="ev">Proved</span></summary><div class="open"><p class="answer">Yes. For any n, a target can need all n parts while any n − 1 of them say nothing.</p><a class="go" href="NKR-PRP-001.html">Read the full study</a><span class="id">NKR-PRP-001</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>Testing parts one by one, or two by two, can miss a solution that needs three. Here is a goal that no single operation and no pair can reach, while all three together reach it easily. The general version: for any n, there is a target about which any n − 1 components say nothing at all, and all n say everything.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>Suppose you want to know which components of a method matter. You remove them one at a time, or try them in pairs. What can that kind of test never see?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>Let v(S) = 1 if some sequence built only from the components in S reaches the goal, and 0 otherwise.</p>
+<ul>
+<li>The <strong>Shapley value</strong> of a component is its average contribution over every order in which components can join.</li>
+<li>The <strong>interaction</strong> of two components is v(AB) − v(A) − v(B) + v(∅). It is positive when they need each other and negative when either one is enough.</li>
+</ul></div></details><details class="part"><summary>Proof</summary><div class="prose"><p><strong>Equal credit, opposite situations.</strong> Case 1: both A and B are required, so v(A) = v(B) = 0 and v(AB) = 1. Case 2: either one is enough, so v(A) = v(B) = v(AB) = 1. By symmetry each component gets Shapley value 1/2 in both cases. The interaction is +1 in the first and −1 in the second. Credit alone cannot tell teammates from substitutes. ∎</p>
+<p><strong>Three that only work together.</strong> On the integers from −3 to 3, with sequences of up to three steps, the goal is 2|x| + 1 and the operations are double, absolute value and add one. Trying every sequence shows that no proper subset of the operations reaches the goal. Two sequences reach it, and both use all three.</p>
+<p><strong>Any size.</strong> Let the target be the parity of n independent fair bits. Fix any n − 1 of them. Flipping the missing bit pairs up the remaining cases with opposite parity, so the parity is still a fair bit. Any n − 1 components carry zero information and all n carry one full bit. ∎</p></div></details><details class="part"><summary>Results</summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Operations available</th>
+<th style="text-align: right;">Sequences that reach 2∣x∣ + 1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Any one of the three</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Any two of the three</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Double, absolute value, add one</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table></div>
+<p>In this example every interaction of order one and two is zero. Only the third-order term is not.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>This is a known fact about cooperative games and about parity, shown here with a small example that can be checked by hand. The enumeration covers seven integers and three steps. With longer sequences other solutions could exist.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>In problems that arise naturally, how often do interactions of order three or more decide the outcome?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1515/9781400881970-018">Shapley (1953). A value for n-person games</a></li>
+<li><a href="https://doi.org/10.1007/s001820050125">Grabisch and Roubens (1999). An axiomatic approach to the concept of interaction among players in cooperative games</a></li>
+<li><a href="https://arxiv.org/abs/1004.2515">Williams and Beer (2010). Nonnegative decomposition of multivariate information</a></li>
+</ul></div></details></div></div></details><details class="study" data-evidence="measured" data-find="nkr-exp-006 the shortest way to a power how far is the usual method from the fewest multiplications? at most four steps up to exponent 256, and none for 121 of them. mathematics combinatorics measured"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">How far is the usual method from the fewest multiplications?</span><span class="ev">Measured</span></summary><div class="open"><p class="answer">At most four steps up to exponent 256, and none for 121 of them.</p><a class="go" href="NKR-EXP-006.html">Read the full study</a><span class="id">NKR-EXP-006</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>How few multiplications does it take to compute a¹⁵? The usual method, squaring and multiplying by the binary digits, needs 6. The best possible is 5. We found the true minimum for every exponent up to 256. The usual method is already optimal for 121 of them and wastes at most four steps.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>Computing aⁿ by multiplying earlier powers is the same as building n by adding earlier numbers, starting from 1. Such a list is called an addition chain. How far is the binary method from the shortest chain? What if two powers are needed at once?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>An addition chain for n starts at 1 and ends at n, and each entry is the sum of two earlier ones, possibly the same one twice. For 15, the binary method takes 6 additions, and 1, 2, 4, 5, 10, 15 takes 5.</p>
+<p>The binary method costs one doubling per binary digit after the first, plus one addition for each further digit equal to 1.</p></div></details><details class="part"><summary>Evidence</summary><div class="prose"><p>We searched all chains of each length in turn, starting from the smallest possible length. Branches were cut only when repeated doubling could no longer reach the target, so the first chain found is a shortest one. The first twenty values match the published sequence.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Extra steps of the binary method</th>
+<th style="text-align: right;">Exponents from 1 to 256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">121</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">34</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table></div></div></details><details class="part"><summary>Results</summary><div class="prose"><p>On average the binary method uses 9.04 steps and the shortest chain 8.37. The first exponent where it wastes a step is 15. The worst up to 256 is 255, with 14 steps against 10.</p>
+<p><strong>Sharing work matters more.</strong> For the 741 pairs of different exponents from 2 to 40, one chain that reaches both needs 6.37 steps on average. Two separate shortest chains need 10.21. For 23 and 31 it is 8 against 13.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>The lengths for single exponents are known and tabulated far beyond 256. The averages over pairs are our own count, for that small range only. Fewer multiplications do not always mean less time, because squaring can be cheaper than multiplying and finding the chain has its own cost.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>How does the saving from sharing grow with the number of exponents and with their size?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://oeis.org/A003313">OEIS A003313. Length of shortest addition chain</a></li>
+<li><a href="https://doi.org/10.1137/0210047">Downey, Leong and Sethi (1981). Computing sequences with addition chains</a></li>
+<li><a href="https://wwwhomes.uni-bielefeld.de/achim/addition_chain.html">Flammenkamp. Shortest addition chains</a></li>
+</ul></div></details></div></div></details></details><details class="sub" open><summary>Contextual utility</summary><details class="study" data-evidence="open" data-find="nkr-hyp-001 two wrong moves, one right answer can two operations that fail alone succeed together? yes, it can happen. how to find useful pairs in new problems is still open. mathematics contextual utility open hypothesis"><summary><svg class="mark open" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M18 7V2H2v16h16v-5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg><span class="q">Can two operations that fail alone succeed together?</span><span class="ev">Open hypothesis</span></summary><div class="open"><p class="answer">Yes, it can happen. How to find useful pairs in new problems is still open.</p><a class="go" href="NKR-HYP-001.html">Read the full study</a><span class="id">NKR-HYP-001</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>A move that fails on its own can still be part of a solution. On a four-position dial, one step forward misses the goal of ending where you started, and so does one step back. One after the other, they succeed from every position. This record proves that such cases exist. Whether they can be found systematically in new problems is an open hypothesis.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>Can an operation discarded for one problem become useful in another context, or in combination with other operations? Can judging a whole algorithm hide the value of one of its parts?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>Let U(f, c) be the usefulness of operation f in context c, for a stated measure, baseline and resource budget. The context includes the task, the input distribution, the goal and the constraints.</p>
+<p>Suppose f was tested only on a subset S of all contexts C, and U(f, c) = 0 for every c in S. It does not follow that U(f, c) = 0 on the rest of C. Take C = {0, 1}, S = {0} and U(f, c) = c. This limits what can be inferred. It does not say that every operation is useful somewhere.</p></div></details><details class="part"><summary>Hypothesis</summary><div class="prose"><ul>
+<li>Parts of low-performing algorithms can improve solutions in specific contexts.</li>
+<li>Combinations of discarded parts can beat conventional alternatives on an equal budget.</li>
+<li>Keeping negative results helps to map where a method is valid.</li>
+</ul>
+<p>A fair test fixes tasks, measures and budgets in advance. It separates development from evaluation, compares against conventional search, single parts and random controls, repeats on independent families of problems, and publishes the failures.</p></div></details><details class="part"><summary>Proof</summary><div class="prose"><p><strong>The dial.</strong> Let X be uniform on {0, 1, 2, 3}. The goal is to return X, blind guessing scores 1/4, and usefulness is accuracy minus 1/4. Let A(x) = (x + 1) mod 4 and B(x) = (x − 1) mod 4. Neither ever returns x, so U(A) = U(B) = −1/4. But B(A(x)) = x for all x, so U(B∘A) = 1 − 1/4 = 3/4. ∎</p>
+<p><strong>Zero information each, everything together.</strong> Let X and Y be independent fair bits and Z = X XOR Y. Knowing X alone leaves Z a fair bit, and the same holds for Y, so I(X; Z) = I(Y; Z) = 0. Knowing both determines Z, so I((X, Y); Z) = 1 bit. ∎</p></div></details><details class="part"><summary>Results</summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Usefulness</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">One step forward</td>
+<td style="text-align: right;">−1/4</td>
+</tr>
+<tr>
+<td style="text-align: left;">One step back</td>
+<td style="text-align: right;">−1/4</td>
+</tr>
+<tr>
+<td style="text-align: left;">Forward, then back</td>
+<td style="text-align: right;">3/4</td>
+</tr>
+</tbody>
+</table></div></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>Both examples were built to show the effect. They prove that it can happen, and say nothing about how often it does. No general advantage has been measured. The XOR example is a classic.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>How frequent are such pairs in problems nobody designed for the purpose?</li>
+<li>Is there a test on single parts that predicts which combinations are worth trying? <a href="NKR-PRP-001.html">NKR-PRP-001</a> shows that no such test can work in every case.</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x">Shannon (1948). A mathematical theory of communication</a></li>
+<li><a href="https://doi.org/10.1109/4235.585893">Wolpert and Macready (1997). No free lunch theorems for optimization</a></li>
+<li><a href="https://arxiv.org/abs/1004.2515">Williams and Beer (2010). Nonnegative decomposition of multivariate information</a></li>
+</ul></div></details></div></div></details></details></div></details><details class="field"><summary><h3>Probability and statistics</h3><span class="n">3 records</span></summary><div class="subs"><details class="sub" open><summary>Random processes</summary><details class="study" data-evidence="proved" data-find="nkr-prp-004 jumping a thousand steps ahead must you simulate every step of a two-state system? no. one formula gives the state after any number of steps. probability and statistics random processes proved"><summary><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><span class="q">Must you simulate every step of a two-state system?</span><span class="ev">Proved</span></summary><div class="open"><p class="answer">No. One formula gives the state after any number of steps.</p><a class="go" href="NKR-PRP-004.html">Read the full study</a><span class="id">NKR-PRP-004</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>A machine is either working or broken, and each day it switches with fixed chances. To know its state in 1,000 days there is no need to simulate 1,000 days. One short formula jumps straight there. The same formula shows when the machine settles into a long-run balance and when it never does.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>A system switches between state 0 and state 1. Each step it goes from 0 to 1 with probability p, and from 1 to 0 with probability q. If it is in state 1 with probability x now, what is that probability after n steps?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>One step sends x to T(x) = p + (1 − p − q)·x, because state 1 is entered from 0 with probability p and kept with probability 1 − q.</p>
+<p>When p + q &gt; 0, exactly one value stays put under T: π = p / (p + q).</p></div></details><details class="part"><summary>Proof</summary><div class="prose"><p>Subtract π from both sides of the step: T(x) − π = (1 − p − q)·(x − π). Each step multiplies the distance to π by the same number λ = 1 − p − q. After n steps</p>
+<p>xₙ = π + λⁿ·(x₀ − π). ∎</p>
+<p>If p + q = 0, nothing ever changes and xₙ = x₀.</p>
+<p><strong>What λ tells you.</strong> If |λ| &lt; 1, the starting point is forgotten and x tends to π. If p = q = 1, then λ = −1 and the system alternates forever: 0, 1, 0, 1. The balance point π = 1/2 still exists and is never approached.</p></div></details><details class="part"><summary>Results</summary><div class="prose"><p>The formula matched step-by-step evolution in 882 cases, using exact fractions.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Chances</th>
+<th style="text-align: right;">λ</th>
+<th style="text-align: right;">Steps until 1% of the initial distance is left</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">p = 0.03, q = 0.10</td>
+<td style="text-align: right;">0.87</td>
+<td style="text-align: right;">34</td>
+</tr>
+<tr>
+<td style="text-align: left;">p = 0.30, q = 0.40</td>
+<td style="text-align: right;">0.30</td>
+<td style="text-align: right;">4</td>
+</tr>
+</tbody>
+</table></div></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>This is a textbook result, rederived and checked here. It assumes that p and q never change. If they do, the formula with the old values gives the wrong answer. It covers two states only. With more states the same idea needs the eigenvalues of a matrix.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>From a short record of observations, how reliably can we tell that p and q have changed?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1090/mbk/107">Levin and Peres (2017). Markov chains and mixing times</a></li>
+</ul></div></details></div></div></details></details><details class="sub" open><summary>Inference and evidence</summary><details class="study" data-evidence="refuted" data-find="nkr-cex-001 right on every test and still wrong if a rule passes every test, is it the right rule? not by itself. after 100 random passes, up to 2.95% failures remain compatible. probability and statistics inference and evidence refuted"><summary><svg class="mark refuted" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 2h13L2 15z"/><path d="M18 5v13H5z"/></svg><span class="q">If a rule passes every test, is it the right rule?</span><span class="ev">Refuted</span></summary><div class="open"><p class="answer">Not by itself. After 100 random passes, up to 2.95% failures remain compatible.</p><a class="go" href="NKR-CEX-001.html">Read the full study</a><span class="id">NKR-CEX-001</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>A rule can pass every test you give it and still be wrong. The sequence 1, 2, 4, 8, 16 looks like doubling, and for one famous counting problem the next number is 31. This record collects two such cases, proves that no finite set of tests can ever settle the matter alone, and shows what a clean record does allow you to say.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>When every observed case fits, how much has been established?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p><strong>Fitting</strong> a rule means agreeing with the cases that were observed. <strong>Identifying</strong> it means being the only rule that could have produced them. The second is much stronger.</p></div></details><details class="part"><summary>Proof</summary><div class="prose"><p><strong>The circle.</strong> Join n points on a circle with straight lines, with no three lines crossing at one inner point. The number of regions is C(n, 4) + C(n, 2) + 1, which gives 1, 2, 4, 8, 16, 31. It agrees with doubling five times and fails at the sixth. ∎</p>
+<p><strong>The hidden ceiling.</strong> One rule adds up the absolute values in a list. Another does the same but never goes above 16 when the list mixes signs. They agree on 2,998 test inputs: every stretch of every list of up to four numbers from −1 to 2, plus two extreme lists of 64 equal numbers. For (−9, 9) the first gives 18 and the second 16. ∎</p>
+<p><strong>In general.</strong> Let T be any finite set of tests on an infinite domain, and r any rule. Choose an input outside T and change the answer of r there alone. The new rule passes every test in T and is different from r. So a finite set of tests never identifies a rule unless something else restricts which rules are possible. ∎</p></div></details><details class="part"><summary>Results</summary><div class="prose"><p>What a clean record does give is a bound. If n cases are drawn at random from the same source as future cases, and none fails, then with 95% confidence the failure rate is at most 1 − 0.05^(1/n).</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Random tests, no failures</th>
+<th style="text-align: right;">Failure rate is at most</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">22.1%</td>
+</tr>
+<tr>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">9.5%</td>
+</tr>
+<tr>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">2.95%</td>
+</tr>
+<tr>
+<td style="text-align: right;">299</td>
+<td style="text-align: right;">1.0%</td>
+</tr>
+<tr>
+<td style="text-align: right;">1,000</td>
+<td style="text-align: right;">0.30%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rare exceptions slip through easily. If a rule fails only for lists of length 23, twelve lists with random lengths from 1 to 64 will include that length just 17.2% of the time.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>Both ideas are known. The circle problem is the classic warning, and the bound is a standard one, often shortened to 3/n. The bound holds only for independent cases drawn from the same source. It says nothing about inputs that the source never produces, which is how the hidden ceiling escapes.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>Which restrictions on the possible rules are weak enough to be believable and still strong enough to make a few tests decisive?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1080/0025570x.1996.11996383">Noy (1996). A short solution of a problem in combinatorial geometry</a></li>
+<li><a href="https://oeis.org/A000127">OEIS A000127</a>, the sequence 1, 2, 4, 8, 16, 31</li>
+<li><a href="https://doi.org/10.1001/jama.1983.03330370053031">Hanley and Lippman-Hand (1983). If nothing goes wrong, is everything all right?</a></li>
+</ul></div></details></div></div></details><details class="study" data-evidence="example" data-find="nkr-nte-001 accuracy without coverage is getting every attempted answer right enough? no. say how much was attempted, then weigh the cost of a mistake. probability and statistics inference and evidence worked example"><summary><svg class="mark example" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="3" y="3" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="8" width="4" height="4"/></svg><span class="q">Is getting every attempted answer right enough?</span><span class="ev">Worked example</span></summary><div class="open"><p class="answer">No. Say how much was attempted, then weigh the cost of a mistake.</p><a class="go" href="NKR-NTE-001.html">Read the full study</a><span class="id">NKR-NTE-001</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>Someone answers 10 questions out of 100 and gets all of them right. Someone else answers 80 and gets 72 right. Who did better? “100% accurate” hides 90 blank answers. This note shows why the two numbers belong together, and how to choose between them.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>A person or a program is allowed to skip. How should its results be compared with those of another that skips less?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>Report two rates. <strong>Accuracy</strong> is right answers divided by attempted ones. <strong>Coverage</strong> is attempted questions divided by all of them.</p></div></details><details class="part"><summary>Results</summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Attempted</th>
+<th style="text-align: right;">Right</th>
+<th style="text-align: right;">Wrong</th>
+<th style="text-align: right;">Accuracy</th>
+<th style="text-align: right;">Coverage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Cautious</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Bold</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">90%</td>
+<td style="text-align: right;">80%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The choice depends on what a mistake costs. If a right answer earns 1 point, a blank earns 0 and a mistake loses c points, the cautious score is 10 and the bold score is 72 − 8c. They tie at c = 7.75. Below that, attempting more is better. Above it, caution wins.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>The numbers are illustrative and do not come from an experiment. The calculation assumes that every question has the same value and that every mistake costs the same.</p></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1109/TIT.1970.1054406">Chow (1970). On optimum recognition error and reject tradeoff</a></li>
+</ul></div></details></div></div></details></details></div></details><details class="field"><summary><h3>Algorithms</h3><span class="n">1 record</span></summary><div class="subs"><details class="sub" open><summary>Data structures</summary><details class="study" data-evidence="refuted" data-find="nkr-cex-002 running totals that cannot be undone does the trick for sums also work for the minimum? no. it works exactly for operations in which equal results force equal parts. algorithms data structures refuted"><summary><svg class="mark refuted" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 2h13L2 15z"/><path d="M18 5v13H5z"/></svg><span class="q">Does the trick for sums also work for the minimum?</span><span class="ev">Refuted</span></summary><div class="open"><p class="answer">No. It works exactly for operations in which equal results force equal parts.</p><a class="go" href="NKR-CEX-002.html">Read the full study</a><span class="id">NKR-CEX-002</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>Keep a running total of daily sales and you can get the sales of any period with one subtraction. Try the same with a running minimum and it breaks: two different histories leave exactly the same running minima. This record gives the exact condition that separates the operations that work from those that do not.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>A list x₁, …, xₙ is combined with an operation ∗, and we store only the running results Pᵢ = x₁ ∗ … ∗ xᵢ. For which operations can any stretch of the list be recovered from what was stored?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>Assume that ∗ is associative, so grouping does not matter. A stretch from l + 1 to r has the value B = xₗ₊₁ ∗ … ∗ xᵣ, and Pᵣ = Pₗ ∗ B.</p>
+<p>Call the operation <strong>cancellative</strong> if a ∗ x = a ∗ y always forces x = y.</p></div></details><details class="part"><summary>Proof</summary><div class="prose"><p><strong>Proposition.</strong> Every stretch of every list can be recovered from the running results if and only if ∗ is cancellative.</p>
+<p>If ∗ is cancellative, only one value B satisfies Pᵣ = Pₗ ∗ B, so Pₗ and Pᵣ determine it. If ∗ is not cancellative, there are a and x ≠ y with a ∗ x = a ∗ y. The lists (a, x) and (a, y) have the same running results, but their second items differ. ∎</p>
+<p><strong>The counterexample for the minimum.</strong> (1, 8) and (1, 3) both have running minima 1, 1. The minimum of the second item is 8 in one and 3 in the other.</p></div></details><details class="part"><summary>Results</summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Operation</th>
+<th style="text-align: left;">Recovers any stretch?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Sum</td>
+<td style="text-align: left;">Yes</td>
+</tr>
+<tr>
+<td style="text-align: left;">XOR of bits</td>
+<td style="text-align: left;">Yes</td>
+</tr>
+<tr>
+<td style="text-align: left;">Product, no zeros</td>
+<td style="text-align: left;">Yes</td>
+</tr>
+<tr>
+<td style="text-align: left;">Joining text</td>
+<td style="text-align: left;">Yes</td>
+</tr>
+<tr>
+<td style="text-align: left;">Product, zeros allowed</td>
+<td style="text-align: left;">No</td>
+</tr>
+<tr>
+<td style="text-align: left;">Minimum, maximum</td>
+<td style="text-align: left;">No</td>
+</tr>
+<tr>
+<td style="text-align: left;">Greatest common divisor</td>
+<td style="text-align: left;">No</td>
+</tr>
+</tbody>
+</table></div>
+<p>Joining text is the interesting row. There is no text you can join to undo another, yet the stretch can still be recovered by cutting off the known beginning. The usual advice asks for an inverse, and cancelling is enough.</p>
+<p>When it works, it pays. For 768 random stretches of a list of 768 numbers, adding directly took 193,501 additions. Running totals took 1,536 operations, including building them.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>The usual statement asks for a group, where every element has an inverse. The refinement to cancellation is elementary and we claim no priority. The proposition says that the answer is determined, not that it is cheap to compute. Changing one item forces the later totals to be recomputed. For minimum and maximum other structures work well, such as sparse tables.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>For operations that fail, what is the least extra information per item that restores every stretch?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1002/spe.4380240306">Fenwick (1994). A new data structure for cumulative frequency tables</a></li>
+<li><a href="https://doi.org/10.1007/10719839_9">Bender and Farach-Colton (2000). The LCA problem revisited</a></li>
+<li><a href="https://byorgey.github.io/blog/posts/2025/06/23/range-queries-classified.html">Yorgey (2025). Range queries, classified</a></li>
+</ul></div></details></div></div></details></details></div></details><details class="field"><summary><h3>Distributed systems</h3><span class="n">2 records</span></summary><div class="subs"><details class="sub" open><summary>Reliability</summary><details class="study" data-evidence="proved" data-find="nkr-prp-006 when failures share a cause are four reliable machines as safe as they look? not if they can fail together. the better the machines, the more the shared cause dominates. distributed systems reliability proved"><summary><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><span class="q">Are four reliable machines as safe as they look?</span><span class="ev">Proved</span></summary><div class="open"><p class="answer">Not if they can fail together. The better the machines, the more the shared cause dominates.</p><a class="go" href="NKR-PRP-006.html">Read the full study</a><span class="id">NKR-PRP-006</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>Four servers that each fail 1% of the time look very safe together: two failing at once should happen about 0.06% of the time. Now suppose that in one case out of ten, whatever hits one hits all of them. The chance of losing two rises to 0.15%. The more reliable the machines, the more the shared cause dominates.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>A system stops when at least k of its n machines are down. Each machine fails with probability p. How much does the answer depend on whether the failures are independent?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>If failures are independent, the chance of at least k failures is the binomial tail</p>
+<p>I = Σ C(n, i)·pⁱ·(1 − p)ⁿ⁻ⁱ, for i from k to n.</p>
+<p>For a shared cause, use the simplest mixture. With probability β the whole group shares one fate, and all machines fail together with probability p. With probability 1 − β the machines are independent. This is a version of the beta-factor model used in reliability engineering. Each machine still fails with probability p, so tests on single machines cannot reveal β.</p></div></details><details class="part"><summary>Proof</summary><div class="prose"><p>Splitting on whether the fate is shared gives P = β·p + (1 − β)·I.</p>
+<p>For small p, I ≈ C(n, k)·pᵏ. With k ≥ 2 the first term shrinks like p and the second like pᵏ. So for any fixed β &gt; 0 the ratio P / I grows without limit as p tends to 0. ∎</p></div></details><details class="part"><summary>Results</summary><div class="prose"><p>Chance of losing at least two machines out of four:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Each machine fails</th>
+<th style="text-align: right;">Independent</th>
+<th style="text-align: right;">One in ten shared</th>
+<th style="text-align: right;">Always shared</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">3.44%</td>
+<td style="text-align: right;">3.90%</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td style="text-align: right;">1%</td>
+<td style="text-align: right;">0.0592%</td>
+<td style="text-align: right;">0.1533%</td>
+<td style="text-align: right;">1%</td>
+</tr>
+<tr>
+<td style="text-align: right;">0.1%</td>
+<td style="text-align: right;">0.0006%</td>
+<td style="text-align: right;">0.0105%</td>
+<td style="text-align: right;">0.1%</td>
+</tr>
+</tbody>
+</table></div>
+<p>At 0.1%, a one-in-ten shared cause makes the double failure 17.6 times more likely.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>The effect is well known in reliability engineering, and this record only makes it easy to see. The probabilities are examples and were not measured on any real system. Real shared causes often hit only part of a group, which calls for richer models.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>How many joint observations are needed to estimate β when failures are rare?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1016/0951-8320%2891%2990104-f">Mosleh (1991). Common cause failures: an analysis methodology and examples</a></li>
+<li><a href="https://ntrs.nasa.gov/citations/20240013164">Jones (2025). Common cause failures dominate and defeat redundancy</a></li>
+</ul></div></details></div></div></details></details><details class="sub" open><summary>Incomplete records</summary><details class="study" data-evidence="example" data-find="nkr-nte-002 missing is not zero does a missing fee count as zero? no. report the known sum with its coverage, or give an interval. distributed systems incomplete records worked example"><summary><svg class="mark example" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="3" y="3" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="8" width="4" height="4"/></svg><span class="q">Does a missing fee count as zero?</span><span class="ev">Worked example</span></summary><div class="open"><p class="answer">No. Report the known sum with its coverage, or give an interval.</p><a class="go" href="NKR-NTE-002.html">Read the full study</a><span class="id">NKR-NTE-002</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>Three blocks of a ledger report fees of 4, unknown and 6. The total is not 10. It is 10 plus something that nobody recorded. Treating “unknown” as zero turns a gap in the data into a false fact.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>How should a total be reported when some of its parts are missing?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>A recorded zero is a measurement. A missing value is the absence of one. Many programs store both as 0, and after that nothing can tell them apart.</p></div></details><details class="part"><summary>Results</summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">If the missing fee is</th>
+<th style="text-align: right;">The total is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">15</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both totals fit what was observed. An honest report gives the sum of what is known together with its coverage: “10 units, from 2 of 3 blocks”.</p>
+<p>If fees are known to lie between 0 and some maximum m, the total lies between 10 and 10 + m. That interval uses everything we know and invents nothing.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>The numbers are illustrative. Filling the gap with an average can be reasonable, but only if the reason for the gap has nothing to do with the value. A block that fails to report because its fee was unusual breaks that assumption.</p></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1093/biomet/63.3.581">Rubin (1976). Inference and missing data</a></li>
+</ul></div></details></div></div></details></details></div></details><details class="field"><summary><h3>Data compression</h3><span class="n">5 records</span></summary><div class="subs"><details class="sub" open><summary>Codecs</summary><details class="study" data-evidence="measured" data-find="nkr-exp-001 bsl2: one file, 24 disguises can rearranging bytes help a general compressor? yes against zstandard, by 11.85%. no against xz or, for audio, flac. data compression codecs measured"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">Can rearranging bytes help a general compressor?</span><span class="ev">Measured</span></summary><div class="open"><p class="answer">Yes against Zstandard, by 11.85%. No against XZ or, for audio, FLAC.</p><a class="go" href="NKR-EXP-001.html">Read the full study</a><span class="id">NKR-EXP-001</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>BSL2 rearranges the bytes of a file in 24 reversible ways, compresses each version, and keeps the smallest. On eight real files it beat the general-purpose compressor it is built on by 11.85%. It lost to XZ by 14.87%, and on the two audio recordings FLAC did much better.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>Can the same bytes, seen through different arithmetic relationships, reveal patterns that a general compressor misses, with the original always restored exactly?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>The file is cut into blocks of 65,536 bytes. Each block is tried with 24 reversible transforms: grouping bits or bytes by position, XOR with the previous word, differences between neighbours, and combinations of these. Every version goes through Zstandard at level 3 and the smallest is kept, or the raw block if nothing helps. All headers are counted.</p></div></details><details class="part"><summary>Evidence</summary><div class="prose"><p>Total size of eight real files, 17,282,049 bytes in all:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Method</th>
+<th style="text-align: right;">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">XZ, preset 6</td>
+<td style="text-align: right;">4,338,632</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>BSL2</strong></td>
+<td style="text-align: right;"><strong>4,983,832</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Zstandard, level 9</td>
+<td style="text-align: right;">5,278,203</td>
+</tr>
+<tr>
+<td style="text-align: left;">Zstandard, level 3</td>
+<td style="text-align: right;">5,654,046</td>
+</tr>
+<tr>
+<td style="text-align: left;">Zstandard, level 3, same blocks</td>
+<td style="text-align: right;">5,896,140</td>
+</tr>
+</tbody>
+</table></div></div></details><details class="part"><summary>Results</summary><div class="prose"><p>The gain came mostly from two audio recordings, where taking differences between neighbouring samples works well. On a CSV, a Python source file and a PDF, no transform helped and BSL2 stored exactly what the block baseline stored.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>The eight files are a small and convenient sample. FLAC produced 645,287 and 87,348 bytes on the two recordings, against 920,279 and 163,630 for BSL2. Timings were single observations. The decoder is a research prototype for trusted files.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>Do the gains hold on a standard collection of files chosen by someone else?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/BSL2_RESEARCH.md">Full report, with every file and hash</a></li>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/results.json">Measurements</a> and <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl_v2.py">code</a></li>
+<li><a href="https://doi.org/10.1016/j.ascom.2015.07.002">Masui et al. (2015). A compression scheme for radio data in high performance computing</a></li>
+</ul></div></details></div></div></details><details class="study" data-evidence="measured" data-find="nkr-exp-002 bsa: storing only the surprise how close can simple prediction get to flac? within 5.51% on six recordings. flac won on every one. data compression codecs measured"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">How close can simple prediction get to FLAC?</span><span class="ev">Measured</span></summary><div class="open"><p class="answer">Within 5.51% on six recordings. FLAC won on every one.</p><a class="go" href="NKR-EXP-002.html">Read the full study</a><span class="id">NKR-EXP-002</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>Instead of compressing sound directly, BSA predicts each sample from the previous ones and stores only the errors. The second version, BSA3, also looks for repetition at a distance. On six recordings it cut 30.43% from the general method BSL2. FLAC, the established audio format, was still smaller on every file.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>How much of the gap between a general compressor and a dedicated audio format can simple prediction close?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>A prediction is a weighted sum of earlier samples, computed with whole numbers so that the decoder repeats it exactly. The stored error is taken modulo 65,536, which makes the step reversible for every input. BSA2 uses fixed differences and relations between channels. BSA3 adds fitted weights and a lag found by comparing the signal with itself.</p></div></details><details class="part"><summary>Evidence</summary><div class="prose"><p>Total size of six WAV files, 3,330,796 bytes in all:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Method</th>
+<th style="text-align: right;">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>FLAC, level 8</strong></td>
+<td style="text-align: right;"><strong>1,151,301</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">BSA3</td>
+<td style="text-align: right;">1,214,697</td>
+</tr>
+<tr>
+<td style="text-align: left;">BSA2</td>
+<td style="text-align: right;">1,350,153</td>
+</tr>
+<tr>
+<td style="text-align: left;">BSL2</td>
+<td style="text-align: right;">1,746,068</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every file was restored byte for byte.</p></div></details><details class="part"><summary>Results</summary><div class="prose"><p>Fitted prediction and lag search took 10.03% off BSA2. BSA3 stayed 5.51% above FLAC in total and lost on each of the six files.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>Six files, also used during development. Only 16-bit WAV with one or two channels. Single timings. BSA3 searches more slowly than FLAC and BSA2.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>How much of the remaining 5.51% comes from the way errors are coded, and how much from the prediction?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/AUDIO_RESEARCH.md">Full report, with every file</a></li>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/audio_study_results.json">Measurements</a> and code for <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl_audio.py">BSA2</a> and <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl_audio_final.py">BSA3</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc9639.html">RFC 9639 (2024). Free Lossless Audio Codec</a></li>
+</ul></div></details></div></div></details><details class="study" data-evidence="measured" data-find="nkr-exp-003 bsl3: differences of differences did larger blocks make every file smaller? no. the total fell 4.91% against bsl2, but a png grew by 49 bytes. data compression codecs measured"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">Did larger blocks make every file smaller?</span><span class="ev">Measured</span></summary><div class="open"><p class="answer">No. The total fell 4.91% against BSL2, but a PNG grew by 49 bytes.</p><a class="go" href="NKR-EXP-003.html">Read the full study</a><span class="id">NKR-EXP-003</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>BSL3 looks at larger blocks than BSL2, 1 MiB at a time, and can take differences of differences. On eleven real files it used 4.91% fewer bytes than BSL2. XZ was still the smallest overall, and on a PNG image BSL3 came out 49 bytes larger than BSL2.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>Do larger blocks and higher-order differences improve on BSL2 without reading the whole file into memory?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>Taking differences between neighbouring words is reversible in modular arithmetic, because running sums undo it. Doing it twice or three times is reversible too, and it flattens sequences that follow a polynomial. BSL3 has 30 transforms. To save time it ranks them on one 8 KiB sample from the middle of the block and fully tests only four.</p></div></details><details class="part"><summary>Evidence</summary><div class="prose"><p>Total size over eleven real files:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Method</th>
+<th style="text-align: right;">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>XZ, preset 6</strong></td>
+<td style="text-align: right;"><strong>4,894,416</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">BSL3</td>
+<td style="text-align: right;">5,430,095</td>
+</tr>
+<tr>
+<td style="text-align: left;">BSL2</td>
+<td style="text-align: right;">5,710,622</td>
+</tr>
+<tr>
+<td style="text-align: left;">Zstandard, level 9</td>
+<td style="text-align: right;">5,963,088</td>
+</tr>
+<tr>
+<td style="text-align: left;">Zstandard, level 3</td>
+<td style="text-align: right;">6,375,114</td>
+</tr>
+</tbody>
+</table></div></div></details><details class="part"><summary>Results</summary><div class="prose"><p>BSL3 saved 280,527 bytes against BSL2 and finished 10.95% above XZ. On a synthetic quadratic sequence of 1 MiB it needed 100 bytes, against 4,724 for BSL2. That sequence matches one of its transforms by design and predicts nothing about real files.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>Eleven convenient files. BSL3 is slower than plain Zstandard. The ranking on one central sample can choose badly, which <a href="NKR-EXP-004.html">NKR-EXP-004</a> shows. The decoder has not had a security review.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>How do the results change on a standard corpus, with equal integrity checks for every method?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/BSL3_RESEARCH.md">Full report, with every file and hash</a></li>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl3.py">Code</a> and <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bench_bsl3.py">benchmark</a></li>
+</ul></div></details></div></div></details></details><details class="sub" open><summary>Choices and limits</summary><details class="study" data-evidence="measured" data-find="nkr-exp-004 a bad sample in the middle what if the only part you look at is the odd one out? the wrong transform wins and the output grows almost sevenfold. data compression choices and limits measured"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">What if the only part you look at is the odd one out?</span><span class="ev">Measured</span></summary><div class="open"><p class="answer">The wrong transform wins and the output grows almost sevenfold.</p><a class="go" href="NKR-EXP-004.html">Read the full study</a><span class="id">NKR-EXP-004</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>BSL3 decides how to compress a block of about a million bytes by looking at 8,192 bytes in its middle. We put noise exactly there and left the rest untouched. The choice went wrong and the output grew from 8,420 to 57,260 bytes, almost seven times. Shift the noise by half a sample and the choice is right again.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p><a href="NKR-EXP-003.html">NKR-EXP-003</a> warned that ranking transforms on one central sample is a shortcut and not a guarantee. How badly can it fail, and how fragile is it?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>The block holds the sequence i² + 3i + 1 as 64-bit integers, 1 MiB in all. Second differences turn it into a constant, so one transform compresses it to 100 bytes. We replaced 8,192 bytes with random noise at 23 different positions. For each one we compared the normal choice with a full test of all 30 transforms. The optional small-block mode was turned off to isolate the choice.</p></div></details><details class="part"><summary>Evidence</summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Noise in the exact centre</th>
+<th style="text-align: right;">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">All 30 transforms tested</td>
+<td style="text-align: right;">8,420</td>
+</tr>
+<tr>
+<td style="text-align: left;">Default BSL3, with its small-block fallback</td>
+<td style="text-align: right;">13,147</td>
+</tr>
+<tr>
+<td style="text-align: left;">Central sample decides</td>
+<td style="text-align: right;">57,260</td>
+</tr>
+<tr>
+<td style="text-align: left;">Zstandard, level 3</td>
+<td style="text-align: right;">394,666</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every output was decoded and matched the original.</p></div></details><details class="part"><summary>Results</summary><div class="prose"><p>Of the 23 positions, only the one covering the whole sample failed. At 4,096 bytes to either side, half of the sample is still clean, and that was enough to pick the right transform. In this test the shortcut is fragile only when the sample is completely unrepresentative.</p>
+<p>The small-block fallback, on by default, recovers most of the loss, though it still ends 56% above the best choice.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>One synthetic block, built to provoke the failure. It shows that the failure exists and does not estimate how often real files trigger it. Exact sizes depend on the version of the Zstandard library.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>Would several small samples, spread over the block and with the same total size, avoid the failure without costing time on ordinary files?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl3.py">BSL3 code</a>, function <code>select</code></li>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/BSL3_RESEARCH.md">BSL3 report</a></li>
+</ul></div></details></div></div></details><details class="study" data-evidence="measured" data-find="nkr-exp-005 which neighbour predicts best? with eight interleaved sensors, how far back should you look? eight. it cut the size by 72.6%, while one position back made it worse. data compression choices and limits measured"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">With eight interleaved sensors, how far back should you look?</span><span class="ev">Measured</span></summary><div class="open"><p class="answer">Eight. It cut the size by 72.6%, while one position back made it worse.</p><a class="go" href="NKR-EXP-005.html">Read the full study</a><span class="id">NKR-EXP-005</span><div class="parts"><details class="part"><summary>Summary</summary><div class="prose"><p>Eight sensors take turns writing one byte each. To predict the next byte, should you look at the one just before it? That one belongs to another sensor. The last reading of the same sensor is eight positions back. Looking there cut the compressed size by 72.6%. Looking one position back made it worse than doing nothing.</p></div></details><details class="part"><summary>Problem</summary><div class="prose"><p>When data from several sources is interleaved, which earlier byte is worth comparing with, and does it matter whether you separate the sources first?</p></div></details><details class="part"><summary>Foundation</summary><div class="prose"><p>For a distance d, replace each byte by its difference from the byte d positions earlier, modulo 256. The first d bytes stay as they are. Adding the differences back in order restores the original.</p>
+<p>Each simulated sensor moves by −1, 0 or +1 with equal chance at every reading. That carries log₂ 3 ≈ 1.585 bits per byte, so on average no lossless method can go below about 12,983 bytes for these 65,536-byte files, apart from tiny fixed costs.</p></div></details><details class="part"><summary>Evidence</summary><div class="prose"><p>Median compressed size over ten files, with zlib at level 6:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Treatment</th>
+<th style="text-align: right;">Eight sensors</th>
+<th style="text-align: right;">One sensor</th>
+<th style="text-align: right;">Pure noise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">None</td>
+<td style="text-align: right;">57,230.5</td>
+<td style="text-align: right;">28,368</td>
+<td style="text-align: right;">65,564</td>
+</tr>
+<tr>
+<td style="text-align: left;">Difference, 1 back</td>
+<td style="text-align: right;">60,278</td>
+<td style="text-align: right;"><strong>15,660</strong></td>
+<td style="text-align: right;">65,564</td>
+</tr>
+<tr>
+<td style="text-align: left;">Difference, 8 back</td>
+<td style="text-align: right;"><strong>15,684</strong></td>
+<td style="text-align: right;">23,374.5</td>
+<td style="text-align: right;">65,564</td>
+</tr>
+<tr>
+<td style="text-align: left;">Separate sensors, then 1 back</td>
+<td style="text-align: right;"><strong>15,684</strong></td>
+<td style="text-align: right;">31,019</td>
+<td style="text-align: right;">65,564</td>
+</tr>
+</tbody>
+</table></div></div></details><details class="part"><summary>Results</summary><div class="prose"><p>Only multiples of eight help with eight sensors: 15,684 bytes at 8, 21,823 at 16 and 24,961 at 24. Every other distance up to 23 stayed between 59,982 and 60,712.</p>
+<p><strong>Separating first or last is almost the same thing.</strong> Take differences at distance d and then separate the d sources, or separate first and then take differences at distance 1. The two results can differ in at most d − 1 bytes, the ones where a new source begins. Everywhere else both store the difference between consecutive readings of the same source. ∎ In our files the difference was at most 7 bytes, and the median sizes were equal.</p></div></details><details class="part"><summary>Limits</summary><div class="prose"><p>Simulated data, made so that the right distance exists. Real sensors may drop readings, and one lost byte shifts the pattern. The PNG image format has used the same idea since the 1990s, comparing each byte with the one above it. The study measures a known mechanism in a new setting.</p></div></details><details class="part"><summary>Open questions</summary><div class="prose"><ul>
+<li>What is the cheapest reliable way to find the distance when nobody tells you the number of sources?</li>
+</ul></div></details><details class="part"><summary>References</summary><div class="prose"><ul>
+<li><a href="https://www.w3.org/TR/PNG-Filters.html">PNG specification. Filter algorithms</a></li>
+<li><a href="https://doi.org/10.1016/j.ascom.2015.07.002">Masui et al. (2015). A compression scheme for radio data in high performance computing</a></li>
+</ul></div></details></div></div></details></details></div></details></div><p class="empty" hidden>No record matches. Clear the search or choose another kind of evidence. <button type="button" id="clear">Clear filters</button></p></section>
+<section id="how"><h2>How to read a record</h2><p class="wide">Every record states how its result is supported. The code in the name repeats it: HYP for a hypothesis, PRP for a proposition, CEX for a counterexample, EXP for an experiment and NTE for a note.</p><dl class="kinds"><div><dt><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg>Proved</dt><dd>The argument is complete and holds in every case it covers.</dd></div><div><dt><svg class="mark refuted" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 2h13L2 15z"/><path d="M18 5v13H5z"/></svg>Refuted</dt><dd>A counterexample shows that a tempting claim is false.</dd></div><div><dt><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg>Measured</dt><dd>The result describes what was tested. It may not hold elsewhere.</dd></div><div><dt><svg class="mark open" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M18 7V2H2v16h16v-5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>Open hypothesis</dt><dd>Stated clearly enough to be tested, not yet settled.</dd></div><div><dt><svg class="mark example" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="3" y="3" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="8" width="4" height="4"/></svg>Worked example</dt><dd>Illustrative numbers that explain an idea. Not an experiment.</dd></div></dl><p class="wide">A separate line says what is new. Most of what is here is known mathematics, explained and checked again. When we looked for an earlier source and did not find one, the record says so and still claims no priority.</p></section>
+<section id="join"><h2>Take part</h2><p class="wide">A failed replication is as useful as a successful one.</p><ul class="links"><li><a href="https://github.com/Neckermen/Neckermen-Research/discussions">Ask or discuss</a></li><li><a href="https://github.com/Neckermen/Neckermen-Research/issues/new/choose">Report an error</a></li><li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/CONTRIBUTING.md">Propose a study</a></li><li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/guides/README.md">Repeat a compression test</a></li></ul></section>
+</main>
+<footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
+</body>
+</html>

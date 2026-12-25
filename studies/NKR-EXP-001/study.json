@@ -1,0 +1,21 @@
+{
+  "id": "NKR-EXP-001",
+  "order": 12,
+  "field": "comp",
+  "subfield": "codec",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-24",
+  "title": {
+    "en": "BSL2: one file, 24 disguises",
+    "pt": "BSL2: um arquivo, 24 disfarces"
+  },
+  "question": {
+    "en": "Can rearranging bytes help a general compressor?",
+    "pt": "Reorganizar bytes ajuda um compressor geral?"
+  },
+  "answer": {
+    "en": "Yes against Zstandard, by 11.85%. No against XZ or, for audio, FLAC.",
+    "pt": "Sim contra o Zstandard, por 11,85%. Não contra o XZ nem, em áudio, contra o FLAC."
+  }
+}

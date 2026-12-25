@@ -1,0 +1,21 @@
+{
+  "id": "NKR-EXP-005",
+  "order": 16,
+  "field": "comp",
+  "subfield": "limits",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-24",
+  "title": {
+    "en": "Which neighbour predicts best?",
+    "pt": "Qual vizinho prevê melhor?"
+  },
+  "question": {
+    "en": "With eight interleaved sensors, how far back should you look?",
+    "pt": "Com oito sensores intercalados, quantas posições atrás olhar?"
+  },
+  "answer": {
+    "en": "Eight. It cut the size by 72.6%, while one position back made it worse.",
+    "pt": "Oito. Isso reduziu o tamanho em 72,6%, e uma posição atrás piorou."
+  }
+}

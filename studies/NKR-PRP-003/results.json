@@ -1,0 +1,22 @@
+{
+  "lists_checked": 19531,
+  "lists_that_differ": 3900,
+  "predicted": 3900,
+  "smallest_example": {
+    "input": [
+      -2,
+      2
+    ],
+    "repeats_first": 2,
+    "map_first": null
+  },
+  "sum_of_negatives": {
+    "input": [
+      -2,
+      -2,
+      1
+    ],
+    "correct": -4,
+    "after_removing_repeats": -2
+  }
+}

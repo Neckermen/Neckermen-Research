@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From subtraction to remainder | Neckermen Research Lab</title><meta name="description" content="What does a division skip in Euclid’s algorithm? Whole runs of repeated subtraction: on average 65 steps become 8 for n = 30,000.">
+<meta property="og:title" content="From subtraction to remainder | Neckermen Research Lab"><meta property="og:description" content="What does a division skip in Euclid’s algorithm? Whole runs of repeated subtraction: on average 65 steps become 8 for n = 30,000."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-PRP-005.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/en/NKR-PRP-005.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../pt/NKR-PRP-005.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Archive</a> / Mathematics / NKR-PRP-005</p><h1>From subtraction to remainder</h1><p class="ask">What does a division skip in Euclid’s algorithm?</p><p class="answer">Whole runs of repeated subtraction: on average 65 steps become 8 for n = 30,000.</p>
+<p class="state"><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><strong>Proved.</strong> Known result, rederived or explained here. Recorded on 24 December 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-005/README.md">Source on GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="In this study"><p>In this study</p><ol><li><a href="#summary">Summary</a></li><li><a href="#problem">Problem</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#proof">Proof</a></li><li><a href="#results">Results</a></li><li><a href="#limits">Limits</a></li><li><a href="#open-questions">Open questions</a></li><li><a href="#references">References</a></li></ol></nav><div class="text"><details class="sec" id="summary" open><summary><h2>Summary</h2></summary><div class="prose"><p>To find the largest number that divides both a and b, you can keep subtracting the smaller from the larger. Watch closely and most of the work is repetition: subtracting the same number again and again. Skipping that repetition is exactly what a division with remainder does. This record derives the shortcut, proves that it is safe, and counts what it saves.</p></div></details><div class="play" data-widget="euclid"></div><figure class="chart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 752 420" role="img" aria-label="Average steps to find the common divisor" font-family="Archivo, Helvetica, Arial, sans-serif"><title>Average steps to find the common divisor</title><rect x="-16" y="-10" width="752" height="420" fill="var(--bg)"/><text x="0.0" y="22.0" font-size="17" fill="var(--ink)" text-anchor="start" font-weight="600">Average steps to find the common divisor</text><text x="0.0" y="48.0" font-size="13" fill="var(--soft)" text-anchor="start" font-weight="400">Average steps</text><line x1="74" x2="650" y1="340.0" y2="340.0" stroke="var(--line)"/><text x="66.0" y="345.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0</text><line x1="74" x2="650" y1="273.0" y2="273.0" stroke="var(--line)"/><text x="66.0" y="278.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">20</text><line x1="74" x2="650" y1="206.0" y2="206.0" stroke="var(--line)"/><text x="66.0" y="211.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">40</text><line x1="74" x2="650" y1="139.0" y2="139.0" stroke="var(--line)"/><text x="66.0" y="144.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">60</text><line x1="74" x2="650" y1="72.0" y2="72.0" stroke="var(--line)"/><text x="66.0" y="77.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">80</text><text x="82.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">10</text><text x="222.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">100</text><text x="362.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">1,000</text><text x="502.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">10,000</text><text x="642.0" y="366.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">100,000</text><text x="362.0" y="390.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">n (each step to the right multiplies n by 10)</text><polyline points="82.0,322.2 148.8,310.6 222.0,287.1 288.8,269.0 362.0,231.1 428.8,206.3 502.0,153.7 568.8,122.2" fill="none" stroke="var(--alt)" stroke-width="2.5" stroke-dasharray=""/><circle cx="82.0" cy="322.2" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="148.8" cy="310.6" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="222.0" cy="287.1" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="288.8" cy="269.0" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="362.0" cy="231.1" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="428.8" cy="206.3" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="502.0" cy="153.7" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><circle cx="568.8" cy="122.2" r="4" fill="var(--bg)" stroke="var(--alt)" stroke-width="2"/><text x="580.8" y="127.2" font-size="14" fill="var(--alt)" text-anchor="start" font-weight="600">Subtractions</text><polyline points="82.0,334.0 148.8,332.0 222.0,328.0 288.8,326.1 362.0,321.8 428.8,319.7 502.0,315.4 568.8,313.3" fill="none" stroke="var(--main)" stroke-width="2.5" stroke-dasharray=""/><rect x="78.0" y="330.0" width="8" height="8" fill="var(--main)"/><rect x="144.8" y="328.0" width="8" height="8" fill="var(--main)"/><rect x="218.0" y="324.0" width="8" height="8" fill="var(--main)"/><rect x="284.8" y="322.1" width="8" height="8" fill="var(--main)"/><rect x="358.0" y="317.8" width="8" height="8" fill="var(--main)"/><rect x="424.8" y="315.7" width="8" height="8" fill="var(--main)"/><rect x="498.0" y="311.4" width="8" height="8" fill="var(--main)"/><rect x="564.8" y="309.3" width="8" height="8" fill="var(--main)"/><text x="580.8" y="318.3" font-size="14" fill="var(--main)" text-anchor="start" font-weight="600">Divisions</text></svg></figure><details class="sec" id="problem" open><summary><h2>Problem</h2></summary><div class="prose"><p>When does a loop of repeated subtractions collapse into a single step, and how much does that save?</p></div></details><details class="sec" id="foundation" open><summary><h2>Foundation</h2></summary><div class="prose"><p>For integers a ≥ 0 and b &gt; 0, write a = q·b + r with 0 ≤ r &lt; b. The number q is the quotient and r the remainder.</p></div></details><details class="sec" id="proof" open><summary><h2>Proof</h2></summary><div class="prose"><p><strong>The jump.</strong> Subtracting b from a, k times, gives a − k·b. While k &lt; q, the value is still at least b, so the loop goes on. At k = q the value is r &lt; b, and the loop stops. The whole phase takes q subtractions and leaves r.</p>
+<p><strong>The answer is preserved.</strong> Any number that divides a and b divides r = a − q·b. Any number that divides b and r divides a = q·b + r. So the pairs (a, b) and (b, r) have the same common divisors.</p>
+<p><strong>It ends.</strong> Each step replaces the second number by a smaller one that is never negative. ∎</p>
+<p><strong>The count.</strong> Subtraction takes as many steps as the sum of all the quotients. Division takes as many steps as there are quotients.</p></div></details><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><p>Average steps over every m from 1 to n, for a fixed n:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">Subtractions</th>
+<th style="text-align: right;">Divisions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">15.79</td>
+<td style="text-align: right;">3.57</td>
+</tr>
+<tr>
+<td style="text-align: right;">1,000</td>
+<td style="text-align: right;">32.52</td>
+<td style="text-align: right;">5.42</td>
+</tr>
+<tr>
+<td style="text-align: right;">10,000</td>
+<td style="text-align: right;">55.62</td>
+<td style="text-align: right;">7.34</td>
+</tr>
+<tr>
+<td style="text-align: right;">30,000</td>
+<td style="text-align: right;">65.01</td>
+<td style="text-align: right;">7.97</td>
+</tr>
+</tbody>
+</table></div>
+<p>Yao and Knuth proved that the average number of subtractions grows like (6/π²)·(ln n)². For n = 30,000 that leading term is 64.61.</p>
+<p>The extremes tell the story. For 1,000,000 and 1, subtraction takes 1,000,000 steps and division takes 1. For the neighbouring Fibonacci numbers 1,346,269 and 832,040, it is 30 against 29: every quotient but the last is 1, so there is almost nothing to skip.</p></div></details><details class="sec" id="limits" open><summary><h2>Limits</h2></summary><div class="prose"><p>This is Euclid’s algorithm, over two thousand years old. Nothing here is new. The counts are steps, not time, since a division costs more than a subtraction. The averages were computed for single values of n and oscillate from one n to the next. The jump also needs b &gt; 0: with b = 0 subtraction makes no progress, and with b &lt; 0 the value grows.</p></div></details><details class="sec" id="open-questions" open><summary><h2>Open questions</h2></summary><div class="prose"><ul>
+<li>Which other loops hide a phase that a single known operation can replace, and how can that be recognised from their behaviour alone?</li>
+</ul></div></details><details class="sec" id="references" open><summary><h2>References</h2></summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1073/pnas.72.12.4720">Yao and Knuth (1975). Analysis of the subtractive algorithm for greatest common divisors</a></li>
+<li><a href="https://www.mathstat.dal.ca/FQ/Scanned/30-1/knopfmacher.pdf">Knopfmacher (1992). Elementary properties of the subtractive Euclidean algorithm</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Run the check</h2></summary><div class="prose"><p>This program recomputes the numbers quoted here. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-005/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-005/results.json">saved results</a>.</p><pre><code>python studies/NKR-PRP-005/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-PRP-002.html"><span>Previous</span>Multiplying takes you nowhere new</a><a class="next" href="NKR-PRP-003.html"><span>Next</span>When order changes the second item</a></nav></article>
+</main>
+<footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
+</body>
+</html>

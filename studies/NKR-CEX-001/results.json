@@ -1,0 +1,42 @@
+{
+  "circle": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    31,
+    57,
+    99
+  ],
+  "powers_of_two": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "cap_rule": {
+    "passed": 2998,
+    "counterexample": [
+      -9,
+      9
+    ],
+    "true": 18,
+    "rule": 16
+  },
+  "upper_bound_95_after_zero_failures_percent": {
+    "1": 95.0,
+    "3": 63.16,
+    "12": 22.09,
+    "30": 9.5,
+    "100": 2.95,
+    "299": 1.0,
+    "1000": 0.3
+  },
+  "tests_needed_for_1_percent": 299,
+  "chance_12_random_lengths_1_to_64_hit_length_23_percent": 17.2
+}

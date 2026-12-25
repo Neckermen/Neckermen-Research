@@ -1,0 +1,21 @@
+{
+  "id": "NKR-PRP-001",
+  "order": 1,
+  "field": "math",
+  "subfield": "comb",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+    "en": "What testing in pairs cannot see",
+    "pt": "O que o teste em pares não enxerga"
+  },
+  "question": {
+    "en": "If no single part and no pair works, can three together?",
+    "pt": "Se nenhuma parte e nenhum par funciona, as três juntas podem funcionar?"
+  },
+  "answer": {
+    "en": "Yes. For any n, a target can need all n parts while any n − 1 of them say nothing.",
+    "pt": "Sim. Para qualquer n, um alvo pode exigir as n partes enquanto quaisquer n − 1 não dizem nada."
+  }
+}

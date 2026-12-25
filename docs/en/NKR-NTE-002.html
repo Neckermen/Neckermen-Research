@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Missing is not zero | Neckermen Research Lab</title><meta name="description" content="Does a missing fee count as zero? No. Report the known sum with its coverage, or give an interval.">
+<meta property="og:title" content="Missing is not zero | Neckermen Research Lab"><meta property="og:description" content="Does a missing fee count as zero? No. Report the known sum with its coverage, or give an interval."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-NTE-002.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/en/NKR-NTE-002.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../pt/NKR-NTE-002.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Archive</a> / Distributed systems / NKR-NTE-002</p><h1>Missing is not zero</h1><p class="ask">Does a missing fee count as zero?</p><p class="answer">No. Report the known sum with its coverage, or give an interval.</p>
+<p class="state"><svg class="mark example" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="3" y="3" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="8" width="4" height="4"/></svg><strong>Worked example.</strong> Known result, rederived or explained here. Recorded on 24 December 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-NTE-002/README.md">Source on GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="In this study"><p>In this study</p><ol><li><a href="#summary">Summary</a></li><li><a href="#problem">Problem</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#results">Results</a></li><li><a href="#limits">Limits</a></li><li><a href="#references">References</a></li></ol></nav><div class="text"><details class="sec" id="summary" open><summary><h2>Summary</h2></summary><div class="prose"><p>Three blocks of a ledger report fees of 4, unknown and 6. The total is not 10. It is 10 plus something that nobody recorded. Treating “unknown” as zero turns a gap in the data into a false fact.</p></div></details><details class="sec" id="problem" open><summary><h2>Problem</h2></summary><div class="prose"><p>How should a total be reported when some of its parts are missing?</p></div></details><details class="sec" id="foundation" open><summary><h2>Foundation</h2></summary><div class="prose"><p>A recorded zero is a measurement. A missing value is the absence of one. Many programs store both as 0, and after that nothing can tell them apart.</p></div></details><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">If the missing fee is</th>
+<th style="text-align: right;">The total is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">15</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both totals fit what was observed. An honest report gives the sum of what is known together with its coverage: “10 units, from 2 of 3 blocks”.</p>
+<p>If fees are known to lie between 0 and some maximum m, the total lies between 10 and 10 + m. That interval uses everything we know and invents nothing.</p></div></details><details class="sec" id="limits" open><summary><h2>Limits</h2></summary><div class="prose"><p>The numbers are illustrative. Filling the gap with an average can be reasonable, but only if the reason for the gap has nothing to do with the value. A block that fails to report because its fee was unusual breaks that assumption.</p></div></details><details class="sec" id="references" open><summary><h2>References</h2></summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1093/biomet/63.3.581">Rubin (1976). Inference and missing data</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Run the check</h2></summary><div class="prose"><p>This program recomputes the numbers quoted here. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-NTE-002/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-NTE-002/results.json">saved results</a>.</p><pre><code>python studies/NKR-NTE-002/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-PRP-006.html"><span>Previous</span>When failures share a cause</a><a class="next" href="NKR-EXP-001.html"><span>Next</span>BSL2: one file, 24 disguises</a></nav></article>
+</main>
+<footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
+</body>
+</html>

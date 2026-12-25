@@ -1,0 +1,65 @@
+{
+  "pairs_checked": 90000,
+  "means": {
+    "10": {
+      "subtractions": 5.3,
+      "divisions": 1.8,
+      "leading_term_subtractions": 3.22,
+      "leading_term_divisions": 1.94
+    },
+    "30": {
+      "subtractions": 8.77,
+      "divisions": 2.4,
+      "leading_term_subtractions": 7.03,
+      "leading_term_divisions": 2.87
+    },
+    "100": {
+      "subtractions": 15.79,
+      "divisions": 3.57,
+      "leading_term_subtractions": 12.89,
+      "leading_term_divisions": 3.88
+    },
+    "300": {
+      "subtractions": 21.2,
+      "divisions": 4.16,
+      "leading_term_subtractions": 19.78,
+      "leading_term_divisions": 4.81
+    },
+    "1000": {
+      "subtractions": 32.52,
+      "divisions": 5.42,
+      "leading_term_subtractions": 29.01,
+      "leading_term_divisions": 5.82
+    },
+    "3000": {
+      "subtractions": 39.9,
+      "divisions": 6.05,
+      "leading_term_subtractions": 38.97,
+      "leading_term_divisions": 6.75
+    },
+    "10000": {
+      "subtractions": 55.62,
+      "divisions": 7.34,
+      "leading_term_subtractions": 51.57,
+      "leading_term_divisions": 7.76
+    },
+    "30000": {
+      "subtractions": 65.01,
+      "divisions": 7.97,
+      "leading_term_subtractions": 64.61,
+      "leading_term_divisions": 8.69
+    }
+  },
+  "fibonacci": {
+    "a": 1346269,
+    "b": 832040,
+    "subtractions": 30,
+    "divisions": 29
+  },
+  "lopsided": {
+    "a": 1000000,
+    "b": 1,
+    "subtractions": 1000000,
+    "divisions": 1
+  }
+}

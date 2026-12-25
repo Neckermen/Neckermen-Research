@@ -1,0 +1,17 @@
+{
+  "careful": {
+    "right_when_tried": 1.0,
+    "coverage": 0.1,
+    "right": 10,
+    "wrong": 0,
+    "skipped": 90
+  },
+  "bold": {
+    "right_when_tried": 0.9,
+    "coverage": 0.8,
+    "right": 72,
+    "wrong": 8,
+    "skipped": 20
+  },
+  "break_even_cost_of_a_mistake": 7.75
+}

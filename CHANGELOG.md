@@ -1,5 +1,15 @@
 [Neckermen Research](README.md) / **Archive history** · [Português](CHANGELOG.pt-BR.md)
 
+## 25 December 2026 · The archive becomes a laboratory
+
+- Every study now has an identifier, a stated kind of evidence and the same structure in both languages. See [studies/](studies/).
+- Eleven new studies in mathematics, statistics, algorithms, distributed systems and compression, plus two short notes. Most explain known results, and each one says so.
+- Every new study comes with a program that recomputes its numbers.
+- New website in [docs/](docs/), with search, filters and interactive demonstrations.
+- NKR-HYP-001 moved from `mathematics/contextual-utility/` to [studies/NKR-HYP-001](studies/NKR-HYP-001/README.md). Its hypothesis, proofs and limits are unchanged.
+- Two summaries were withdrawn because their data were not public and nobody else could check them. The archive now publishes only what a reader can verify.
+- The original compression reports, code and measurements are unchanged.
+
 ## 24 December 2026 · Questions by field
 
 Added two summaries of earlier trials, worked examples on coverage and missing data, and a bilingual HTML edition. Original measurements remain unchanged.

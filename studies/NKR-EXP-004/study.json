@@ -1,0 +1,21 @@
+{
+  "id": "NKR-EXP-004",
+  "order": 15,
+  "field": "comp",
+  "subfield": "limits",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-24",
+  "title": {
+    "en": "A bad sample in the middle",
+    "pt": "Uma amostra ruim no meio"
+  },
+  "question": {
+    "en": "What if the only part you look at is the odd one out?",
+    "pt": "E se a única parte que você olha for a exceção?"
+  },
+  "answer": {
+    "en": "The wrong transform wins and the output grows almost sevenfold.",
+    "pt": "A transformação errada vence e a saída cresce quase sete vezes."
+  }
+}

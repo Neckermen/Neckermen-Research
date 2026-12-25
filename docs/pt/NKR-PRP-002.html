@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multiplicar não leva a lugares novos | Neckermen Research Lab</title><meta name="description" content="Que números dá para construir somando e multiplicando? A partir de inteiros positivos, exatamente os que já se constroem só com somas.">
+<meta property="og:title" content="Multiplicar não leva a lugares novos | Neckermen Research Lab"><meta property="og:description" content="Que números dá para construir somando e multiplicando? A partir de inteiros positivos, exatamente os que já se constroem só com somas."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-pt.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://neckermen.github.io/Neckermen-Research/en/NKR-PRP-002.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-PRP-002.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Acervo</a><a href="index.html#how">Como ler um registro</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../en/NKR-PRP-002.html" lang="en" hreflang="en">English</a><button type="button" id="theme">Tema</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Acervo</a> / Matemática / NKR-PRP-002</p><h1>Multiplicar não leva a lugares novos</h1><p class="ask">Que números dá para construir somando e multiplicando?</p><p class="answer">A partir de inteiros positivos, exatamente os que já se constroem só com somas.</p>
+<p class="state"><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><strong>Demonstrado.</strong> Resultado elementar, sem reivindicar prioridade. Registrado em 24 de dezembro de 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-002/README.pt-BR.md">Fonte no GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="Neste estudo"><p>Neste estudo</p><ol><li><a href="#resumo">Resumo</a></li><li><a href="#problema">Problema</a></li><li><a href="#fundamentação">Fundamentação</a></li><li><a href="#demonstração">Demonstração</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#limitações">Limitações</a></li><li><a href="#questões-abertas">Questões abertas</a></li><li><a href="#referências">Referências</a></li></ol></nav><div class="text"><details class="sec" id="resumo" open><summary><h2>Resumo</h2></summary><div class="prose"><p>Comece com alguns números inteiros positivos e combine-os quantas vezes quiser, somando e multiplicando. A multiplicação parece capaz de levar a lugares novos. Nunca leva: todo número que você alcança já podia ser alcançado só com somas. A partir de 3 e 5, os únicos números fora de alcance são 1, 2, 4 e 7.</p></div></details><figure class="play"><div data-widget="field" data-n="96"></div><figcaption>Combine os números em magenta somando e multiplicando, quantas vezes quiser. Os quadrados azuis são alcançáveis. Os vazios nunca são. <span class="hint">Toque em qualquer quadrado para incluir ou retirar um número inicial.</span></figcaption></figure><details class="sec" id="problema" open><summary><h2>Problema</h2></summary><div class="prose"><p>Dados os números iniciais, as sementes, quais números podem ser construídos com somas e produtos, em qualquer quantidade? Dá para saber que um alvo é impossível sem fazer a busca?</p></div></details><details class="sec" id="fundamentação" open><summary><h2>Fundamentação</h2></summary><div class="prose"><p>Seja S um conjunto de inteiros positivos. Escreva ⟨S⟩ para todas as somas de um ou mais elementos de S, com repetição. Quando os elementos de S não têm divisor comum além de 1, ⟨S⟩ junto com o 0 é chamado de semigrupo numérico, e só faltam nele finitos números.</p></div></details><details class="sec" id="demonstração" open><summary><h2>Demonstração</h2></summary><div class="prose"><p><strong>Proposição.</strong> Os números alcançáveis a partir de S por somas e produtos são exatamente ⟨S⟩.</p>
+<p>Tudo em ⟨S⟩ é alcançável, pois somas são permitidas. No outro sentido, basta ver que ⟨S⟩ já é fechado para as duas operações. A soma de duas somas de sementes é uma soma de sementes. Para o produto, sejam a e b em ⟨S⟩. Então a·b = b + b + … + b, com a parcelas, e isso também é uma soma de sementes. ∎</p>
+<p><strong>Duas consequências.</strong> Se g divide todas as sementes, divide tudo o que é alcançável, então 7 é impossível a partir de 2, 4 e 6. Se as sementes não têm divisor comum, todo número a partir de certo ponto é alcançável. Para duas sementes a e b assim, a última lacuna é a·b − a − b, um resultado clássico.</p></div></details><details class="sec" id="resultados" open><summary><h2>Resultados</h2></summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Sementes</th>
+<th style="text-align: left;">Números nunca alcançados</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">3, 5</td>
+<td style="text-align: left;">1, 2, 4, 7</td>
+</tr>
+<tr>
+<td style="text-align: left;">6, 10, 15</td>
+<td style="text-align: left;">1, 2, 3, 4, 5, 7, 8, 9, 11, 13, 14, 17, 19, 23, 29</td>
+</tr>
+<tr>
+<td style="text-align: left;">2, 4, 6</td>
+<td style="text-align: left;">todos os ímpares</td>
+</tr>
+</tbody>
+</table></div>
+<p>Um programa independente, que de fato aplica as duas operações, concordou com a proposição em todos os 575 conjuntos de até três sementes entre 1 e 15, conferidos até 200.</p></div></details><details class="sec" id="limitações" open><summary><h2>Limitações</h2></summary><div class="prose"><p>O argumento precisa de inteiros positivos. Só com −2, as somas dão apenas pares negativos, enquanto (−2)·(−2) = 4. A partir de 1/2, o produto 1/4 não é soma de metades. A proposição também não diz quantos passos um alvo exige, e nisso a multiplicação ajuda.</p>
+<p>A prova tem duas linhas e os ingredientes são conhecidos. Não encontramos este enunciado exato na nossa busca e não reivindicamos prioridade.</p></div></details><details class="sec" id="questões-abertas" open><summary><h2>Questões abertas</h2></summary><div class="prose"><ul>
+<li>Para um dado conjunto de sementes, quanto as construções encurtam quando produtos são permitidos?</li>
+</ul></div></details><details class="sec" id="referências" open><summary><h2>Referências</h2></summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1007/978-1-4419-0160-6">Rosales and García-Sánchez (2009). Numerical semigroups</a></li>
+<li><a href="https://mathworld.wolfram.com/NumericalSemigroup.html">Numerical semigroup, MathWorld</a>, com as lacunas de 3 e 5</li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Rodar a verificação</h2></summary><div class="prose"><p>Este programa recalcula os números citados aqui. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-002/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-002/results.json">resultados salvos</a>.</p><pre><code>python studies/NKR-PRP-002/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="next" href="NKR-PRP-005.html"><span>Próximo</span>Da subtração ao resto</a></nav></article>
+</main>
+<footer><p>Mantido por Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.pt-BR.md">Como citar</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "id": "NKR-PRP-006",
+  "order": 10,
+  "field": "dist",
+  "subfield": "rel",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+    "en": "When failures share a cause",
+    "pt": "Quando as falhas têm a mesma causa"
+  },
+  "question": {
+    "en": "Are four reliable machines as safe as they look?",
+    "pt": "Quatro máquinas confiáveis são tão seguras quanto parecem?"
+  },
+  "answer": {
+    "en": "Not if they can fail together. The better the machines, the more the shared cause dominates.",
+    "pt": "Não, se puderem falhar juntas. Quanto melhores as máquinas, mais a causa comum domina."
+  }
+}
