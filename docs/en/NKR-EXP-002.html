@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BSA: storing only the surprise | Neckermen Research Lab</title><meta name="description" content="How close can simple prediction get to FLAC? Within 5.51% on six recordings. FLAC won on every one.">
+<meta property="og:title" content="BSA: storing only the surprise | Neckermen Research Lab"><meta property="og:description" content="How close can simple prediction get to FLAC? Within 5.51% on six recordings. FLAC won on every one."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-EXP-002.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/en/NKR-EXP-002.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../pt/NKR-EXP-002.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Archive</a> / Data compression / NKR-EXP-002</p><h1>BSA: storing only the surprise</h1><p class="ask">How close can simple prediction get to FLAC?</p><p class="answer">Within 5.51% on six recordings. FLAC won on every one.</p>
+<p class="state"><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><strong>Measured.</strong> Original measurements of known techniques. Recorded on 24 December 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-002/README.md">Source on GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="In this study"><p>In this study</p><ol><li><a href="#summary">Summary</a></li><li><a href="#problem">Problem</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#evidence">Evidence</a></li><li><a href="#results">Results</a></li><li><a href="#limits">Limits</a></li><li><a href="#open-questions">Open questions</a></li><li><a href="#references">References</a></li></ol></nav><div class="text"><details class="sec" id="summary" open><summary><h2>Summary</h2></summary><div class="prose"><p>Instead of compressing sound directly, BSA predicts each sample from the previous ones and stores only the errors. The second version, BSA3, also looks for repetition at a distance. On six recordings it cut 30.43% from the general method BSL2. FLAC, the established audio format, was still smaller on every file.</p></div></details><figure class="chart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 752 264" role="img" aria-label="Six audio recordings" font-family="Archivo, Helvetica, Arial, sans-serif"><title>Six audio recordings</title><rect x="-16" y="-10" width="752" height="264" fill="var(--bg)"/><text x="0.0" y="22.0" font-size="17" fill="var(--ink)" text-anchor="start" font-weight="600">Six audio recordings</text><text x="178.0" y="74.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="400">FLAC</text><rect x="190" y="56" width="276.9" height="26" fill="var(--pale)" stroke="var(--main)"/><text x="474.9" y="74.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="400">1,151,301</text><text x="178.0" y="114.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="700">BSA3</text><rect x="190" y="96" width="292.2" height="26" fill="var(--main)" stroke="var(--main)"/><text x="490.2" y="114.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="700">1,214,697</text><text x="178.0" y="154.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="700">BSA2</text><rect x="190" y="136" width="324.8" height="26" fill="var(--main)" stroke="var(--main)"/><text x="522.8" y="154.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="700">1,350,153</text><text x="178.0" y="194.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="400">BSL2</text><rect x="190" y="176" width="420.0" height="26" fill="var(--pale)" stroke="var(--main)"/><text x="618.0" y="194.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="400">1,746,068</text><text x="190.0" y="230.0" font-size="13" fill="var(--soft)" text-anchor="start" font-weight="400">Total size in bytes. Smaller is better.</text></svg></figure><details class="sec" id="problem" open><summary><h2>Problem</h2></summary><div class="prose"><p>How much of the gap between a general compressor and a dedicated audio format can simple prediction close?</p></div></details><details class="sec" id="foundation" open><summary><h2>Foundation</h2></summary><div class="prose"><p>A prediction is a weighted sum of earlier samples, computed with whole numbers so that the decoder repeats it exactly. The stored error is taken modulo 65,536, which makes the step reversible for every input. BSA2 uses fixed differences and relations between channels. BSA3 adds fitted weights and a lag found by comparing the signal with itself.</p></div></details><details class="sec" id="evidence" open><summary><h2>Evidence</h2></summary><div class="prose"><p>Total size of six WAV files, 3,330,796 bytes in all:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Method</th>
+<th style="text-align: right;">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>FLAC, level 8</strong></td>
+<td style="text-align: right;"><strong>1,151,301</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">BSA3</td>
+<td style="text-align: right;">1,214,697</td>
+</tr>
+<tr>
+<td style="text-align: left;">BSA2</td>
+<td style="text-align: right;">1,350,153</td>
+</tr>
+<tr>
+<td style="text-align: left;">BSL2</td>
+<td style="text-align: right;">1,746,068</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every file was restored byte for byte.</p></div></details><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><p>Fitted prediction and lag search took 10.03% off BSA2. BSA3 stayed 5.51% above FLAC in total and lost on each of the six files.</p></div></details><details class="sec" id="limits" open><summary><h2>Limits</h2></summary><div class="prose"><p>Six files, also used during development. Only 16-bit WAV with one or two channels. Single timings. BSA3 searches more slowly than FLAC and BSA2.</p></div></details><details class="sec" id="open-questions" open><summary><h2>Open questions</h2></summary><div class="prose"><ul>
+<li>How much of the remaining 5.51% comes from the way errors are coded, and how much from the prediction?</li>
+</ul></div></details><details class="sec" id="references" open><summary><h2>References</h2></summary><div class="prose"><ul>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/AUDIO_RESEARCH.md">Full report, with every file</a></li>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/audio_study_results.json">Measurements</a> and code for <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl_audio.py">BSA2</a> and <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl_audio_final.py">BSA3</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc9639.html">RFC 9639 (2024). Free Lossless Audio Codec</a></li>
+</ul></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-EXP-001.html"><span>Previous</span>BSL2: one file, 24 disguises</a><a class="next" href="NKR-EXP-003.html"><span>Next</span>BSL3: differences of differences</a></nav></article>
+</main>
+<footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
+</body>
+</html>

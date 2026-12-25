@@ -1,0 +1,35 @@
+{
+  "two_components": {
+    "both_required": {
+      "shapley": [
+        "1/2",
+        "1/2"
+      ],
+      "interaction": 1
+    },
+    "either_enough": {
+      "shapley": [
+        "1/2",
+        "1/2"
+      ],
+      "interaction": -1
+    }
+  },
+  "solutions_by_subset": {
+    "double": 0,
+    "abs": 0,
+    "successor": 0,
+    "double+abs": 0,
+    "double+successor": 0,
+    "abs+successor": 0,
+    "double+abs+successor": 2
+  },
+  "solutions": [
+    "double > abs > successor",
+    "abs > double > successor"
+  ],
+  "nonzero_interaction_orders": [
+    3
+  ],
+  "parity_checked_up_to_bits": 8
+}

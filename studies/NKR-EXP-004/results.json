@@ -1,0 +1,278 @@
+{
+  "numpy": "2.5.3",
+  "bytes": 1048576,
+  "noise_bytes": 8192,
+  "central_offset": 520192,
+  "sha256_central_case": "d2eed7be84d5c46291b463f565249c2b68fd31f38c69bc43391e5e1c684e0f74",
+  "clean": {
+    "bytes": 100,
+    "mode": "delta2/8"
+  },
+  "central": {
+    "sampled": {
+      "bytes": 57260,
+      "mode": "bits/4"
+    },
+    "nested_default": 13147,
+    "all_30": {
+      "bytes": 8420,
+      "mode": "delta2/8"
+    },
+    "zstd3": 394666
+  },
+  "sweep": [
+    {
+      "noise_starts_at": 0,
+      "sampled": {
+        "bytes": 8379,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8379,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 65536,
+      "sampled": {
+        "bytes": 8412,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8412,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 131072,
+      "sampled": {
+        "bytes": 8413,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8413,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 196608,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 262144,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 323584,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 389120,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 454656,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 507904,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 512000,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 516096,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 520192,
+      "sampled": {
+        "bytes": 57260,
+        "mode": "bits/4"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 524288,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 528384,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 532480,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 585728,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 651264,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 716800,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 778240,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 843776,
+      "sampled": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8420,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 909312,
+      "sampled": {
+        "bytes": 8413,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8413,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 974848,
+      "sampled": {
+        "bytes": 8412,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8412,
+        "mode": "delta2/8"
+      }
+    },
+    {
+      "noise_starts_at": 1040384,
+      "sampled": {
+        "bytes": 8356,
+        "mode": "delta2/8"
+      },
+      "all_30": {
+        "bytes": 8356,
+        "mode": "delta2/8"
+      }
+    }
+  ]
+}

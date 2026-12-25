@@ -1,0 +1,21 @@
+{
+  "id": "NKR-HYP-001",
+  "order": 0,
+  "field": "math",
+  "subfield": "context",
+  "evidence": "open",
+  "novelty": "conjecture",
+  "date": "2026-12-24",
+  "title": {
+    "en": "Two wrong moves, one right answer",
+    "pt": "Dois movimentos errados, uma resposta certa"
+  },
+  "question": {
+    "en": "Can two operations that fail alone succeed together?",
+    "pt": "Duas operações que falham sozinhas podem acertar juntas?"
+  },
+  "answer": {
+    "en": "Yes, it can happen. How to find useful pairs in new problems is still open.",
+    "pt": "Sim, pode acontecer. Como encontrar pares úteis em problemas novos ainda está em aberto."
+  }
+}

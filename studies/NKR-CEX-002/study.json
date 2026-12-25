@@ -1,0 +1,21 @@
+{
+  "id": "NKR-CEX-002",
+  "order": 9,
+  "field": "algo",
+  "subfield": "struct",
+  "evidence": "refuted",
+  "novelty": "elementary",
+  "date": "2026-12-24",
+  "title": {
+    "en": "Running totals that cannot be undone",
+    "pt": "Acumulados que não se desfazem"
+  },
+  "question": {
+    "en": "Does the trick for sums also work for the minimum?",
+    "pt": "O truque que funciona para somas funciona para o mínimo?"
+  },
+  "answer": {
+    "en": "No. It works exactly for operations in which equal results force equal parts.",
+    "pt": "Não. Funciona exatamente nas operações em que resultados iguais obrigam partes iguais."
+  }
+}

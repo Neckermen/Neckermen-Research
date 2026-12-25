@@ -1,0 +1,21 @@
+{
+  "id": "NKR-PRP-004",
+  "order": 6,
+  "field": "stats",
+  "subfield": "prob",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+    "en": "Jumping a thousand steps ahead",
+    "pt": "Saltar mil passos à frente"
+  },
+  "question": {
+    "en": "Must you simulate every step of a two-state system?",
+    "pt": "É preciso simular cada passo de um sistema de dois estados?"
+  },
+  "answer": {
+    "en": "No. One formula gives the state after any number of steps.",
+    "pt": "Não. Uma fórmula dá o estado depois de qualquer número de passos."
+  }
+}

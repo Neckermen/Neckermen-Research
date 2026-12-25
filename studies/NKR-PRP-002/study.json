@@ -1,0 +1,21 @@
+{
+  "id": "NKR-PRP-002",
+  "order": 2,
+  "field": "math",
+  "subfield": "number",
+  "evidence": "proved",
+  "novelty": "elementary",
+  "date": "2026-12-24",
+  "title": {
+    "en": "Multiplying takes you nowhere new",
+    "pt": "Multiplicar não leva a lugares novos"
+  },
+  "question": {
+    "en": "Which numbers can you build by adding and multiplying?",
+    "pt": "Que números dá para construir somando e multiplicando?"
+  },
+  "answer": {
+    "en": "From positive whole numbers, exactly those you can build by adding alone.",
+    "pt": "A partir de inteiros positivos, exatamente os que já se constroem só com somas."
+  }
+}

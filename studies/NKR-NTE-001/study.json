@@ -1,0 +1,21 @@
+{
+  "id": "NKR-NTE-001",
+  "order": 8,
+  "field": "stats",
+  "subfield": "infer",
+  "evidence": "example",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+    "en": "Accuracy without coverage",
+    "pt": "Acerto sem cobertura"
+  },
+  "question": {
+    "en": "Is getting every attempted answer right enough?",
+    "pt": "Acertar tudo o que se tentou é suficiente?"
+  },
+  "answer": {
+    "en": "No. Say how much was attempted, then weigh the cost of a mistake.",
+    "pt": "Não. Diga quanto foi tentado e depois pese o custo de um erro."
+  }
+}

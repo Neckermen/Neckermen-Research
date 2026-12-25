@@ -1,5 +1,15 @@
 [Início](README.pt-BR.md) · [English](CHANGELOG.md)
 
+## 25 de dezembro de 2026 · O acervo vira laboratório
+
+- Todo estudo agora tem um identificador, um tipo de evidência declarado e a mesma estrutura nos dois idiomas. Veja [studies/](studies/).
+- Onze estudos novos em matemática, estatística, algoritmos, sistemas distribuídos e compressão, além de duas notas curtas. A maioria explica resultados conhecidos, e cada um diz isso.
+- Todo estudo novo vem com um programa que recalcula seus números.
+- Novo site em [docs/](docs/), com busca, filtros e demonstrações interativas.
+- O NKR-HYP-001 saiu de `mathematics/contextual-utility/` e foi para [studies/NKR-HYP-001](studies/NKR-HYP-001/README.pt-BR.md). A hipótese, as provas e os limites são os mesmos.
+- Dois resumos foram retirados porque seus dados não eram públicos e ninguém mais poderia conferi-los. O acervo agora publica só o que o leitor consegue verificar.
+- Os relatórios originais de compressão, o código e as medições não mudaram.
+
 ## 24 de dezembro de 2026 · Catálogo por perguntas
 
 Incluímos dois resumos de ensaios anteriores, exemplos sobre cobertura e dados ausentes e uma edição HTML bilíngue. As medições originais continuam intactas.

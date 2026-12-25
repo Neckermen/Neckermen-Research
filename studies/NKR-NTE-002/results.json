@@ -1,0 +1,12 @@
+{
+  "observed_sum": 10,
+  "coverage": "2 of 3",
+  "total_if_missing_is": {
+    "0": 10,
+    "5": 15
+  },
+  "range_if_missing_between_0_and_8": [
+    10,
+    18
+  ]
+}

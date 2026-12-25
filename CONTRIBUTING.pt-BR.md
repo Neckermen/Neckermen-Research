@@ -1,16 +1,40 @@
-[Acervo](README.pt-BR.md) · [English](CONTRIBUTING.md)
+[Acervo](README.pt-BR.md) / [English](CONTRIBUTING.md)
 
 # Contribua com o acervo
 
-Use o [fórum](https://github.com/Neckermen/Neckermen-Research/discussions) para dúvidas, ideias, reproduções e resultados negativos. Abra uma [issue](https://github.com/Neckermen/Neckermen-Research/issues/new) para registrar um erro reproduzível no acervo público.
+Use as [Discussions](https://github.com/Neckermen/Neckermen-Research/discussions) para perguntas, ideias, reproduções e resultados negativos. Abra uma [issue](https://github.com/Neckermen/Neckermen-Research/issues/new/choose) para apontar um erro em um estudo publicado.
 
-## Como relatar um experimento
+## Relate uma reprodução
 
-1. Dê o nome do estudo e inclua um link para o commit exato. Diga qual pergunta ou conclusão você testou.
-2. Descreva o ambiente, as entradas e os passos ou comandos. Aponte para entradas públicas ou forneça um exemplo sintético pequeno.
-3. Mostre o resultado, com o que você comparou e em quais condições ele deixou de valer. Se mediu tempo, diga quantas vezes repetiu o teste e se contou leitura e gravação de arquivos.
-4. Separe o que você mediu da sua interpretação. Um resultado que contraria o original também é útil.
+1. Informe o estudo e o commit exato.
+2. Descreva o ambiente, as entradas e os comandos que você executou.
+3. Dê o seu resultado e diga onde ele difere. Para tempos, informe quantas repetições fez.
+4. Separe o que você mediu de como interpreta. Um resultado que contradiz o original também é útil.
 
-Cada novo estudo deve permitir que o leitor entenda a pergunta, o método, as evidências, as limitações e os créditos ou referências. Afirme só o que as evidências sustentam e retire senhas, caminhos pessoais, dados privados e material não publicado antes de enviar.
+## Proponha um estudo
 
-[Exemplo: reproduzir um estudo de compactação](guides/README.pt-BR.md)
+Um estudo é uma pasta em [studies/](studies/):
+
+| Arquivo | Conteúdo |
+|:--|:--|
+| `study.json` | Identificador, área, tipo de evidência, título, pergunta e resposta curta nos dois idiomas |
+| `README.md` e `README.pt-BR.md` | O texto, com as mesmas seções nos dois idiomas |
+| `verify.py` | Um programa que recalcula todos os números citados, quando houver |
+
+As seções são Resumo, Problema, Fundamentação, Hipótese quando houver, Demonstração ou Evidência, Resultados, Limitações, Questões abertas e Referências. Deixe de fora a seção que não tiver o que dizer.
+
+O identificador é `NKR`, um tipo e um número: HYP para hipótese, PRP para proposição, CEX para contraexemplo, EXP para experimento e NTE para nota. Números nunca são reaproveitados.
+
+Escolha a evidência com honestidade: `proved` (demonstrado), `refuted` (refutado), `measured` (medido), `open` (em aberto) ou `example` (exemplo). Escolha a novidade depois de pesquisar a literatura: `known` (conhecido), `elementary` (elementar), `own` (medição própria) ou `conjecture` (hipótese). Anunciar um resultado novo exige uma busca documentada e uma revisão independente.
+
+Depois, gere e confira:
+
+```bash
+python -m pip install markdown
+python tools/build.py
+python tools/check.py
+```
+
+O gerador escreve o cabeçalho de cada estudo, as figuras, a página inicial e o site. Edite o texto entre os blocos gerados e nunca dentro deles. Uma área ou subárea nova pede uma linha em `tools/build.py`.
+
+Antes de enviar, retire credenciais, caminhos pessoais, dados privados e material não publicado.

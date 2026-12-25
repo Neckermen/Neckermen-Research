@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Right on every test and still wrong | Neckermen Research Lab</title><meta name="description" content="If a rule passes every test, is it the right rule? Not by itself. After 100 random passes, up to 2.95% failures remain compatible.">
+<meta property="og:title" content="Right on every test and still wrong | Neckermen Research Lab"><meta property="og:description" content="If a rule passes every test, is it the right rule? Not by itself. After 100 random passes, up to 2.95% failures remain compatible."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-CEX-001.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/en/NKR-CEX-001.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../pt/NKR-CEX-001.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Archive</a> / Probability and statistics / NKR-CEX-001</p><h1>Right on every test and still wrong</h1><p class="ask">If a rule passes every test, is it the right rule?</p><p class="answer">Not by itself. After 100 random passes, up to 2.95% failures remain compatible.</p>
+<p class="state"><svg class="mark refuted" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 2h13L2 15z"/><path d="M18 5v13H5z"/></svg><strong>Refuted.</strong> Known result, rederived or explained here. Recorded on 24 December 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-CEX-001/README.md">Source on GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="In this study"><p>In this study</p><ol><li><a href="#summary">Summary</a></li><li><a href="#problem">Problem</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#proof">Proof</a></li><li><a href="#results">Results</a></li><li><a href="#limits">Limits</a></li><li><a href="#open-questions">Open questions</a></li><li><a href="#references">References</a></li></ol></nav><div class="text"><details class="sec" id="summary" open><summary><h2>Summary</h2></summary><div class="prose"><p>A rule can pass every test you give it and still be wrong. The sequence 1, 2, 4, 8, 16 looks like doubling, and for one famous counting problem the next number is 31. This record collects two such cases, proves that no finite set of tests can ever settle the matter alone, and shows what a clean record does allow you to say.</p></div></details><div class="play" data-widget="bound"></div><figure class="chart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 752 380" role="img" aria-label="What zero failures still allows" font-family="Archivo, Helvetica, Arial, sans-serif"><title>What zero failures still allows</title><rect x="-16" y="-10" width="752" height="380" fill="var(--bg)"/><text x="0.0" y="22.0" font-size="17" fill="var(--ink)" text-anchor="start" font-weight="600">What zero failures still allows</text><text x="0.0" y="48.0" font-size="13" fill="var(--soft)" text-anchor="start" font-weight="400">Highest failure rate compatible with 95% confidence</text><line x1="74" x2="700" y1="300.0" y2="300.0" stroke="var(--line)"/><text x="66.0" y="305.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0%</text><line x1="74" x2="700" y1="243.0" y2="243.0" stroke="var(--line)"/><text x="66.0" y="248.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">25%</text><line x1="74" x2="700" y1="186.0" y2="186.0" stroke="var(--line)"/><text x="66.0" y="191.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">50%</text><line x1="74" x2="700" y1="129.0" y2="129.0" stroke="var(--line)"/><text x="66.0" y="134.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">75%</text><line x1="74" x2="700" y1="72.0" y2="72.0" stroke="var(--line)"/><text x="66.0" y="77.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">100%</text><text x="82.0" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">1</text><text x="179.0" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">3</text><text x="285.3" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">10</text><text x="382.3" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">30</text><text x="488.7" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">100</text><text x="585.7" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">300</text><text x="692.0" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">1,000</text><text x="387.0" y="350.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">Random tests, none failed</text><polyline points="82.0,83.4 92.2,87.8 102.3,93.1 112.5,99.3 122.7,106.4 132.8,114.3 143.0,122.8 153.2,131.8 163.3,141.2 173.5,150.8 183.7,160.4 193.8,170.0 204.0,179.4 214.2,188.6 224.3,197.4 234.5,205.8 244.7,213.8 254.8,221.3 265.0,228.4 275.2,234.9 285.3,241.0 295.5,246.6 305.7,251.7 315.8,256.4 326.0,260.7 336.2,264.7 346.3,268.2 356.5,271.4 366.7,274.4 376.8,277.0 387.0,279.4 397.2,281.5 407.3,283.5 417.5,285.2 427.7,286.8 437.8,288.2 448.0,289.4 458.2,290.6 468.3,291.6 478.5,292.5 488.7,293.3 498.8,294.0 509.0,294.6 519.2,295.2 529.3,295.7 539.5,296.2 549.7,296.6 559.8,297.0 570.0,297.3 580.2,297.6 590.3,297.9 600.5,298.1 610.7,298.3 620.8,298.5 631.0,298.6 641.2,298.8 651.3,298.9 661.5,299.0 671.7,299.1 681.8,299.2 692.0,299.3" fill="none" stroke="var(--alt)" stroke-width="2.5" stroke-dasharray=""/><text x="704.0" y="304.3" font-size="14" fill="var(--alt)" text-anchor="start" font-weight="600"></text></svg></figure><details class="sec" id="problem" open><summary><h2>Problem</h2></summary><div class="prose"><p>When every observed case fits, how much has been established?</p></div></details><details class="sec" id="foundation" open><summary><h2>Foundation</h2></summary><div class="prose"><p><strong>Fitting</strong> a rule means agreeing with the cases that were observed. <strong>Identifying</strong> it means being the only rule that could have produced them. The second is much stronger.</p></div></details><details class="sec" id="proof" open><summary><h2>Proof</h2></summary><div class="prose"><p><strong>The circle.</strong> Join n points on a circle with straight lines, with no three lines crossing at one inner point. The number of regions is C(n, 4) + C(n, 2) + 1, which gives 1, 2, 4, 8, 16, 31. It agrees with doubling five times and fails at the sixth. ∎</p>
+<p><strong>The hidden ceiling.</strong> One rule adds up the absolute values in a list. Another does the same but never goes above 16 when the list mixes signs. They agree on 2,998 test inputs: every stretch of every list of up to four numbers from −1 to 2, plus two extreme lists of 64 equal numbers. For (−9, 9) the first gives 18 and the second 16. ∎</p>
+<p><strong>In general.</strong> Let T be any finite set of tests on an infinite domain, and r any rule. Choose an input outside T and change the answer of r there alone. The new rule passes every test in T and is different from r. So a finite set of tests never identifies a rule unless something else restricts which rules are possible. ∎</p></div></details><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><p>What a clean record does give is a bound. If n cases are drawn at random from the same source as future cases, and none fails, then with 95% confidence the failure rate is at most 1 − 0.05^(1/n).</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Random tests, no failures</th>
+<th style="text-align: right;">Failure rate is at most</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">22.1%</td>
+</tr>
+<tr>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">9.5%</td>
+</tr>
+<tr>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">2.95%</td>
+</tr>
+<tr>
+<td style="text-align: right;">299</td>
+<td style="text-align: right;">1.0%</td>
+</tr>
+<tr>
+<td style="text-align: right;">1,000</td>
+<td style="text-align: right;">0.30%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rare exceptions slip through easily. If a rule fails only for lists of length 23, twelve lists with random lengths from 1 to 64 will include that length just 17.2% of the time.</p></div></details><details class="sec" id="limits" open><summary><h2>Limits</h2></summary><div class="prose"><p>Both ideas are known. The circle problem is the classic warning, and the bound is a standard one, often shortened to 3/n. The bound holds only for independent cases drawn from the same source. It says nothing about inputs that the source never produces, which is how the hidden ceiling escapes.</p></div></details><details class="sec" id="open-questions" open><summary><h2>Open questions</h2></summary><div class="prose"><ul>
+<li>Which restrictions on the possible rules are weak enough to be believable and still strong enough to make a few tests decisive?</li>
+</ul></div></details><details class="sec" id="references" open><summary><h2>References</h2></summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1080/0025570x.1996.11996383">Noy (1996). A short solution of a problem in combinatorial geometry</a></li>
+<li><a href="https://oeis.org/A000127">OEIS A000127</a>, the sequence 1, 2, 4, 8, 16, 31</li>
+<li><a href="https://doi.org/10.1001/jama.1983.03330370053031">Hanley and Lippman-Hand (1983). If nothing goes wrong, is everything all right?</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Run the check</h2></summary><div class="prose"><p>This program recomputes the numbers quoted here. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-CEX-001/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-CEX-001/results.json">saved results</a>.</p><pre><code>python studies/NKR-CEX-001/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-PRP-004.html"><span>Previous</span>Jumping a thousand steps ahead</a><a class="next" href="NKR-NTE-001.html"><span>Next</span>Accuracy without coverage</a></nav></article>
+</main>
+<footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+name: Replication / Reprodução
+description: Report that a result did or did not hold for you. / Conte se um resultado se confirmou ou não.
+title: "[NKR-   ] "
+body:
+  - type: input
+    attributes: {label: Study and commit / Estudo e commit}
+    validations: {required: true}
+  - type: dropdown
+    attributes: {label: Outcome / Resultado, options: [Confirmed / Confirmado, Different / Diferente, Inconclusive / Inconclusivo]}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "Environment, inputs and commands / Ambiente, entradas e comandos"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: What you measured / O que você mediu}
+    validations: {required: true}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qual vizinho prevê melhor? | Neckermen Research Lab</title><meta name="description" content="Com oito sensores intercalados, quantas posições atrás olhar? Oito. Isso reduziu o tamanho em 72,6%, e uma posição atrás piorou.">
+<meta property="og:title" content="Qual vizinho prevê melhor? | Neckermen Research Lab"><meta property="og:description" content="Com oito sensores intercalados, quantas posições atrás olhar? Oito. Isso reduziu o tamanho em 72,6%, e uma posição atrás piorou."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-pt.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://neckermen.github.io/Neckermen-Research/en/NKR-EXP-005.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-EXP-005.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Acervo</a><a href="index.html#how">Como ler um registro</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../en/NKR-EXP-005.html" lang="en" hreflang="en">English</a><button type="button" id="theme">Tema</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Acervo</a> / Compressão de dados / NKR-EXP-005</p><h1>Qual vizinho prevê melhor?</h1><p class="ask">Com oito sensores intercalados, quantas posições atrás olhar?</p><p class="answer">Oito. Isso reduziu o tamanho em 72,6%, e uma posição atrás piorou.</p>
+<p class="state"><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><strong>Medido.</strong> Medições próprias de técnicas conhecidas. Registrado em 24 de dezembro de 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-005/README.pt-BR.md">Fonte no GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="Neste estudo"><p>Neste estudo</p><ol><li><a href="#resumo">Resumo</a></li><li><a href="#problema">Problema</a></li><li><a href="#fundamentação">Fundamentação</a></li><li><a href="#evidência">Evidência</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#limitações">Limitações</a></li><li><a href="#questões-abertas">Questões abertas</a></li><li><a href="#referências">Referências</a></li></ol></nav><div class="text"><details class="sec" id="resumo" open><summary><h2>Resumo</h2></summary><div class="prose"><p>Oito sensores se revezam escrevendo um byte cada. Para prever o próximo byte, vale olhar o que veio logo antes? Aquele é de outro sensor. A última leitura do mesmo sensor está oito posições atrás. Olhar para lá reduziu o tamanho comprimido em 72,6%. Olhar uma posição atrás ficou pior do que não fazer nada.</p></div></details><figure class="chart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 752 438" role="img" aria-label="Tamanho comprimido por distância" font-family="Archivo, Helvetica, Arial, sans-serif"><title>Tamanho comprimido por distância</title><rect x="-16" y="-10" width="752" height="438" fill="var(--bg)"/><text x="0.0" y="22.0" font-size="17" fill="var(--ink)" text-anchor="start" font-weight="600">Oito sensores: só múltiplos de oito ajudam</text><text x="0.0" y="48.0" font-size="13" fill="var(--soft)" text-anchor="start" font-weight="400">Tamanho comprimido, milhares de bytes</text><line x1="60" x2="720" y1="330.0" y2="330.0" stroke="var(--line)"/><text x="52.0" y="335.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0</text><line x1="60" x2="720" y1="253.1" y2="253.1" stroke="var(--line)"/><text x="52.0" y="258.1" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">20</text><line x1="60" x2="720" y1="176.2" y2="176.2" stroke="var(--line)"/><text x="52.0" y="181.2" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">40</text><line x1="60" x2="720" y1="99.2" y2="99.2" stroke="var(--line)"/><text x="52.0" y="104.2" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">60</text><rect x="70" y="98.2" width="19" height="231.8" fill="var(--pale)" stroke="var(--main)"/><text x="79.5" y="350.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">1</text><rect x="97" y="99.3" width="19" height="230.7" fill="var(--pale)" stroke="var(--main)"/><rect x="124" y="99.0" width="19" height="231.0" fill="var(--pale)" stroke="var(--main)"/><rect x="151" y="97.4" width="19" height="232.6" fill="var(--pale)" stroke="var(--main)"/><text x="160.5" y="350.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">4</text><rect x="178" y="98.3" width="19" height="231.7" fill="var(--pale)" stroke="var(--main)"/><rect x="205" y="98.6" width="19" height="231.4" fill="var(--pale)" stroke="var(--main)"/><rect x="232" y="97.3" width="19" height="232.7" fill="var(--pale)" stroke="var(--main)"/><rect x="259" y="269.7" width="19" height="60.3" fill="var(--main)" stroke="var(--main)"/><text x="268.5" y="261.7" font-size="14" fill="var(--ink)" text-anchor="middle" font-weight="700">15,7</text><text x="268.5" y="350.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">8</text><rect x="286" y="97.0" width="19" height="233.0" fill="var(--pale)" stroke="var(--main)"/><rect x="313" y="98.9" width="19" height="231.1" fill="var(--pale)" stroke="var(--main)"/><rect x="340" y="98.5" width="19" height="231.5" fill="var(--pale)" stroke="var(--main)"/><rect x="367" y="98.3" width="19" height="231.7" fill="var(--pale)" stroke="var(--main)"/><text x="376.5" y="350.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">12</text><rect x="394" y="98.6" width="19" height="231.4" fill="var(--pale)" stroke="var(--main)"/><rect x="421" y="98.6" width="19" height="231.4" fill="var(--pale)" stroke="var(--main)"/><rect x="448" y="96.7" width="19" height="233.3" fill="var(--pale)" stroke="var(--main)"/><rect x="475" y="246.1" width="19" height="83.9" fill="var(--main)" stroke="var(--main)"/><text x="484.5" y="238.1" font-size="14" fill="var(--ink)" text-anchor="middle" font-weight="700">21,8</text><text x="484.5" y="350.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">16</text><rect x="502" y="96.5" width="19" height="233.5" fill="var(--pale)" stroke="var(--main)"/><rect x="529" y="98.8" width="19" height="231.2" fill="var(--pale)" stroke="var(--main)"/><rect x="556" y="98.8" width="19" height="231.2" fill="var(--pale)" stroke="var(--main)"/><rect x="583" y="98.4" width="19" height="231.6" fill="var(--pale)" stroke="var(--main)"/><text x="592.5" y="350.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">20</text><rect x="610" y="98.8" width="19" height="231.2" fill="var(--pale)" stroke="var(--main)"/><rect x="637" y="98.4" width="19" height="231.6" fill="var(--pale)" stroke="var(--main)"/><rect x="664" y="96.7" width="19" height="233.3" fill="var(--pale)" stroke="var(--main)"/><rect x="691" y="234.0" width="19" height="96.0" fill="var(--main)" stroke="var(--main)"/><text x="700.5" y="226.0" font-size="14" fill="var(--ink)" text-anchor="middle" font-weight="700">25,0</text><text x="700.5" y="350.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">24</text><line x1="60" x2="720" y1="280.1" y2="280.1" stroke="var(--alt)" stroke-width="2" stroke-dasharray="6 4"/><text x="60.0" y="404.0" font-size="13" fill="var(--alt)" text-anchor="start" font-weight="400">Linha tracejada: piso teórico, 13,0 mil bytes</text><text x="390.0" y="376.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">Distância para trás, em bytes</text></svg></figure><details class="sec" id="problema" open><summary><h2>Problema</h2></summary><div class="prose"><p>Quando dados de várias fontes estão intercalados, com qual byte anterior vale a pena comparar, e faz diferença separar as fontes antes?</p></div></details><details class="sec" id="fundamentação" open><summary><h2>Fundamentação</h2></summary><div class="prose"><p>Para uma distância d, troque cada byte pela diferença em relação ao byte d posições antes, módulo 256. Os primeiros d bytes ficam como estão. Somar as diferenças de volta, em ordem, recupera o original.</p>
+<p>Cada sensor simulado varia −1, 0 ou +1 com chances iguais a cada leitura. Isso carrega log₂ 3 ≈ 1,585 bit por byte, então em média nenhum método sem perdas desce muito abaixo de 12.983 bytes nesses arquivos de 65.536 bytes, fora pequenos custos fixos.</p></div></details><details class="sec" id="evidência" open><summary><h2>Evidência</h2></summary><div class="prose"><p>Mediana do tamanho comprimido em dez arquivos, com zlib no nível 6:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Tratamento</th>
+<th style="text-align: right;">Oito sensores</th>
+<th style="text-align: right;">Um sensor</th>
+<th style="text-align: right;">Ruído puro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Nenhum</td>
+<td style="text-align: right;">57.230,5</td>
+<td style="text-align: right;">28.368</td>
+<td style="text-align: right;">65.564</td>
+</tr>
+<tr>
+<td style="text-align: left;">Diferença, 1 atrás</td>
+<td style="text-align: right;">60.278</td>
+<td style="text-align: right;"><strong>15.660</strong></td>
+<td style="text-align: right;">65.564</td>
+</tr>
+<tr>
+<td style="text-align: left;">Diferença, 8 atrás</td>
+<td style="text-align: right;"><strong>15.684</strong></td>
+<td style="text-align: right;">23.374,5</td>
+<td style="text-align: right;">65.564</td>
+</tr>
+<tr>
+<td style="text-align: left;">Separar os sensores, depois 1 atrás</td>
+<td style="text-align: right;"><strong>15.684</strong></td>
+<td style="text-align: right;">31.019</td>
+<td style="text-align: right;">65.564</td>
+</tr>
+</tbody>
+</table></div></div></details><details class="sec" id="resultados" open><summary><h2>Resultados</h2></summary><div class="prose"><p>Só múltiplos de oito ajudam com oito sensores: 15.684 bytes em 8, 21.823 em 16 e 24.961 em 24. Todas as outras distâncias até 23 ficaram entre 59.982 e 60.712.</p>
+<p><strong>Separar antes ou depois é quase a mesma coisa.</strong> Tire diferenças à distância d e depois separe as d fontes, ou separe primeiro e tire diferenças à distância 1. Os dois resultados podem diferir em no máximo d − 1 bytes, aqueles em que uma nova fonte começa. Em todo o resto, ambos guardam a diferença entre leituras seguidas da mesma fonte. ∎ Nos nossos arquivos a diferença foi de no máximo 7 bytes, e as medianas de tamanho foram iguais.</p></div></details><details class="sec" id="limitações" open><summary><h2>Limitações</h2></summary><div class="prose"><p>Dados simulados, feitos para que a distância certa exista. Sensores reais podem perder leituras, e um byte perdido desloca o padrão. O formato de imagem PNG usa a mesma ideia desde os anos 1990, comparando cada byte com o de cima. O estudo mede um mecanismo conhecido em outro cenário.</p></div></details><details class="sec" id="questões-abertas" open><summary><h2>Questões abertas</h2></summary><div class="prose"><ul>
+<li>Qual é a forma mais barata e confiável de achar a distância quando ninguém informa o número de fontes?</li>
+</ul></div></details><details class="sec" id="referências" open><summary><h2>Referências</h2></summary><div class="prose"><ul>
+<li><a href="https://www.w3.org/TR/PNG-Filters.html">PNG specification. Filter algorithms</a></li>
+<li><a href="https://doi.org/10.1016/j.ascom.2015.07.002">Masui et al. (2015). A compression scheme for radio data in high performance computing</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Rodar a verificação</h2></summary><div class="prose"><p>Este programa recalcula os números citados aqui. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-005/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-005/results.json">resultados salvos</a>.</p><pre><code>python studies/NKR-EXP-005/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-EXP-004.html"><span>Anterior</span>Uma amostra ruim no meio</a></nav></article>
+</main>
+<footer><p>Mantido por Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.pt-BR.md">Como citar</a></p></footer>
+</body>
+</html>

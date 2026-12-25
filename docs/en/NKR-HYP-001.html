@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two wrong moves, one right answer | Neckermen Research Lab</title><meta name="description" content="Can two operations that fail alone succeed together? Yes, it can happen. How to find useful pairs in new problems is still open.">
+<meta property="og:title" content="Two wrong moves, one right answer | Neckermen Research Lab"><meta property="og:description" content="Can two operations that fail alone succeed together? Yes, it can happen. How to find useful pairs in new problems is still open."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-HYP-001.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/en/NKR-HYP-001.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../pt/NKR-HYP-001.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Archive</a> / Mathematics / NKR-HYP-001</p><h1>Two wrong moves, one right answer</h1><p class="ask">Can two operations that fail alone succeed together?</p><p class="answer">Yes, it can happen. How to find useful pairs in new problems is still open.</p>
+<p class="state"><svg class="mark open" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M18 7V2H2v16h16v-5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg><strong>Open hypothesis.</strong> General hypothesis by Neckermen, illustrated with known examples. Recorded on 24 December 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-HYP-001/README.md">Source on GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="In this study"><p>In this study</p><ol><li><a href="#summary">Summary</a></li><li><a href="#problem">Problem</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#hypothesis">Hypothesis</a></li><li><a href="#proof">Proof</a></li><li><a href="#results">Results</a></li><li><a href="#limits">Limits</a></li><li><a href="#open-questions">Open questions</a></li><li><a href="#references">References</a></li></ol></nav><div class="text"><details class="sec" id="summary" open><summary><h2>Summary</h2></summary><div class="prose"><p>A move that fails on its own can still be part of a solution. On a four-position dial, one step forward misses the goal of ending where you started, and so does one step back. One after the other, they succeed from every position. This record proves that such cases exist. Whether they can be found systematically in new problems is an open hypothesis.</p></div></details><div class="play" data-widget="dial"></div><details class="sec" id="problem" open><summary><h2>Problem</h2></summary><div class="prose"><p>Can an operation discarded for one problem become useful in another context, or in combination with other operations? Can judging a whole algorithm hide the value of one of its parts?</p></div></details><details class="sec" id="foundation" open><summary><h2>Foundation</h2></summary><div class="prose"><p>Let U(f, c) be the usefulness of operation f in context c, for a stated measure, baseline and resource budget. The context includes the task, the input distribution, the goal and the constraints.</p>
+<p>Suppose f was tested only on a subset S of all contexts C, and U(f, c) = 0 for every c in S. It does not follow that U(f, c) = 0 on the rest of C. Take C = {0, 1}, S = {0} and U(f, c) = c. This limits what can be inferred. It does not say that every operation is useful somewhere.</p></div></details><details class="sec" id="hypothesis" open><summary><h2>Hypothesis</h2></summary><div class="prose"><ul>
+<li>Parts of low-performing algorithms can improve solutions in specific contexts.</li>
+<li>Combinations of discarded parts can beat conventional alternatives on an equal budget.</li>
+<li>Keeping negative results helps to map where a method is valid.</li>
+</ul>
+<p>A fair test fixes tasks, measures and budgets in advance. It separates development from evaluation, compares against conventional search, single parts and random controls, repeats on independent families of problems, and publishes the failures.</p></div></details><details class="sec" id="proof" open><summary><h2>Proof</h2></summary><div class="prose"><p><strong>The dial.</strong> Let X be uniform on {0, 1, 2, 3}. The goal is to return X, blind guessing scores 1/4, and usefulness is accuracy minus 1/4. Let A(x) = (x + 1) mod 4 and B(x) = (x − 1) mod 4. Neither ever returns x, so U(A) = U(B) = −1/4. But B(A(x)) = x for all x, so U(B∘A) = 1 − 1/4 = 3/4. ∎</p>
+<p><strong>Zero information each, everything together.</strong> Let X and Y be independent fair bits and Z = X XOR Y. Knowing X alone leaves Z a fair bit, and the same holds for Y, so I(X; Z) = I(Y; Z) = 0. Knowing both determines Z, so I((X, Y); Z) = 1 bit. ∎</p></div></details><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Usefulness</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">One step forward</td>
+<td style="text-align: right;">−1/4</td>
+</tr>
+<tr>
+<td style="text-align: left;">One step back</td>
+<td style="text-align: right;">−1/4</td>
+</tr>
+<tr>
+<td style="text-align: left;">Forward, then back</td>
+<td style="text-align: right;">3/4</td>
+</tr>
+</tbody>
+</table></div></div></details><details class="sec" id="limits" open><summary><h2>Limits</h2></summary><div class="prose"><p>Both examples were built to show the effect. They prove that it can happen, and say nothing about how often it does. No general advantage has been measured. The XOR example is a classic.</p></div></details><details class="sec" id="open-questions" open><summary><h2>Open questions</h2></summary><div class="prose"><ul>
+<li>How frequent are such pairs in problems nobody designed for the purpose?</li>
+<li>Is there a test on single parts that predicts which combinations are worth trying? <a href="NKR-PRP-001.html">NKR-PRP-001</a> shows that no such test can work in every case.</li>
+</ul></div></details><details class="sec" id="references" open><summary><h2>References</h2></summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x">Shannon (1948). A mathematical theory of communication</a></li>
+<li><a href="https://doi.org/10.1109/4235.585893">Wolpert and Macready (1997). No free lunch theorems for optimization</a></li>
+<li><a href="https://arxiv.org/abs/1004.2515">Williams and Beer (2010). Nonnegative decomposition of multivariate information</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Run the check</h2></summary><div class="prose"><p>This program recomputes the numbers quoted here. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-HYP-001/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-HYP-001/results.json">saved results</a>.</p><pre><code>python studies/NKR-HYP-001/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-EXP-006.html"><span>Previous</span>The shortest way to a power</a><a class="next" href="NKR-PRP-004.html"><span>Next</span>Jumping a thousand steps ahead</a></nav></article>
+</main>
+<footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
+</body>
+</html>

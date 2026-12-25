@@ -1,0 +1,12 @@
+name: Error in a study / Erro em um estudo
+description: Point out a wrong statement, number or reference. / Aponte uma afirmação, um número ou uma referência errada.
+title: "[NKR-   ] "
+body:
+  - type: input
+    attributes: {label: Study / Estudo, placeholder: NKR-PRP-002}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: What is wrong / O que está errado}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Evidence or counterexample / Evidência ou contraexemplo}

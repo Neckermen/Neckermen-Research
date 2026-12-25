@@ -1,0 +1,21 @@
+{
+  "id": "NKR-CEX-001",
+  "order": 7,
+  "field": "stats",
+  "subfield": "infer",
+  "evidence": "refuted",
+  "novelty": "known",
+  "date": "2026-12-24",
+  "title": {
+    "en": "Right on every test and still wrong",
+    "pt": "Certa em todos os testes e mesmo assim errada"
+  },
+  "question": {
+    "en": "If a rule passes every test, is it the right rule?",
+    "pt": "Se uma regra passa em todos os testes, ela é a regra certa?"
+  },
+  "answer": {
+    "en": "Not by itself. After 100 random passes, up to 2.95% failures remain compatible.",
+    "pt": "Não só por isso. Após 100 acertos sorteados, ainda cabem até 2,95% de falhas."
+  }
+}

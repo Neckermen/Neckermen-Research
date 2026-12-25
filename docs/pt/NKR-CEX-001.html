@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Certa em todos os testes e mesmo assim errada | Neckermen Research Lab</title><meta name="description" content="Se uma regra passa em todos os testes, ela é a regra certa? Não só por isso. Após 100 acertos sorteados, ainda cabem até 2,95% de falhas.">
+<meta property="og:title" content="Certa em todos os testes e mesmo assim errada | Neckermen Research Lab"><meta property="og:description" content="Se uma regra passa em todos os testes, ela é a regra certa? Não só por isso. Após 100 acertos sorteados, ainda cabem até 2,95% de falhas."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-pt.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://neckermen.github.io/Neckermen-Research/en/NKR-CEX-001.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-CEX-001.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Acervo</a><a href="index.html#how">Como ler um registro</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../en/NKR-CEX-001.html" lang="en" hreflang="en">English</a><button type="button" id="theme">Tema</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Acervo</a> / Probabilidade e estatística / NKR-CEX-001</p><h1>Certa em todos os testes e mesmo assim errada</h1><p class="ask">Se uma regra passa em todos os testes, ela é a regra certa?</p><p class="answer">Não só por isso. Após 100 acertos sorteados, ainda cabem até 2,95% de falhas.</p>
+<p class="state"><svg class="mark refuted" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 2h13L2 15z"/><path d="M18 5v13H5z"/></svg><strong>Refutado.</strong> Resultado conhecido, deduzido de novo ou explicado aqui. Registrado em 24 de dezembro de 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-CEX-001/README.pt-BR.md">Fonte no GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="Neste estudo"><p>Neste estudo</p><ol><li><a href="#resumo">Resumo</a></li><li><a href="#problema">Problema</a></li><li><a href="#fundamentação">Fundamentação</a></li><li><a href="#demonstração">Demonstração</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#limitações">Limitações</a></li><li><a href="#questões-abertas">Questões abertas</a></li><li><a href="#referências">Referências</a></li></ol></nav><div class="text"><details class="sec" id="resumo" open><summary><h2>Resumo</h2></summary><div class="prose"><p>Uma regra pode passar em todos os testes que você faz e mesmo assim estar errada. A sequência 1, 2, 4, 8, 16 parece dobrar a cada passo, e num problema famoso de contagem o próximo número é 31. Este registro reúne dois casos assim, prova que nenhum conjunto finito de testes resolve a questão sozinho e mostra o que um histórico sem falhas permite dizer.</p></div></details><div class="play" data-widget="bound"></div><figure class="chart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 752 380" role="img" aria-label="O que zero falhas ainda permite" font-family="Archivo, Helvetica, Arial, sans-serif"><title>O que zero falhas ainda permite</title><rect x="-16" y="-10" width="752" height="380" fill="var(--bg)"/><text x="0.0" y="22.0" font-size="17" fill="var(--ink)" text-anchor="start" font-weight="600">O que zero falhas ainda permite</text><text x="0.0" y="48.0" font-size="13" fill="var(--soft)" text-anchor="start" font-weight="400">Maior taxa de falha compatível com 95% de confiança</text><line x1="74" x2="700" y1="300.0" y2="300.0" stroke="var(--line)"/><text x="66.0" y="305.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">0%</text><line x1="74" x2="700" y1="243.0" y2="243.0" stroke="var(--line)"/><text x="66.0" y="248.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">25%</text><line x1="74" x2="700" y1="186.0" y2="186.0" stroke="var(--line)"/><text x="66.0" y="191.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">50%</text><line x1="74" x2="700" y1="129.0" y2="129.0" stroke="var(--line)"/><text x="66.0" y="134.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">75%</text><line x1="74" x2="700" y1="72.0" y2="72.0" stroke="var(--line)"/><text x="66.0" y="77.0" font-size="13" fill="var(--soft)" text-anchor="end" font-weight="400">100%</text><text x="82.0" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">1</text><text x="179.0" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">3</text><text x="285.3" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">10</text><text x="382.3" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">30</text><text x="488.7" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">100</text><text x="585.7" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">300</text><text x="692.0" y="326.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">1.000</text><text x="387.0" y="350.0" font-size="13" fill="var(--soft)" text-anchor="middle" font-weight="400">Testes sorteados, nenhum falhou</text><polyline points="82.0,83.4 92.2,87.8 102.3,93.1 112.5,99.3 122.7,106.4 132.8,114.3 143.0,122.8 153.2,131.8 163.3,141.2 173.5,150.8 183.7,160.4 193.8,170.0 204.0,179.4 214.2,188.6 224.3,197.4 234.5,205.8 244.7,213.8 254.8,221.3 265.0,228.4 275.2,234.9 285.3,241.0 295.5,246.6 305.7,251.7 315.8,256.4 326.0,260.7 336.2,264.7 346.3,268.2 356.5,271.4 366.7,274.4 376.8,277.0 387.0,279.4 397.2,281.5 407.3,283.5 417.5,285.2 427.7,286.8 437.8,288.2 448.0,289.4 458.2,290.6 468.3,291.6 478.5,292.5 488.7,293.3 498.8,294.0 509.0,294.6 519.2,295.2 529.3,295.7 539.5,296.2 549.7,296.6 559.8,297.0 570.0,297.3 580.2,297.6 590.3,297.9 600.5,298.1 610.7,298.3 620.8,298.5 631.0,298.6 641.2,298.8 651.3,298.9 661.5,299.0 671.7,299.1 681.8,299.2 692.0,299.3" fill="none" stroke="var(--alt)" stroke-width="2.5" stroke-dasharray=""/><text x="704.0" y="304.3" font-size="14" fill="var(--alt)" text-anchor="start" font-weight="600"></text></svg></figure><details class="sec" id="problema" open><summary><h2>Problema</h2></summary><div class="prose"><p>Quando todos os casos observados se encaixam, quanto foi estabelecido?</p></div></details><details class="sec" id="fundamentação" open><summary><h2>Fundamentação</h2></summary><div class="prose"><p><strong>Ajustar</strong> uma regra é concordar com os casos observados. <strong>Identificar</strong> a regra é mostrar que só ela poderia tê-los produzido. O segundo é muito mais forte.</p></div></details><details class="sec" id="demonstração" open><summary><h2>Demonstração</h2></summary><div class="prose"><p><strong>O círculo.</strong> Ligue n pontos de um círculo com retas, sem que três delas se cruzem no mesmo ponto interno. O número de regiões é C(n, 4) + C(n, 2) + 1, que dá 1, 2, 4, 8, 16, 31. Concorda com a duplicação cinco vezes e falha na sexta. ∎</p>
+<p><strong>O teto escondido.</strong> Uma regra soma os valores absolutos de uma lista. Outra faz o mesmo, mas nunca passa de 16 quando a lista mistura sinais. Elas concordam em 2.998 entradas de teste: todos os trechos de todas as listas de até quatro números entre −1 e 2, mais duas listas extremas com 64 números iguais. Para (−9, 9), a primeira dá 18 e a segunda dá 16. ∎</p>
+<p><strong>Em geral.</strong> Seja T um conjunto finito qualquer de testes em um domínio infinito, e r uma regra qualquer. Escolha uma entrada fora de T e mude a resposta de r só nela. A nova regra passa em todos os testes de T e é diferente de r. Logo, um conjunto finito de testes nunca identifica uma regra, a não ser que algo mais restrinja quais regras são possíveis. ∎</p></div></details><details class="sec" id="resultados" open><summary><h2>Resultados</h2></summary><div class="prose"><p>O que um histórico limpo dá é um limite. Se n casos são sorteados da mesma fonte que os casos futuros, e nenhum falha, então com 95% de confiança a taxa de falha é no máximo 1 − 0,05^(1/n).</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Testes sorteados, sem falhas</th>
+<th style="text-align: right;">A taxa de falha é no máximo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">22,1%</td>
+</tr>
+<tr>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">9,5%</td>
+</tr>
+<tr>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">2,95%</td>
+</tr>
+<tr>
+<td style="text-align: right;">299</td>
+<td style="text-align: right;">1,0%</td>
+</tr>
+<tr>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">0,30%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Exceções raras escapam com facilidade. Se uma regra falha só para listas de tamanho 23, doze listas com tamanhos sorteados de 1 a 64 incluem esse tamanho apenas 17,2% das vezes.</p></div></details><details class="sec" id="limitações" open><summary><h2>Limitações</h2></summary><div class="prose"><p>As duas ideias são conhecidas. O problema do círculo é o alerta clássico, e o limite é padrão, muitas vezes abreviado para 3/n. Ele só vale para casos independentes vindos da mesma fonte. Nada diz sobre entradas que a fonte nunca produz, e é assim que o teto escondido escapa.</p></div></details><details class="sec" id="questões-abertas" open><summary><h2>Questões abertas</h2></summary><div class="prose"><ul>
+<li>Que restrições sobre as regras possíveis são fracas o bastante para serem plausíveis e fortes o bastante para tornar poucos testes decisivos?</li>
+</ul></div></details><details class="sec" id="referências" open><summary><h2>Referências</h2></summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1080/0025570x.1996.11996383">Noy (1996). A short solution of a problem in combinatorial geometry</a></li>
+<li><a href="https://oeis.org/A000127">OEIS A000127</a>, a sequência 1, 2, 4, 8, 16, 31</li>
+<li><a href="https://doi.org/10.1001/jama.1983.03330370053031">Hanley e Lippman-Hand (1983). If nothing goes wrong, is everything all right?</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Rodar a verificação</h2></summary><div class="prose"><p>Este programa recalcula os números citados aqui. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-CEX-001/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-CEX-001/results.json">resultados salvos</a>.</p><pre><code>python studies/NKR-CEX-001/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-PRP-004.html"><span>Anterior</span>Saltar mil passos à frente</a><a class="next" href="NKR-NTE-001.html"><span>Próximo</span>Acerto sem cobertura</a></nav></article>
+</main>
+<footer><p>Mantido por Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.pt-BR.md">Como citar</a></p></footer>
+</body>
+</html>

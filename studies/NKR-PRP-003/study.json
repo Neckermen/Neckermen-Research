@@ -1,0 +1,21 @@
+{
+  "id": "NKR-PRP-003",
+  "order": 4,
+  "field": "math",
+  "subfield": "algebra",
+  "evidence": "proved",
+  "novelty": "elementary",
+  "date": "2026-12-24",
+  "title": {
+    "en": "When order changes the second item",
+    "pt": "Quando a ordem muda o segundo item"
+  },
+  "question": {
+    "en": "Remove repeats, then transform, or the other way round?",
+    "pt": "Retirar repetidos e depois transformar, ou o contrário?"
+  },
+  "answer": {
+    "en": "The final set is the same. The second item changes exactly when the first two distinct values collide.",
+    "pt": "O conjunto final é o mesmo. O segundo item muda exatamente quando os dois primeiros valores distintos colidem."
+  }
+}

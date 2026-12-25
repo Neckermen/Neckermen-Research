@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acumulados que não se desfazem | Neckermen Research Lab</title><meta name="description" content="O truque que funciona para somas funciona para o mínimo? Não. Funciona exatamente nas operações em que resultados iguais obrigam partes iguais.">
+<meta property="og:title" content="Acumulados que não se desfazem | Neckermen Research Lab"><meta property="og:description" content="O truque que funciona para somas funciona para o mínimo? Não. Funciona exatamente nas operações em que resultados iguais obrigam partes iguais."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-pt.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://neckermen.github.io/Neckermen-Research/en/NKR-CEX-002.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-CEX-002.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Acervo</a><a href="index.html#how">Como ler um registro</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../en/NKR-CEX-002.html" lang="en" hreflang="en">English</a><button type="button" id="theme">Tema</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Acervo</a> / Algoritmos / NKR-CEX-002</p><h1>Acumulados que não se desfazem</h1><p class="ask">O truque que funciona para somas funciona para o mínimo?</p><p class="answer">Não. Funciona exatamente nas operações em que resultados iguais obrigam partes iguais.</p>
+<p class="state"><svg class="mark refuted" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 2h13L2 15z"/><path d="M18 5v13H5z"/></svg><strong>Refutado.</strong> Resultado elementar, sem reivindicar prioridade. Registrado em 24 de dezembro de 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-CEX-002/README.pt-BR.md">Fonte no GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="Neste estudo"><p>Neste estudo</p><ol><li><a href="#resumo">Resumo</a></li><li><a href="#problema">Problema</a></li><li><a href="#fundamentação">Fundamentação</a></li><li><a href="#demonstração">Demonstração</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#limitações">Limitações</a></li><li><a href="#questões-abertas">Questões abertas</a></li><li><a href="#referências">Referências</a></li></ol></nav><div class="text"><details class="sec" id="resumo" open><summary><h2>Resumo</h2></summary><div class="prose"><p>Guarde o total acumulado das vendas diárias e você obtém as vendas de qualquer período com uma subtração. Tente o mesmo com o mínimo acumulado e não funciona: duas histórias diferentes deixam exatamente os mesmos mínimos. Este registro dá a condição exata que separa as operações que funcionam das que não funcionam.</p></div></details><details class="sec" id="problema" open><summary><h2>Problema</h2></summary><div class="prose"><p>Uma lista x₁, …, xₙ é combinada com uma operação ∗, e guardamos só os resultados acumulados Pᵢ = x₁ ∗ … ∗ xᵢ. Para quais operações dá para recuperar qualquer trecho da lista a partir do que foi guardado?</p></div></details><details class="sec" id="fundamentação" open><summary><h2>Fundamentação</h2></summary><div class="prose"><p>Suponha que ∗ é associativa, ou seja, o agrupamento não importa. O trecho de l + 1 até r tem o valor B = xₗ₊₁ ∗ … ∗ xᵣ, e Pᵣ = Pₗ ∗ B.</p>
+<p>Chame a operação de <strong>cancelativa</strong> se a ∗ x = a ∗ y sempre obriga x = y.</p></div></details><details class="sec" id="demonstração" open><summary><h2>Demonstração</h2></summary><div class="prose"><p><strong>Proposição.</strong> Todo trecho de toda lista pode ser recuperado dos resultados acumulados se, e somente se, ∗ é cancelativa.</p>
+<p>Se ∗ é cancelativa, só um valor B satisfaz Pᵣ = Pₗ ∗ B, então Pₗ e Pᵣ o determinam. Se ∗ não é cancelativa, existem a e x ≠ y com a ∗ x = a ∗ y. As listas (a, x) e (a, y) têm os mesmos acumulados, mas o segundo item é diferente. ∎</p>
+<p><strong>O contraexemplo do mínimo.</strong> (1, 8) e (1, 3) têm os mesmos mínimos acumulados, 1 e 1. O mínimo do segundo item é 8 em uma e 3 na outra.</p></div></details><details class="sec" id="resultados" open><summary><h2>Resultados</h2></summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Operação</th>
+<th style="text-align: left;">Recupera qualquer trecho?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Soma</td>
+<td style="text-align: left;">Sim</td>
+</tr>
+<tr>
+<td style="text-align: left;">XOR de bits</td>
+<td style="text-align: left;">Sim</td>
+</tr>
+<tr>
+<td style="text-align: left;">Produto, sem zeros</td>
+<td style="text-align: left;">Sim</td>
+</tr>
+<tr>
+<td style="text-align: left;">Juntar textos</td>
+<td style="text-align: left;">Sim</td>
+</tr>
+<tr>
+<td style="text-align: left;">Produto, com zeros</td>
+<td style="text-align: left;">Não</td>
+</tr>
+<tr>
+<td style="text-align: left;">Mínimo, máximo</td>
+<td style="text-align: left;">Não</td>
+</tr>
+<tr>
+<td style="text-align: left;">Máximo divisor comum</td>
+<td style="text-align: left;">Não</td>
+</tr>
+</tbody>
+</table></div>
+<p>Juntar textos é a linha interessante. Nenhum texto desfaz outro ao ser juntado, e mesmo assim dá para recuperar o trecho cortando o começo conhecido. O conselho usual pede uma inversa, e cancelar já basta.</p>
+<p>Quando funciona, compensa. Para 768 trechos sorteados de uma lista de 768 números, somar direto custou 193.501 adições. Com totais acumulados foram 1.536 operações, contando a construção.</p></div></details><details class="sec" id="limitações" open><summary><h2>Limitações</h2></summary><div class="prose"><p>O enunciado usual pede um grupo, em que todo elemento tem inverso. O refinamento para o cancelamento é elementar e não reivindicamos prioridade. A proposição diz que a resposta está determinada, não que é barata de calcular. Mudar um item obriga a refazer os totais seguintes. Para mínimo e máximo, outras estruturas funcionam bem, como as tabelas esparsas.</p></div></details><details class="sec" id="questões-abertas" open><summary><h2>Questões abertas</h2></summary><div class="prose"><ul>
+<li>Para as operações que falham, qual é a menor informação extra por item que devolve todos os trechos?</li>
+</ul></div></details><details class="sec" id="referências" open><summary><h2>Referências</h2></summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1002/spe.4380240306">Fenwick (1994). A new data structure for cumulative frequency tables</a></li>
+<li><a href="https://doi.org/10.1007/10719839_9">Bender e Farach-Colton (2000). The LCA problem revisited</a></li>
+<li><a href="https://byorgey.github.io/blog/posts/2025/06/23/range-queries-classified.html">Yorgey (2025). Range queries, classified</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Rodar a verificação</h2></summary><div class="prose"><p>Este programa recalcula os números citados aqui. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-CEX-002/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-CEX-002/results.json">resultados salvos</a>.</p><pre><code>python studies/NKR-CEX-002/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-NTE-001.html"><span>Anterior</span>Acerto sem cobertura</a><a class="next" href="NKR-PRP-006.html"><span>Próximo</span>Quando as falhas têm a mesma causa</a></nav></article>
+</main>
+<footer><p>Mantido por Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.pt-BR.md">Como citar</a></p></footer>
+</body>
+</html>

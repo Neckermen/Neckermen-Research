@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What testing in pairs cannot see | Neckermen Research Lab</title><meta name="description" content="If no single part and no pair works, can three together? Yes. For any n, a target can need all n parts while any n − 1 of them say nothing.">
+<meta property="og:title" content="What testing in pairs cannot see | Neckermen Research Lab"><meta property="og:description" content="If no single part and no pair works, can three together? Yes. For any n, a target can need all n parts while any n − 1 of them say nothing."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/pt/NKR-PRP-001.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/en/NKR-PRP-001.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../pt/NKR-PRP-001.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Archive</a> / Mathematics / NKR-PRP-001</p><h1>What testing in pairs cannot see</h1><p class="ask">If no single part and no pair works, can three together?</p><p class="answer">Yes. For any n, a target can need all n parts while any n − 1 of them say nothing.</p>
+<p class="state"><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><strong>Proved.</strong> Known result, rederived or explained here. Recorded on 24 December 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-001/README.md">Source on GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="In this study"><p>In this study</p><ol><li><a href="#summary">Summary</a></li><li><a href="#problem">Problem</a></li><li><a href="#foundation">Foundation</a></li><li><a href="#proof">Proof</a></li><li><a href="#results">Results</a></li><li><a href="#limits">Limits</a></li><li><a href="#open-questions">Open questions</a></li><li><a href="#references">References</a></li></ol></nav><div class="text"><details class="sec" id="summary" open><summary><h2>Summary</h2></summary><div class="prose"><p>Testing parts one by one, or two by two, can miss a solution that needs three. Here is a goal that no single operation and no pair can reach, while all three together reach it easily. The general version: for any n, there is a target about which any n − 1 components say nothing at all, and all n say everything.</p></div></details><details class="sec" id="problem" open><summary><h2>Problem</h2></summary><div class="prose"><p>Suppose you want to know which components of a method matter. You remove them one at a time, or try them in pairs. What can that kind of test never see?</p></div></details><details class="sec" id="foundation" open><summary><h2>Foundation</h2></summary><div class="prose"><p>Let v(S) = 1 if some sequence built only from the components in S reaches the goal, and 0 otherwise.</p>
+<ul>
+<li>The <strong>Shapley value</strong> of a component is its average contribution over every order in which components can join.</li>
+<li>The <strong>interaction</strong> of two components is v(AB) − v(A) − v(B) + v(∅). It is positive when they need each other and negative when either one is enough.</li>
+</ul></div></details><details class="sec" id="proof" open><summary><h2>Proof</h2></summary><div class="prose"><p><strong>Equal credit, opposite situations.</strong> Case 1: both A and B are required, so v(A) = v(B) = 0 and v(AB) = 1. Case 2: either one is enough, so v(A) = v(B) = v(AB) = 1. By symmetry each component gets Shapley value 1/2 in both cases. The interaction is +1 in the first and −1 in the second. Credit alone cannot tell teammates from substitutes. ∎</p>
+<p><strong>Three that only work together.</strong> On the integers from −3 to 3, with sequences of up to three steps, the goal is 2|x| + 1 and the operations are double, absolute value and add one. Trying every sequence shows that no proper subset of the operations reaches the goal. Two sequences reach it, and both use all three.</p>
+<p><strong>Any size.</strong> Let the target be the parity of n independent fair bits. Fix any n − 1 of them. Flipping the missing bit pairs up the remaining cases with opposite parity, so the parity is still a fair bit. Any n − 1 components carry zero information and all n carry one full bit. ∎</p></div></details><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Operations available</th>
+<th style="text-align: right;">Sequences that reach 2∣x∣ + 1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Any one of the three</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Any two of the three</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Double, absolute value, add one</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table></div>
+<p>In this example every interaction of order one and two is zero. Only the third-order term is not.</p></div></details><details class="sec" id="limits" open><summary><h2>Limits</h2></summary><div class="prose"><p>This is a known fact about cooperative games and about parity, shown here with a small example that can be checked by hand. The enumeration covers seven integers and three steps. With longer sequences other solutions could exist.</p></div></details><details class="sec" id="open-questions" open><summary><h2>Open questions</h2></summary><div class="prose"><ul>
+<li>In problems that arise naturally, how often do interactions of order three or more decide the outcome?</li>
+</ul></div></details><details class="sec" id="references" open><summary><h2>References</h2></summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1515/9781400881970-018">Shapley (1953). A value for n-person games</a></li>
+<li><a href="https://doi.org/10.1007/s001820050125">Grabisch and Roubens (1999). An axiomatic approach to the concept of interaction among players in cooperative games</a></li>
+<li><a href="https://arxiv.org/abs/1004.2515">Williams and Beer (2010). Nonnegative decomposition of multivariate information</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Run the check</h2></summary><div class="prose"><p>This program recomputes the numbers quoted here. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-001/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-PRP-001/results.json">saved results</a>.</p><pre><code>python studies/NKR-PRP-001/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-PRP-003.html"><span>Previous</span>When order changes the second item</a><a class="next" href="NKR-EXP-006.html"><span>Next</span>The shortest way to a power</a></nav></article>
+</main>
+<footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
+</body>
+</html>

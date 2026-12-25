@@ -1,90 +1,457 @@
-![Neckermen Research: a map of independent research](assets/research-en.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.svg"><img src="assets/banner-en-light.svg" alt="Neckermen Research Lab. Independent research in mathematics and computing"></picture>
 
-**English** · [Português](README.pt-BR.md) · [Discussions](https://github.com/Neckermen/Neckermen-Research/discussions) · [How to cite](AUTHORS.md)
+[Português](README.pt-BR.md)
 
-# Neckermen Research Lab
+Independent research in mathematics and computing. Each record says what was proved, what was measured, and where it stops holding.
 
-Independent research in mathematics and computing. Choose a question to see the result and where it holds.
-
-## Browse by field
+## Browse the archive
 
 <details>
-<summary><strong>01 · Mathematics</strong> — Can two wrong moves give the right answer?</summary>
+<summary><strong>Mathematics</strong> (6)</summary>
+<br>
 
-**Open hypothesis** · On a four-position dial, move forward one step and then back one. Each step alone misses the goal of keeping the starting position. Together they succeed at all four positions.
+<blockquote>
+<details>
+<summary>Number theory (2)</summary>
+<br>
 
-NKR-HYP-001 demonstrates this possibility. How to identify useful combinations on new problems remains open.
+<blockquote>
+<details>
+<summary>Which numbers can you build by adding and multiplying?</summary>
+<br>
 
-[Read study](mathematics/contextual-utility/README.md)
+**Multiplying takes you nowhere new**
+
+From positive whole numbers, exactly those you can build by adding alone.
+
+Proved. Elementary result, no priority claimed.
+
+[Read the full study, NKR-PRP-002](studies/NKR-PRP-002/README.md)
+
+[Problem](studies/NKR-PRP-002/README.md#problem), [foundation](studies/NKR-PRP-002/README.md#foundation), [proof](studies/NKR-PRP-002/README.md#proof), [results](studies/NKR-PRP-002/README.md#results), [limits](studies/NKR-PRP-002/README.md#limits), [open questions](studies/NKR-PRP-002/README.md#open-questions), [references](studies/NKR-PRP-002/README.md#references)
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>What does a division skip in Euclid’s algorithm?</summary>
+<br>
+
+**From subtraction to remainder**
+
+Whole runs of repeated subtraction: on average 65 steps become 8 for n = 30,000.
+
+Proved. Known result, rederived or explained here.
+
+[Read the full study, NKR-PRP-005](studies/NKR-PRP-005/README.md)
+
+[Problem](studies/NKR-PRP-005/README.md#problem), [foundation](studies/NKR-PRP-005/README.md#foundation), [proof](studies/NKR-PRP-005/README.md#proof), [results](studies/NKR-PRP-005/README.md#results), [limits](studies/NKR-PRP-005/README.md#limits), [open questions](studies/NKR-PRP-005/README.md#open-questions), [references](studies/NKR-PRP-005/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>Algebra (1)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>Remove repeats, then transform, or the other way round?</summary>
+<br>
+
+**When order changes the second item**
+
+The final set is the same. The second item changes exactly when the first two distinct values collide.
+
+Proved. Elementary result, no priority claimed.
+
+[Read the full study, NKR-PRP-003](studies/NKR-PRP-003/README.md)
+
+[Problem](studies/NKR-PRP-003/README.md#problem), [foundation](studies/NKR-PRP-003/README.md#foundation), [proof](studies/NKR-PRP-003/README.md#proof), [results](studies/NKR-PRP-003/README.md#results), [limits](studies/NKR-PRP-003/README.md#limits), [open questions](studies/NKR-PRP-003/README.md#open-questions), [references](studies/NKR-PRP-003/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>Combinatorics (2)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>If no single part and no pair works, can three together?</summary>
+<br>
+
+**What testing in pairs cannot see**
+
+Yes. For any n, a target can need all n parts while any n − 1 of them say nothing.
+
+Proved. Known result, rederived or explained here.
+
+[Read the full study, NKR-PRP-001](studies/NKR-PRP-001/README.md)
+
+[Problem](studies/NKR-PRP-001/README.md#problem), [foundation](studies/NKR-PRP-001/README.md#foundation), [proof](studies/NKR-PRP-001/README.md#proof), [results](studies/NKR-PRP-001/README.md#results), [limits](studies/NKR-PRP-001/README.md#limits), [open questions](studies/NKR-PRP-001/README.md#open-questions), [references](studies/NKR-PRP-001/README.md#references)
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>How far is the usual method from the fewest multiplications?</summary>
+<br>
+
+**The shortest way to a power**
+
+At most four steps up to exponent 256, and none for 121 of them.
+
+Measured. Known result, rederived or explained here.
+
+[Read the full study, NKR-EXP-006](studies/NKR-EXP-006/README.md)
+
+[Problem](studies/NKR-EXP-006/README.md#problem), [foundation](studies/NKR-EXP-006/README.md#foundation), [evidence](studies/NKR-EXP-006/README.md#evidence), [results](studies/NKR-EXP-006/README.md#results), [limits](studies/NKR-EXP-006/README.md#limits), [open questions](studies/NKR-EXP-006/README.md#open-questions), [references](studies/NKR-EXP-006/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>Contextual utility (1)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>Can two operations that fail alone succeed together?</summary>
+<br>
+
+**Two wrong moves, one right answer**
+
+Yes, it can happen. How to find useful pairs in new problems is still open.
+
+Open hypothesis. General hypothesis by Neckermen, illustrated with known examples.
+
+[Read the full study, NKR-HYP-001](studies/NKR-HYP-001/README.md)
+
+[Problem](studies/NKR-HYP-001/README.md#problem), [foundation](studies/NKR-HYP-001/README.md#foundation), [hypothesis](studies/NKR-HYP-001/README.md#hypothesis), [proof](studies/NKR-HYP-001/README.md#proof), [results](studies/NKR-HYP-001/README.md#results), [limits](studies/NKR-HYP-001/README.md#limits), [open questions](studies/NKR-HYP-001/README.md#open-questions), [references](studies/NKR-HYP-001/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
 
 </details>
 
 <details>
-<summary><strong>02 · Algorithms and data structures</strong> — Did context reduce the operation count?</summary>
+<summary><strong>Probability and statistics</strong> (3)</summary>
+<br>
 
-**Tie** · Across three families of tasks held out for testing, the two approaches tied. Each used 17 operations in the resulting solutions, with 36 evaluations.
+<blockquote>
+<details>
+<summary>Random processes (1)</summary>
+<br>
 
-The comparison used a context-aware approach and a specialist baseline. The tie applies to this sample and metric. Runtime may differ.
+<blockquote>
+<details>
+<summary>Must you simulate every step of a two-state system?</summary>
+<br>
 
-_Internal trial summary. Full data for independent replication are unpublished._
+**Jumping a thousand steps ahead**
+
+No. One formula gives the state after any number of steps.
+
+Proved. Known result, rederived or explained here.
+
+[Read the full study, NKR-PRP-004](studies/NKR-PRP-004/README.md)
+
+[Problem](studies/NKR-PRP-004/README.md#problem), [foundation](studies/NKR-PRP-004/README.md#foundation), [proof](studies/NKR-PRP-004/README.md#proof), [results](studies/NKR-PRP-004/README.md#results), [limits](studies/NKR-PRP-004/README.md#limits), [open questions](studies/NKR-PRP-004/README.md#open-questions), [references](studies/NKR-PRP-004/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>Inference and evidence (2)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>If a rule passes every test, is it the right rule?</summary>
+<br>
+
+**Right on every test and still wrong**
+
+Not by itself. After 100 random passes, up to 2.95% failures remain compatible.
+
+Refuted. Known result, rederived or explained here.
+
+[Read the full study, NKR-CEX-001](studies/NKR-CEX-001/README.md)
+
+[Problem](studies/NKR-CEX-001/README.md#problem), [foundation](studies/NKR-CEX-001/README.md#foundation), [proof](studies/NKR-CEX-001/README.md#proof), [results](studies/NKR-CEX-001/README.md#results), [limits](studies/NKR-CEX-001/README.md#limits), [open questions](studies/NKR-CEX-001/README.md#open-questions), [references](studies/NKR-CEX-001/README.md#references)
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>Is getting every attempted answer right enough?</summary>
+<br>
+
+**Accuracy without coverage**
+
+No. Say how much was attempted, then weigh the cost of a mistake.
+
+Worked example. Known result, rederived or explained here.
+
+[Read the full study, NKR-NTE-001](studies/NKR-NTE-001/README.md)
+
+[Problem](studies/NKR-NTE-001/README.md#problem), [foundation](studies/NKR-NTE-001/README.md#foundation), [results](studies/NKR-NTE-001/README.md#results), [limits](studies/NKR-NTE-001/README.md#limits), [references](studies/NKR-NTE-001/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
 
 </details>
 
 <details>
-<summary><strong>03 · Statistics</strong> — Is getting every attempted answer right enough?</summary>
+<summary><strong>Algorithms</strong> (1)</summary>
+<br>
 
-**Worked example** · Imagine a test with 100 questions. Answering 10 correctly and skipping the rest gives 100% accuracy on attempted questions and 10% coverage.
+<blockquote>
+<details>
+<summary>Data structures (1)</summary>
+<br>
 
-If someone else answers 80 and gets 72 right, those rates become 90% and 80%. The choice depends on the costs of mistakes and omissions. These numbers are illustrative.
+<blockquote>
+<details>
+<summary>Does the trick for sums also work for the minimum?</summary>
+<br>
+
+**Running totals that cannot be undone**
+
+No. It works exactly for operations in which equal results force equal parts.
+
+Refuted. Elementary result, no priority claimed.
+
+[Read the full study, NKR-CEX-002](studies/NKR-CEX-002/README.md)
+
+[Problem](studies/NKR-CEX-002/README.md#problem), [foundation](studies/NKR-CEX-002/README.md#foundation), [proof](studies/NKR-CEX-002/README.md#proof), [results](studies/NKR-CEX-002/README.md#results), [limits](studies/NKR-CEX-002/README.md#limits), [open questions](studies/NKR-CEX-002/README.md#open-questions), [references](studies/NKR-CEX-002/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
 
 </details>
 
 <details>
-<summary><strong>04 · Distributed systems</strong> — Does a missing fee count as zero?</summary>
+<summary><strong>Distributed systems</strong> (2)</summary>
+<br>
 
-**Worked example** · Three blocks report fees of 4, unknown and 6 units. The observed sum is 10 and coverage is 2 out of 3 blocks.
+<blockquote>
+<details>
+<summary>Reliability (1)</summary>
+<br>
 
-If the missing value is 0, the total is 10. If it is 5, the total is 15. Both scenarios fit the observations. Report coverage alongside the sum.
+<blockquote>
+<details>
+<summary>Are four reliable machines as safe as they look?</summary>
+<br>
+
+**When failures share a cause**
+
+Not if they can fail together. The better the machines, the more the shared cause dominates.
+
+Proved. Known result, rederived or explained here.
+
+[Read the full study, NKR-PRP-006](studies/NKR-PRP-006/README.md)
+
+[Problem](studies/NKR-PRP-006/README.md#problem), [foundation](studies/NKR-PRP-006/README.md#foundation), [proof](studies/NKR-PRP-006/README.md#proof), [results](studies/NKR-PRP-006/README.md#results), [limits](studies/NKR-PRP-006/README.md#limits), [open questions](studies/NKR-PRP-006/README.md#open-questions), [references](studies/NKR-PRP-006/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>Incomplete records (1)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>Does a missing fee count as zero?</summary>
+<br>
+
+**Missing is not zero**
+
+No. Report the known sum with its coverage, or give an interval.
+
+Worked example. Known result, rederived or explained here.
+
+[Read the full study, NKR-NTE-002](studies/NKR-NTE-002/README.md)
+
+[Problem](studies/NKR-NTE-002/README.md#problem), [foundation](studies/NKR-NTE-002/README.md#foundation), [results](studies/NKR-NTE-002/README.md#results), [limits](studies/NKR-NTE-002/README.md#limits), [references](studies/NKR-NTE-002/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
 
 </details>
 
 <details>
-<summary><strong>05 · Artificial intelligence</strong> — How many unseen rules were solved?</summary>
+<summary><strong>Data compression</strong> (5)</summary>
+<br>
 
-**Observed result** · On 107 unseen rules from DreamCoder, coverage rose from 9 to 18 solved rules. The second evaluation left 89 unsolved.
+<blockquote>
+<details>
+<summary>Codecs (3)</summary>
+<br>
 
-![Rules solved in each evaluation](assets/coverage.svg)
+<blockquote>
+<details>
+<summary>Can rearranging bytes help a general compressor?</summary>
+<br>
 
-Coverage rose from 8.4% to 16.8%. The rules are related to one another. This gain may not carry over to other families.
+**BSL2: one file, 24 disguises**
 
-_Internal trial summary. Full data for independent replication are unpublished._
+Yes against Zstandard, by 11.85%. No against XZ or, for audio, FLAC.
+
+Measured. Original measurements of known techniques.
+
+[Read the full study, NKR-EXP-001](studies/NKR-EXP-001/README.md)
+
+[Problem](studies/NKR-EXP-001/README.md#problem), [foundation](studies/NKR-EXP-001/README.md#foundation), [evidence](studies/NKR-EXP-001/README.md#evidence), [results](studies/NKR-EXP-001/README.md#results), [limits](studies/NKR-EXP-001/README.md#limits), [open questions](studies/NKR-EXP-001/README.md#open-questions), [references](studies/NKR-EXP-001/README.md#references)
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>How close can simple prediction get to FLAC?</summary>
+<br>
+
+**BSA: storing only the surprise**
+
+Within 5.51% on six recordings. FLAC won on every one.
+
+Measured. Original measurements of known techniques.
+
+[Read the full study, NKR-EXP-002](studies/NKR-EXP-002/README.md)
+
+[Problem](studies/NKR-EXP-002/README.md#problem), [foundation](studies/NKR-EXP-002/README.md#foundation), [evidence](studies/NKR-EXP-002/README.md#evidence), [results](studies/NKR-EXP-002/README.md#results), [limits](studies/NKR-EXP-002/README.md#limits), [open questions](studies/NKR-EXP-002/README.md#open-questions), [references](studies/NKR-EXP-002/README.md#references)
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>Did larger blocks make every file smaller?</summary>
+<br>
+
+**BSL3: differences of differences**
+
+No. The total fell 4.91% against BSL2, but a PNG grew by 49 bytes.
+
+Measured. Original measurements of known techniques.
+
+[Read the full study, NKR-EXP-003](studies/NKR-EXP-003/README.md)
+
+[Problem](studies/NKR-EXP-003/README.md#problem), [foundation](studies/NKR-EXP-003/README.md#foundation), [evidence](studies/NKR-EXP-003/README.md#evidence), [results](studies/NKR-EXP-003/README.md#results), [limits](studies/NKR-EXP-003/README.md#limits), [open questions](studies/NKR-EXP-003/README.md#open-questions), [references](studies/NKR-EXP-003/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>Choices and limits (2)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>What if the only part you look at is the odd one out?</summary>
+<br>
+
+**A bad sample in the middle**
+
+The wrong transform wins and the output grows almost sevenfold.
+
+Measured. Original measurements of known techniques.
+
+[Read the full study, NKR-EXP-004](studies/NKR-EXP-004/README.md)
+
+[Problem](studies/NKR-EXP-004/README.md#problem), [foundation](studies/NKR-EXP-004/README.md#foundation), [evidence](studies/NKR-EXP-004/README.md#evidence), [results](studies/NKR-EXP-004/README.md#results), [limits](studies/NKR-EXP-004/README.md#limits), [open questions](studies/NKR-EXP-004/README.md#open-questions), [references](studies/NKR-EXP-004/README.md#references)
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>With eight interleaved sensors, how far back should you look?</summary>
+<br>
+
+**Which neighbour predicts best?**
+
+Eight. It cut the size by 72.6%, while one position back made it worse.
+
+Measured. Original measurements of known techniques.
+
+[Read the full study, NKR-EXP-005](studies/NKR-EXP-005/README.md)
+
+[Problem](studies/NKR-EXP-005/README.md#problem), [foundation](studies/NKR-EXP-005/README.md#foundation), [evidence](studies/NKR-EXP-005/README.md#evidence), [results](studies/NKR-EXP-005/README.md#results), [limits](studies/NKR-EXP-005/README.md#limits), [open questions](studies/NKR-EXP-005/README.md#open-questions), [references](studies/NKR-EXP-005/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
 
 </details>
 
 <details>
-<summary><strong>06 · Data compression</strong> — Did every file get smaller?</summary>
+<summary><strong>How to read a record</strong></summary>
+<br>
 
-**Public measurements** · Across 11 files, BSL3 saved 280,527 bytes overall compared with BSL2. On the PNG, the output grew by 49 bytes.
+Every record states how its result is supported. The code in the name repeats it: HYP for a hypothesis, PRP for a proposition, CEX for a counterexample, EXP for an experiment and NTE for a note.
 
-XZ had the smallest total in this comparison. In a separate test of six WAV files, FLAC used 63,396 fewer bytes than BSA3. Each comparison has its own dataset.
+- **Proved.** The argument is complete and holds in every case it covers.
+- **Refuted.** A counterexample shows that a tempting claim is false.
+- **Measured.** The result describes what was tested. It may not hold elsewhere.
+- **Open hypothesis.** Stated clearly enough to be tested, not yet settled.
+- **Worked example.** Illustrative numbers that explain an idea. Not an experiment.
 
-[Read study](compression/README.md) · [Replicate](guides/README.md)
-
-</details>
-
-<details>
-<summary>Reading the archive</summary>
-
-In NKR-HYP-001, NKR identifies Neckermen Research, HYP means hypothesis and 001 is the record number. An example demonstrates a possibility. A measurement describes the tested sample.
+A separate line says what is new. Most of what is here is known mathematics, explained and checked again. When we looked for an earlier source and did not find one, the record says so and still claims no priority.
 
 </details>
 
-## Get involved
+## Take part
 
-[Replicate](guides/README.md) · [Contribute](CONTRIBUTING.md) · [History](CHANGELOG.md) · [HTML ↓](https://raw.githubusercontent.com/Neckermen/Neckermen-Research/main/docs/index.html)
+A failed replication is as useful as a successful one.
 
-| Space | Purpose |
-| :--- | :--- |
-| [Discussions](https://github.com/Neckermen/Neckermen-Research/discussions) | Questions, hypotheses, criticism and negative results |
-| [Issues](https://github.com/Neckermen/Neckermen-Research/issues) | Reproducible bugs and archive improvements |
-| [Pull requests](https://github.com/Neckermen/Neckermen-Research/pulls) | Reviews and proposed contributions |
+- [Ask or discuss](https://github.com/Neckermen/Neckermen-Research/discussions)
+- [Report an error](https://github.com/Neckermen/Neckermen-Research/issues/new/choose)
+- [Propose a study](CONTRIBUTING.md)
+- [Repeat a compression test](guides/README.md)
+- [How to cite](AUTHORS.md)
