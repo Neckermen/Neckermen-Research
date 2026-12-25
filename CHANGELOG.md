@@ -1,5 +1,14 @@
 [Neckermen Research](README.md) / **Archive history** · [Português](CHANGELOG.pt-BR.md)
 
+## 25 December 2026 · Cards and experiments on the site
+
+- Each study is shown on a card with a small drawing of its result, grouped by field.
+- Seven studies have experiments to try: EXP-001, EXP-003, EXP-004, EXP-005, EXP-006, CEX-002 and PRP-001.
+- Search and filters are kept in the address, so a view of the archive can be shared. The / key goes to the search box.
+- Wide tables, code and figures can be scrolled with the keyboard.
+- The home page no longer repeats the full text of every study.
+- Texts, numbers and verification programs did not change.
+
 ## 25 December 2026 · The archive becomes a laboratory
 
 - Every study now has an identifier, a stated kind of evidence and the same structure in both languages. See [studies/](studies/).

@@ -35,6 +35,6 @@ python tools/build.py
 python tools/check.py
 ```
 
-The build writes the header of each study, the figures, the home page and the website. Edit the text between those generated blocks and never inside them. A new field or subfield needs one line in `tools/build.py`.
+The build writes the header of each study, the figures, the home page and the website. Edit the text between those generated blocks and never inside them. A new field or subfield needs one line in `tools/build.py`. The drawing on the card is optional and lives in `tools/thumbs.py`.
 
 Before submitting, remove credentials, personal paths, private data and unpublished material.

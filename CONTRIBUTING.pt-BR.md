@@ -35,6 +35,6 @@ python tools/build.py
 python tools/check.py
 ```
 
-O gerador escreve o cabeçalho de cada estudo, as figuras, a página inicial e o site. Edite o texto entre os blocos gerados e nunca dentro deles. Uma área ou subárea nova pede uma linha em `tools/build.py`.
+O gerador escreve o cabeçalho de cada estudo, as figuras, a página inicial e o site. Edite o texto entre os blocos gerados e nunca dentro deles. Uma área ou subárea nova pede uma linha em `tools/build.py`. O desenho do cartão é opcional e fica em `tools/thumbs.py`.
 
 Antes de enviar, retire credenciais, caminhos pessoais, dados privados e material não publicado.
