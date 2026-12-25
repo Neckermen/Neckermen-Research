@@ -1,5 +1,14 @@
 [Início](README.pt-BR.md) · [English](CHANGELOG.md)
 
+## 25 de dezembro de 2026 · Cartões e experimentos no site
+
+- Cada estudo aparece em um cartão, com um desenho pequeno do resultado, agrupado por área.
+- Sete estudos ganharam experimentos para mexer: EXP-001, EXP-003, EXP-004, EXP-005, EXP-006, CEX-002 e PRP-001.
+- A busca e os filtros ficam no endereço, então dá para compartilhar um recorte do acervo. A tecla / leva à busca.
+- Tabelas, códigos e figuras largas podem ser rolados pelo teclado.
+- A página inicial não repete mais o texto completo de cada estudo.
+- Textos, números e programas de verificação não mudaram.
+
 ## 25 de dezembro de 2026 · O acervo vira laboratório
 
 - Todo estudo agora tem um identificador, um tipo de evidência declarado e a mesma estrutura nos dois idiomas. Veja [studies/](studies/).

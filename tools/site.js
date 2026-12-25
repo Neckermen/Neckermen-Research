@@ -6,19 +6,25 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
-  var themeButton = $("#theme");
-  if (themeButton) themeButton.addEventListener("click", function () {
+  var themeButton = $("#theme"), system = matchMedia("(prefers-color-scheme: dark)");
+  if (themeButton) {
     var root = document.documentElement;
-    var dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-    root.dataset.theme = dark ? "light" : "dark";
-    try { localStorage.setItem("theme", root.dataset.theme); } catch (e) { /* private mode */ }
-  });
+    var isDark = function () { return root.dataset.theme ? root.dataset.theme === "dark" : system.matches; };
+    var showTheme = function () { themeButton.setAttribute("aria-pressed", String(isDark())); };
+    themeButton.addEventListener("click", function () {
+      root.dataset.theme = isDark() ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) { /* private mode */ }
+      showTheme();
+    });
+    if (system.addEventListener) system.addEventListener("change", showTheme);
+    showTheme();
+  }
 
   // Archive filters
   var q = $("#q"), kind = "";
   if (q) {
     var plain = function (s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); };
-    var studies = $$(".study"), fields = $$(".field");
+    var studies = $$(".study"), fields = $$(".field"), all = $("#all"), shownText = $("#shown"), before = null;
     studies.forEach(function (s) { s.find = plain(s.dataset.find); });
     var apply = function () {
       var words = plain(q.value).split(/\s+/).filter(Boolean), active = words.length || kind, shown = 0;
@@ -26,14 +32,37 @@
         var ok = (!kind || s.dataset.evidence === kind) && words.every(function (w) { return s.find.indexOf(w) >= 0; });
         s.hidden = !ok; shown += ok;
       });
-      $$(".sub").forEach(function (s) { s.hidden = !$(".study:not([hidden])", s); });
-      fields.forEach(function (f) { f.hidden = !$(".study:not([hidden])", f); f.open = !!active; });
+      // A search opens the fields it needs. Clearing it restores what the reader had open.
+      if (active && !before) before = fields.map(function (f) { return f.open; });
+      fields.forEach(function (f, i) { f.hidden = !$(".study:not([hidden])", f); if (active) f.open = true; else if (before) f.open = before[i]; });
+      if (!active) before = null;
+      shownText.textContent = (active ? shown + L(" of ", " de ") : "") + studies.length + " " + shownText.dataset.word;
+      try {
+        var p = new URLSearchParams(); if (q.value.trim()) p.set("q", q.value.trim()); if (kind) p.set("e", kind);
+        history.replaceState(null, "", (p.toString() ? "?" + p : location.pathname) + location.hash);
+      } catch (e) { /* opened as a local file */ }
       $(".empty").hidden = shown > 0;
       $$(".chip").forEach(function (c) { c.setAttribute("aria-pressed", String(c.dataset.kind === kind)); });
     };
+    var label = function () { var open = fields.every(function (f) { return f.open; }); all.textContent = open ? all.dataset.close : all.dataset.open; return open; };
+    all.addEventListener("click", function () { var open = label(); fields.forEach(function (f) { f.open = !open; }); label(); });
+    fields.forEach(function (f) { f.addEventListener("toggle", label); });
+    document.addEventListener("keydown", function (e) { if (e.key === "/" && !/INPUT|TEXTAREA/.test(e.target.tagName) && !e.ctrlKey && !e.metaKey) { e.preventDefault(); q.focus(); } });
     q.addEventListener("input", apply);
     $$(".chip").forEach(function (c) { c.addEventListener("click", function () { kind = c.dataset.kind; apply(); }); });
     $("#clear").addEventListener("click", function () { q.value = ""; kind = ""; apply(); q.focus(); });
+    var asked = new URLSearchParams(location.search), wanted = asked.get("e");
+    if ($$(".chip").some(function (c) { return wanted && c.dataset.kind === wanted; })) kind = wanted;
+    if (asked.get("q")) q.value = asked.get("q");
+    if (kind || q.value) apply();
+  }
+
+  // Wide tables, code and figures scroll sideways on small screens, so the keyboard must reach them
+  if ("ResizeObserver" in window) {
+    var wide = new ResizeObserver(function (es) {
+      es.forEach(function (e) { if (e.target.scrollWidth > e.target.clientWidth + 1) e.target.tabIndex = 0; else e.target.removeAttribute("tabindex"); });
+    });
+    $$(".table, pre, .chart").forEach(function (b) { wide.observe(b); });
   }
 
   // Contents list follows the reader
