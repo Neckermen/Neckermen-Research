@@ -10,8 +10,8 @@ import charts
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 STUDIES, DOCS, ASSETS = ROOT / "studies", ROOT / "docs", ROOT / "assets"
 REPO = "https://github.com/Neckermen/Neckermen-Research"
-SITE = "https://neckermen.github.io/Neckermen-Research"
-SITE_LIVE = False  # set to True once GitHub Pages is on: adds the site link to the README
+SITE = "https://neckermen.github.io/Neckermen-Research/docs"  # Pages serves the repository root
+SITE_LIVE = True  # shows the site link in the README
 LANGS = ("en", "pt")
 FILE = {"en": "README.md", "pt": "README.pt-BR.md"}
 
@@ -49,14 +49,14 @@ NOVELTY = {
 MONTHS = {"en": "January February March April May June July August September October November December".split(),
           "pt": "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()}
 T = {
-    "en": dict(lang="en", other="Português", tag="Independent research in mathematics and computing", lead="Each record says what was proved, what was measured, and where it stops holding.",
+    "en": dict(lang="en", visit="Open the interactive site", other="Português", tag="Independent research in mathematics and computing", lead="Each record says what was proved, what was measured, and where it stops holding.",
         browse="Browse the archive", search="Search the archive", all="All", record="record", records="records", read="Read the full study", none="No record matches. Clear the search or choose another kind of evidence.",
         clear="Clear filters", how="How to read a record", hownote="Every record states how its result is supported. The code in the name repeats it: HYP for a hypothesis, PRP for a proposition, CEX for a counterexample, EXP for an experiment and NTE for a note.",
         novel="A separate line says what is new. Most of what is here is known mathematics, explained and checked again. When we looked for an earlier source and did not find one, the record says so and still claims no priority.",
         join="Take part", joinnote="A failed replication is as useful as a successful one.", disc="Ask or discuss", issue="Report an error", contrib="Propose a study", rep="Repeat a compression test", home="Archive", theme="Theme", skip="Skip to content",
         contents="In this study", recorded="Recorded on", src="Source on GitHub", check="Run the check", checknote="This program recomputes the numbers quoted here.", saved="saved results", prev="Previous", next="Next", cite="How to cite", foot="Maintained by Neckermen.",
         field_cap="Combine the magenta numbers by adding and multiplying, as often as you like. Blue squares can be reached. Empty ones never can.", field_hint="Press any square to add or remove a starting number.", why="Why multiplying does not help", status="Evidence"),
-    "pt": dict(lang="pt-BR", other="English", tag="Pesquisa independente em matemática e computação", lead="Cada registro diz o que foi provado, o que foi medido e onde o resultado deixa de valer.",
+    "pt": dict(lang="pt-BR", visit="Abrir o site interativo", other="English", tag="Pesquisa independente em matemática e computação", lead="Cada registro diz o que foi provado, o que foi medido e onde o resultado deixa de valer.",
         browse="Explore o acervo", search="Buscar no acervo", all="Todos", record="registro", records="registros", read="Ler o estudo completo", none="Nenhum registro corresponde. Limpe a busca ou escolha outro tipo de evidência.",
         clear="Limpar filtros", how="Como ler um registro", hownote="Todo registro informa como seu resultado se sustenta. O código no nome repete a informação: HYP para hipótese, PRP para proposição, CEX para contraexemplo, EXP para experimento e NTE para nota.",
         novel="Uma linha separada diz o que há de novo. A maior parte do que está aqui é matemática conhecida, explicada e conferida de novo. Quando procuramos uma fonte anterior e não achamos, o registro diz isso e ainda assim não reivindica prioridade.",
@@ -123,7 +123,7 @@ def home_readmes(studies):
         t, o = T[l], "pt" if l == "en" else "en"
         p = [picture("assets/", "banner", l, "Neckermen Research Lab. " + t["tag"]), f"\n[{t['other']}]({FILE[o]})\n", f"{t['tag']}. {t['lead']}\n"]
         if SITE_LIVE:
-            p.append(f"**[{t['browse']}]({SITE}/{l}/)**\n")
+            p.append(f"**[{t['visit']}]({SITE}/{l}/index.html)**\n")
         p.append(f"## {t['browse']}\n")
         for f, name, subs in FIELDS:
             mine = [s for s in studies if s["field"] == f]
@@ -266,6 +266,8 @@ def site(studies, figs):
 <link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/site.css"><script>location.replace(((navigator.language||"").toLowerCase().indexOf("pt")===0?"pt":"en")+"/index.html"+location.hash)</script></head>
 <body><main class="gate"><h1>Neckermen Research Lab</h1><p><a href="pt/index.html" lang="pt-BR">Português</a></p><p><a href="en/index.html">English</a></p></main></body></html>""")
     write(DOCS / ".nojekyll", "")
+    write(ROOT / ".nojekyll", "")
+    write(ROOT / "index.html", (DOCS / "index.html").read_text(encoding="utf-8").replace('href="', 'href="docs/').replace('location.replace((', 'location.replace("docs/"+('))
     write(DOCS / "catalogue.json", json.dumps([{k: s[k] for k in ("id", "field", "subfield", "evidence", "novelty", "date", "title", "question", "answer")} for s in studies], ensure_ascii=False, indent=1))
     tones = charts.THEMES
     css = lambda th: "".join(f"--{k}:{v};" for k, v in tones[th].items())

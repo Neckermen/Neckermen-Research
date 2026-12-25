@@ -4,6 +4,8 @@
 
 Pesquisa independente em matemática e computação. Cada registro diz o que foi provado, o que foi medido e onde o resultado deixa de valer.
 
+**[Abrir o site interativo](https://neckermen.github.io/Neckermen-Research/docs/pt/index.html)**
+
 ## Explore o acervo
 
 <details>
