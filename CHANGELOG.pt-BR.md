@@ -1,5 +1,11 @@
 [Início](README.pt-BR.md) · [English](CHANGELOG.md)
 
+## 25 de dezembro de 2026 · BSL5
+
+- Nova versão do BSL, com um modelo que prevê cada bit e abre por dentro ZIP, PNG e JPEG. Veja o [estudo NKR-EXP-007](studies/NKR-EXP-007/README.pt-BR.md) e o [relatório completo](compression/BSL5_RESEARCH.pt-BR.md).
+- O BSL4, que não tinha sido publicado, entra como parte do leitor.
+- BSL2, BSL3, BSA2 e BSA3 não mudaram. O BSL5 lê BSL2, BSL3 e BSL4.
+
 ## 25 de dezembro de 2026 · O acervo vira laboratório
 
 - Todo estudo agora tem um identificador, um tipo de evidência declarado e a mesma estrutura nos dois idiomas. Veja [studies/](studies/).
@@ -30,6 +36,7 @@ git remote set-url origin https://github.com/Neckermen/Neckermen-Research.git
 
 | Versão | Contribuição |
 |---|---|
+| [BSL5](compression/BSL5_RESEARCH.pt-BR.md) | Modelo que aprende enquanto lê, inversão de deflate e JPEG, provas com arquivos inéditos |
 | [BSL3](compression/BSL3_RESEARCH.pt-BR.md) | Blocos em múltiplas escalas, processamento em fluxo e controles sintéticos |
 | [BSA2 e BSA3](compression/AUDIO_RESEARCH.pt-BR.md) | Previsão PCM16 e comparação com FLAC |
 | [BSL2](compression/BSL2_RESEARCH.pt-BR.md) | Transformações adaptativas de blocos e medições exploratórias |

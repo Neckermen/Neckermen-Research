@@ -1,0 +1,22 @@
+[package]
+name = "bsl5_nucleo"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+# Botões do modelo ajustáveis por fora. Só para experimentos: o formato usa os valores fixos.
+[features]
+pesquisa = []
+
+# A nota do ligador ("Criando biblioteca...") não é um problema.
+[lints.rust]
+linker_messages = "allow"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+debug = false
+strip = true

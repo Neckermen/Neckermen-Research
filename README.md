@@ -321,12 +321,12 @@ Worked example. Known result, rederived or explained here.
 </details>
 
 <details>
-<summary><strong>Data compression</strong> (5)</summary>
+<summary><strong>Data compression</strong> (6)</summary>
 <br>
 
 <blockquote>
 <details>
-<summary>Codecs (3)</summary>
+<summary>Codecs (4)</summary>
 <br>
 
 <blockquote>
@@ -379,6 +379,24 @@ Measured. Original measurements of known techniques.
 [Read the full study, NKR-EXP-003](studies/NKR-EXP-003/README.md)
 
 [Problem](studies/NKR-EXP-003/README.md#problem), [foundation](studies/NKR-EXP-003/README.md#foundation), [evidence](studies/NKR-EXP-003/README.md#evidence), [results](studies/NKR-EXP-003/README.md#results), [limits](studies/NKR-EXP-003/README.md#limits), [open questions](studies/NKR-EXP-003/README.md#open-questions), [references](studies/NKR-EXP-003/README.md#references)
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>Is predicting every bit better than choosing the best transform?</summary>
+<br>
+
+**BSL5: learning while reading**
+
+In size, yes: 22.5% below XZ on 86 files never opened before. In exchange, it extracts tens of times more slowly.
+
+Measured. Original measurements of known techniques.
+
+[Read the full study, NKR-EXP-007](studies/NKR-EXP-007/README.md)
+
+[Problem](studies/NKR-EXP-007/README.md#problem), [foundation](studies/NKR-EXP-007/README.md#foundation), [evidence](studies/NKR-EXP-007/README.md#evidence), [results](studies/NKR-EXP-007/README.md#results), [limits](studies/NKR-EXP-007/README.md#limits), [open questions](studies/NKR-EXP-007/README.md#open-questions), [references](studies/NKR-EXP-007/README.md#references)
 
 </details>
 </blockquote>

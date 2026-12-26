@@ -1,0 +1,394 @@
+{
+  "proofs": {
+    "loose_files": {
+      "files": 86,
+      "bytes": 10542757,
+      "encoded": {
+        "Zstandard 3": 3578313,
+        "Zstandard 19": 3089153,
+        "Zstandard 22": 3088673,
+        "XZ 6": 2886892,
+        "XZ 9e": 2884556,
+        "BZip2": 3347708,
+        "Brotli 11": 2963598,
+        "BSL2": 3553629,
+        "BSL2-Max": 3252096,
+        "BSL3": 3420128,
+        "BSL4": 2854477,
+        "BSL4 fast": 3376023,
+        "BSL5 leve": 2359599,
+        "BSL5 padrao": 2236278,
+        "BSL5 padrao, self-contained": 2249165,
+        "BSL5 maximo": 2188998
+      },
+      "change_percent": {
+        "Zstandard 3": -37.5,
+        "Zstandard 19": -27.6,
+        "Zstandard 22": -27.6,
+        "XZ 6": -22.5,
+        "XZ 9e": -22.5,
+        "BZip2": -33.2,
+        "Brotli 11": -24.5,
+        "BSL2": -37.1,
+        "BSL2-Max": -31.2,
+        "BSL3": -34.6,
+        "BSL4": -21.7,
+        "BSL4 fast": -33.8
+      },
+      "mean_change_per_file_against_XZ_9e_percent": -25.6,
+      "self_contained_costs_percent": 0.6,
+      "by_type": {
+        "HTML": {
+          "files": 3,
+          "bytes": 169830,
+          "XZ 9e": 40152,
+          "BSL4": 39055,
+          "BSL5 padrao": 29824,
+          "change_against_XZ_9e_percent": -25.7
+        },
+        "XML": {
+          "files": 7,
+          "bytes": 556408,
+          "XZ 9e": 65812,
+          "BSL4": 62891,
+          "BSL5 padrao": 47019,
+          "change_against_XZ_9e_percent": -28.6
+        },
+        "already compressed": {
+          "files": 9,
+          "bytes": 2082962,
+          "XZ 9e": 884028,
+          "BSL4": 882306,
+          "BSL5 padrao": 708125,
+          "change_against_XZ_9e_percent": -19.9
+        },
+        "application data": {
+          "files": 12,
+          "bytes": 1903038,
+          "XZ 9e": 391300,
+          "BSL4": 380756,
+          "BSL5 padrao": 275656,
+          "change_against_XZ_9e_percent": -29.6
+        },
+        "font": {
+          "files": 4,
+          "bytes": 313016,
+          "XZ 9e": 134368,
+          "BSL4": 134428,
+          "BSL5 padrao": 115350,
+          "change_against_XZ_9e_percent": -14.2
+        },
+        "image": {
+          "files": 12,
+          "bytes": 1787006,
+          "XZ 9e": 223772,
+          "BSL4": 224063,
+          "BSL5 padrao": 158196,
+          "change_against_XZ_9e_percent": -29.3
+        },
+        "program or library": {
+          "files": 15,
+          "bytes": 2705892,
+          "XZ 9e": 829568,
+          "BSL4": 821467,
+          "BSL5 padrao": 650211,
+          "change_against_XZ_9e_percent": -21.6
+        },
+        "source code": {
+          "files": 16,
+          "bytes": 528435,
+          "XZ 9e": 102912,
+          "BSL4": 101752,
+          "BSL5 padrao": 78902,
+          "change_against_XZ_9e_percent": -23.3
+        },
+        "text": {
+          "files": 8,
+          "bytes": 496170,
+          "XZ 9e": 212644,
+          "BSL4": 207759,
+          "BSL5 padrao": 172995,
+          "change_against_XZ_9e_percent": -18.6
+        }
+      }
+    },
+    "folders_and_packages": {
+      "files": 28,
+      "bytes": 29909431,
+      "encoded": {
+        "Zstandard 3": 11676229,
+        "Zstandard 19": 10891830,
+        "Zstandard 22": 10888558,
+        "XZ 6": 10512520,
+        "XZ 9e": 10488204,
+        "BZip2": 11576769,
+        "Brotli 11": 10592292,
+        "BSL2": 12345999,
+        "BSL2-Max": 11638491,
+        "BSL3": 11159128,
+        "BSL4": 10082411,
+        "BSL4 fast": 11053971,
+        "BSL5 leve": 5154337,
+        "BSL5 padrao": 4784748,
+        "BSL5 padrao, self-contained": 4798819,
+        "BSL5 maximo": 4684401
+      },
+      "change_percent": {
+        "Zstandard 3": -59.0,
+        "Zstandard 19": -56.1,
+        "Zstandard 22": -56.1,
+        "XZ 6": -54.5,
+        "XZ 9e": -54.4,
+        "BZip2": -58.7,
+        "Brotli 11": -54.8,
+        "BSL2": -61.2,
+        "BSL2-Max": -58.9,
+        "BSL3": -57.1,
+        "BSL4": -52.5,
+        "BSL4 fast": -56.7
+      },
+      "mean_change_per_file_against_XZ_9e_percent": -45.5,
+      "self_contained_costs_percent": 0.3,
+      "by_type": {
+        "JAR": {
+          "files": 8,
+          "bytes": 4569938,
+          "XZ 9e": 1098072,
+          "BSL4": 1107106,
+          "BSL5 padrao": 672203,
+          "change_against_XZ_9e_percent": -38.8
+        },
+        "MSIX": {
+          "files": 1,
+          "bytes": 135944,
+          "XZ 9e": 75012,
+          "BSL4": 74450,
+          "BSL5 padrao": 43576,
+          "change_against_XZ_9e_percent": -41.9
+        },
+        "NUPKG": {
+          "files": 2,
+          "bytes": 303384,
+          "XZ 9e": 199088,
+          "BSL4": 198192,
+          "BSL5 padrao": 40576,
+          "change_against_XZ_9e_percent": -79.6
+        },
+        "VSIX": {
+          "files": 3,
+          "bytes": 1428198,
+          "XZ 9e": 1356456,
+          "BSL4": 1349558,
+          "BSL5 padrao": 665172,
+          "change_against_XZ_9e_percent": -51.0
+        },
+        "ZIP": {
+          "files": 7,
+          "bytes": 5142367,
+          "XZ 9e": 4866452,
+          "BSL4": 4850965,
+          "BSL5 padrao": 1708679,
+          "change_against_XZ_9e_percent": -64.9
+        },
+        "tar": {
+          "files": 7,
+          "bytes": 18329600,
+          "XZ 9e": 2893124,
+          "BSL4": 2502140,
+          "BSL5 padrao": 1654542,
+          "change_against_XZ_9e_percent": -42.8
+        }
+      }
+    },
+    "programs_and_sound_folders": {
+      "files": 20,
+      "bytes": 8725794,
+      "encoded": {
+        "Zstandard 3": 4438562,
+        "Zstandard 19": 4142040,
+        "Zstandard 22": 4141638,
+        "XZ 6": 3826088,
+        "XZ 9e": 3835624,
+        "BZip2": 4406579,
+        "Brotli 11": 3852207,
+        "BSL2": 4342274,
+        "BSL2-Max": 4091759,
+        "BSL3": 4301025,
+        "BSL4": 3420198,
+        "BSL4 fast": 3894302,
+        "BSL5 leve": 2349425,
+        "BSL5 padrao": 2195794,
+        "BSL5 padrao, self-contained": 2200525,
+        "BSL5 maximo": 2157770
+      },
+      "change_percent": {
+        "Zstandard 3": -50.5,
+        "Zstandard 19": -47.0,
+        "Zstandard 22": -47.0,
+        "XZ 6": -42.6,
+        "XZ 9e": -42.8,
+        "BZip2": -50.2,
+        "Brotli 11": -43.0,
+        "BSL2": -49.4,
+        "BSL2-Max": -46.3,
+        "BSL3": -48.9,
+        "BSL4": -35.8,
+        "BSL4 fast": -43.6
+      },
+      "mean_change_per_file_against_XZ_9e_percent": -27.9,
+      "self_contained_costs_percent": 0.2,
+      "by_type": {
+        "DLL": {
+          "files": 12,
+          "bytes": 2304248,
+          "XZ 9e": 756892,
+          "BSL4": 728320,
+          "BSL5 padrao": 566011,
+          "change_against_XZ_9e_percent": -25.2
+        },
+        "EXE": {
+          "files": 4,
+          "bytes": 1975200,
+          "XZ 9e": 606812,
+          "BSL4": 592344,
+          "BSL5 padrao": 444940,
+          "change_against_XZ_9e_percent": -26.7
+        },
+        "ZIP": {
+          "files": 2,
+          "bytes": 1364106,
+          "XZ 9e": 1363144,
+          "BSL4": 1361208,
+          "BSL5 padrao": 604420,
+          "change_against_XZ_9e_percent": -55.7
+        },
+        "tar": {
+          "files": 2,
+          "bytes": 3082240,
+          "XZ 9e": 1108776,
+          "BSL4": 738326,
+          "BSL5 padrao": 580423,
+          "change_against_XZ_9e_percent": -47.7
+        }
+      }
+    }
+  },
+  "files": 134,
+  "padrao_is_smallest_in": 131,
+  "padrao_loses_in": [
+    {
+      "set": "loose_files",
+      "type": "already compressed",
+      "bytes": 209732,
+      "best_other": 209713
+    },
+    {
+      "set": "loose_files",
+      "type": "image",
+      "bytes": 18668,
+      "best_other": 18665
+    },
+    {
+      "set": "programs_and_sound_folders",
+      "type": "tar",
+      "bytes": 284156,
+      "best_other": 249878
+    }
+  ],
+  "speed": {
+    "Zstandard 3": {
+      "encoded": 15830339,
+      "encode_mb_s": 188.54,
+      "decode_mb_s": 327.66,
+      "peak_mb": 42
+    },
+    "Zstandard 19": {
+      "encoded": 13776381,
+      "encode_mb_s": 2.86,
+      "decode_mb_s": 301.33,
+      "peak_mb": 92
+    },
+    "Zstandard 22": {
+      "encoded": 13773351,
+      "encode_mb_s": 2.2,
+      "decode_mb_s": 257.62,
+      "peak_mb": 412
+    },
+    "XZ 9e": {
+      "encoded": 13070704,
+      "encode_mb_s": 2.91,
+      "decode_mb_s": 59.31,
+      "peak_mb": 226
+    },
+    "BZip2": {
+      "encoded": 14967862,
+      "encode_mb_s": 16.11,
+      "decode_mb_s": 34.26,
+      "peak_mb": 43
+    },
+    "BSL2": {
+      "encoded": 16287062,
+      "encode_mb_s": 5.79,
+      "decode_mb_s": 149.99,
+      "peak_mb": 41
+    },
+    "BSL4 fast": {
+      "encoded": 15596758,
+      "encode_mb_s": 0.71,
+      "decode_mb_s": 164.63,
+      "peak_mb": 37
+    },
+    "BSL4": {
+      "encoded": 12895243,
+      "encode_mb_s": 0.19,
+      "decode_mb_s": 50.75,
+      "peak_mb": 37
+    },
+    "BSL5 leve": {
+      "encoded": 9460520,
+      "encode_mb_s": 2.02,
+      "decode_mb_s": 3.3,
+      "peak_mb": 1232
+    },
+    "BSL5 padrao": {
+      "encoded": 8803848,
+      "encode_mb_s": 1.26,
+      "decode_mb_s": 1.58,
+      "peak_mb": 1624
+    },
+    "BSL5 maximo": {
+      "encoded": 8559036,
+      "encode_mb_s": 0.14,
+      "decode_mb_s": 0.67,
+      "peak_mb": 1307
+    }
+  },
+  "size_added_without_each_part_percent": {
+    "loose_files": {
+      "opening deflate and JPEG": 26.6,
+      "splitting by content": 1.0,
+      "numeric transforms": 7.7,
+      "recursive regression": 4.8,
+      "machine code program": 2.7,
+      "one program per kind of data": 11.1,
+      "rules as guesses": 0.5,
+      "last value": 0.1,
+      "synthesized contexts": 12.6,
+      "grouping raw sounds and images": 0.0,
+      "separating tar headers": 0.0,
+      "computed fields": 0.3,
+      "distant copies": 0.0,
+      "shared model for small images": 0.0,
+      "skips": 0.1
+    },
+    "packages": {
+      "opening deflate and JPEG": 81.2,
+      "splitting by content": 11.5,
+      "grouping raw sounds and images": 10.3,
+      "separating tar headers": 0.3,
+      "computed fields": 0.5,
+      "distant copies": -0.0,
+      "shared model for small images": 0.0
+    }
+  }
+}
