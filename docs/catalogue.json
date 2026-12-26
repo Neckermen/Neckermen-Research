@@ -300,6 +300,26 @@
   }
  },
  {
+  "id": "NKR-EXP-007",
+  "field": "comp",
+  "subfield": "codec",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-25",
+  "title": {
+   "en": "BSL5: learning while reading",
+   "pt": "BSL5: aprender enquanto lê"
+  },
+  "question": {
+   "en": "Is predicting every bit better than choosing the best transform?",
+   "pt": "Prever cada bit rende mais que escolher a melhor transformação?"
+  },
+  "answer": {
+   "en": "In size, yes: 22.5% below XZ on 86 files never opened before. In exchange, it extracts tens of times more slowly.",
+   "pt": "No tamanho, sim: 22,5% abaixo do XZ em 86 arquivos nunca abertos antes. Em troca, extrai dezenas de vezes mais devagar."
+  }
+ },
+ {
   "id": "NKR-EXP-004",
   "field": "comp",
   "subfield": "limits",

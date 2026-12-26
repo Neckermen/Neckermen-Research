@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BSL5: aprender enquanto lê | Neckermen Research Lab</title><meta name="description" content="Prever cada bit rende mais que escolher a melhor transformação? No tamanho, sim: 22,5% abaixo do XZ em 86 arquivos nunca abertos antes. Em troca, extrai dezenas de vezes mais devagar.">
+<meta property="og:title" content="BSL5: aprender enquanto lê | Neckermen Research Lab"><meta property="og:description" content="Prever cada bit rende mais que escolher a melhor transformação? No tamanho, sim: 22,5% abaixo do XZ em 86 arquivos nunca abertos antes. Em troca, extrai dezenas de vezes mais devagar."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/docs/assets/share-pt.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://neckermen.github.io/Neckermen-Research/docs/en/NKR-EXP-007.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/docs/pt/NKR-EXP-007.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav><a href="index.html#archive">Acervo</a><a href="index.html#how">Como ler um registro</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../en/NKR-EXP-007.html" lang="en" hreflang="en">English</a><button type="button" id="theme">Tema</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Acervo</a> / Compressão de dados / NKR-EXP-007</p><h1>BSL5: aprender enquanto lê</h1><p class="ask">Prever cada bit rende mais que escolher a melhor transformação?</p><p class="answer">No tamanho, sim: 22,5% abaixo do XZ em 86 arquivos nunca abertos antes. Em troca, extrai dezenas de vezes mais devagar.</p>
+<p class="state"><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><strong>Medido.</strong> Medições próprias de técnicas conhecidas. Registrado em 25 de dezembro de 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-007/README.pt-BR.md">Fonte no GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="Neste estudo"><p>Neste estudo</p><ol><li><a href="#resumo">Resumo</a></li><li><a href="#problema">Problema</a></li><li><a href="#fundamentação">Fundamentação</a></li><li><a href="#evidência">Evidência</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#limitações">Limitações</a></li><li><a href="#questões-abertas">Questões abertas</a></li><li><a href="#referências">Referências</a></li></ol></nav><div class="text"><details class="sec" id="resumo" open><summary><h2>Resumo</h2></summary><div class="prose"><p>O BSL2 e o BSL3 escolhem uma transformação por bloco e entregam o resultado a um compressor pronto. O BSL5 prevê cada bit a partir do que já leu e grava só a surpresa. Também abre por dentro ZIP, PNG e JPEG e os refaz idênticos. Em três provas com arquivos nunca abertos durante o desenvolvimento, ficou 22,5%, 54,4% e 42,8% menor que o XZ. O preço é o tempo: o leitor repete todas as contas de quem gravou.</p></div></details><figure class="chart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 752 344" role="img" aria-label="86 arquivos nunca abertos antes" font-family="Archivo, Helvetica, Arial, sans-serif"><title>86 arquivos nunca abertos antes</title><rect x="-16" y="-10" width="752" height="344" fill="var(--bg)"/><text x="0.0" y="22.0" font-size="17" fill="var(--ink)" text-anchor="start" font-weight="600">86 arquivos nunca abertos antes</text><text x="178.0" y="74.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="700">BSL5 padrão</text><rect x="190" y="56" width="264.3" height="26" fill="var(--main)" stroke="var(--main)"/><text x="462.3" y="74.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="700">2.236.278</text><text x="178.0" y="114.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="400">BSL4</text><rect x="190" y="96" width="337.4" height="26" fill="var(--pale)" stroke="var(--main)"/><text x="535.4" y="114.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="400">2.854.477</text><text x="178.0" y="154.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="400">XZ 9e</text><rect x="190" y="136" width="340.9" height="26" fill="var(--pale)" stroke="var(--main)"/><text x="538.9" y="154.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="400">2.884.556</text><text x="178.0" y="194.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="400">Zstandard 22</text><rect x="190" y="176" width="365.0" height="26" fill="var(--pale)" stroke="var(--main)"/><text x="563.0" y="194.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="400">3.088.673</text><text x="178.0" y="234.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="400">BSL3</text><rect x="190" y="216" width="404.2" height="26" fill="var(--pale)" stroke="var(--main)"/><text x="602.2" y="234.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="400">3.420.128</text><text x="178.0" y="274.0" font-size="15" fill="var(--ink)" text-anchor="end" font-weight="400">BSL2</text><rect x="190" y="256" width="420.0" height="26" fill="var(--pale)" stroke="var(--main)"/><text x="618.0" y="274.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="400">3.553.629</text><text x="190.0" y="310.0" font-size="13" fill="var(--soft)" text-anchor="start" font-weight="400">Tamanho total em bytes. Menor é melhor.</text></svg></figure><details class="sec" id="problema" open><summary><h2>Problema</h2></summary><div class="prose"><p>Um modelo que aprende enquanto lê supera a escolha da melhor transformação para cada bloco? Quanto isso custa em tempo e memória?</p></div></details><details class="sec" id="fundamentação" open><summary><h2>Fundamentação</h2></summary><div class="prose"><p>Cada contexto é uma pergunta sobre o passado, como "quais foram os dois últimos bytes?" ou "o que havia no ponto de cima desta imagem?". Cada um dá um palpite sobre o próximo bit. Uma soma com pesos junta os palpites, e os pesos se corrigem a cada bit pelo erro cometido. O leitor faz as mesmas contas e chega aos mesmos pesos, por isso eles não são gravados. A ideia é conhecida como mistura de contextos. Aqui, uma busca automática escreveu as listas de contextos, em sete programas que fazem parte do leitor.</p>
+<p>Um arquivo já comprimido parece ruído. Por isso o BSL5 desfaz a compressão deflate e o código de Huffman dos JPEG, guarda as decisões que não consegue prever e refaz os bytes originais.</p></div></details><details class="sec" id="evidência" open><summary><h2>Evidência</h2></summary><div class="prose"><p>As regras de escolha dos arquivos e o código foram fixados antes, e cada prova foi aberta uma única vez. Tamanhos em bytes, no perfil <code>padrao</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Prova</th>
+<th style="text-align: right;">Arquivos</th>
+<th style="text-align: right;">Original</th>
+<th style="text-align: right;">XZ, nível 9e</th>
+<th style="text-align: right;">BSL4</th>
+<th style="text-align: right;">BSL5</th>
+<th style="text-align: right;">Contra o XZ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Arquivos avulsos</td>
+<td style="text-align: right;">86</td>
+<td style="text-align: right;">10.542.757</td>
+<td style="text-align: right;">2.884.556</td>
+<td style="text-align: right;">2.854.477</td>
+<td style="text-align: right;"><strong>2.236.278</strong></td>
+<td style="text-align: right;">−22,5%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pastas e pacotes</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">29.909.431</td>
+<td style="text-align: right;">10.488.204</td>
+<td style="text-align: right;">10.082.411</td>
+<td style="text-align: right;"><strong>4.784.748</strong></td>
+<td style="text-align: right;">−54,4%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Programas e pastas de sons</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">8.725.794</td>
+<td style="text-align: right;">3.835.624</td>
+<td style="text-align: right;">3.420.198</td>
+<td style="text-align: right;"><strong>2.195.794</strong></td>
+<td style="text-align: right;">−42,8%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Todos os arquivos foram recuperados byte a byte.</p></div></details><details class="sec" id="resultados" open><summary><h2>Resultados</h2></summary><div class="prose"><p>O BSL5 foi o menor em 131 dos 134 arquivos, contra doze configurações de outros métodos e versões. Perdeu por 19 e 3 bytes em dois arquivos já comprimidos em formatos que não abre, e por 13,7% em uma pasta de sons. Essa última perda vinha de um defeito, corrigido depois da prova.</p>
+<p>A primeira linha é a mais parecida com um arquivo qualquer. As outras têm muito ZIP e PNG, que os outros métodos não abrem. Sem abrir fluxos, os pacotes ficam 81,2% maiores, e os arquivos avulsos, 26,6%.</p>
+<p>Em seis arquivos variados, com 8 linhas de execução, o perfil <code>padrao</code> extraiu a 1,6 MB/s e o <code>leve</code> a 3,3 MB/s. O XZ extraiu a 59 MB/s.</p></div></details><details class="sec" id="limitações" open><summary><h2>Limitações</h2></summary><div class="prose"><p>Os arquivos vêm de programas instalados em uma só máquina, não de uma coleção padrão. A correção feita depois da terceira prova só foi medida nos arquivos que mostraram o defeito. Arquivos grandes pedem de 1,2 a 2 GB de memória. A biblioteca nativa foi compilada só para Windows de 64 bits. O formato é experimental e o decodificador não passou por auditoria de segurança. O programa de verificação refaz as contas a partir dos tamanhos medidos, sem repetir a compressão, porque os arquivos não são redistribuídos.</p></div></details><details class="sec" id="questões-abertas" open><summary><h2>Questões abertas</h2></summary><div class="prose"><ul>
+<li>Como o BSL5 se compara a outros compressores de mistura de contextos, que não entraram nestas provas?</li>
+<li>Quanto do ganho se mantém em uma coleção padrão?</li>
+<li>A mesma inversão funciona para Brotli e Zstandard?</li>
+</ul></div></details><details class="sec" id="referências" open><summary><h2>Referências</h2></summary><div class="prose"><ul>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/BSL5_RESEARCH.pt-BR.md">Relatório completo, com uso, tabelas e o que não deu certo</a></li>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl5_results.json">Medidas de cada arquivo</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl5.py">código</a> e <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/test_bsl5.py">testes</a></li>
+<li><a href="https://mattmahoney.net/dc/dce.html">M. Mahoney. Data Compression Explained, sobre mistura de contextos</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc1951.html">RFC 1951 (1996). DEFLATE Compressed Data Format</a></li>
+<li><a href="https://arxiv.org/abs/1704.06192">D. R. Horn e outros (2017). Lepton, sobre recompressão de JPEG</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Rodar a verificação</h2></summary><div class="prose"><p>Este programa recalcula os números citados aqui. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-007/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-007/results.json">resultados salvos</a>.</p><pre><code>python studies/NKR-EXP-007/verify.py</code></pre></div></details></div></div>
+<nav class="near"><a class="prev" href="NKR-EXP-003.html"><span>Anterior</span>BSL3: diferenças das diferenças</a><a class="next" href="NKR-EXP-004.html"><span>Próximo</span>Uma amostra ruim no meio</a></nav></article>
+</main>
+<footer><p>Mantido por Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.pt-BR.md">Como citar</a></p></footer>
+</body>
+</html>

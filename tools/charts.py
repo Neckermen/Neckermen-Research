@@ -133,6 +133,8 @@ def figures(lang):
           text(x0, base + 74, L(f"Dashed line: theoretical floor, {n(round(fl/1000,1),1)} thousand bytes", f"Linha tracejada: piso teórico, {n(round(fl/1000,1),1)} mil bytes"), 13, "{alt}"),
           text((x0 + W) / 2, base + 46, L("Distance back, in bytes", "Distância para trás, em bytes"), 13, "{soft}", "middle")]
     out["EXP-005"] = svg(base + 88, L("Compressed size by distance", "Tamanho comprimido por distância"), o)
+    p = data("EXP-007")["proofs"]["loose_files"]["encoded"]
+    out["EXP-007"] = bars(L("86 files never opened before", "86 arquivos nunca abertos antes"), [(m if k else m.replace("padrao", L("standard", "padrão")), p[m], not k) for k, m in enumerate(("BSL5 padrao", "BSL4", "XZ 9e", "Zstandard 22", "BSL3", "BSL2"))], lang, kb)
     a = data("EXP-006")
     gap = {int(k): a["binary"][k] - a["best"][k] for k in a["best"]}
     shade = {0: ("{bg}", "{ink}", "{line}"), 1: ("{pale}", "{ink}", "{pale}"), 2: ("{main}", "{bg}", "{main}"), 4: ("{alt}", "{bg}", "{alt}")}

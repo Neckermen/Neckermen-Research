@@ -1,10 +1,24 @@
 [Neckermen Research](../README.md) / **Lossless compression** · [Português](README.pt-BR.md)
 
-# Two ways to expose a pattern
+# Three ways to expose a pattern
 
-BSL rearranges bytes before compression. BSA predicts audio samples and encodes the errors. Both approaches must preserve the original file exactly. The tables below summarize different datasets, so compare methods **within** each table.
+BSL2 and BSL3 rearrange bytes before compression. BSL5 predicts every bit from what it has already read. BSA predicts audio samples and encodes the errors. All of them must preserve the original file exactly. The tables below summarize different datasets, so compare methods **within** each table.
 
-## General data
+## BSL5, the latest version
+
+| Method | Encoded bytes across 86 files | Implementation |
+|---|---:|---|
+| BSL5 `padrao` | 2,236,278 | [Model-based codec](bsl5.py) |
+| BSL4 | 2,854,477 | [Block codec](bsl_max.py) |
+| XZ preset 9e | 2,884,556 | [Measurements](bsl5_results.json) |
+| BSL3 | 3,420,128 | [Streaming codec](bsl3.py) |
+| BSL2 | 3,553,629 | [Block codec](bsl_v2.py) |
+
+BSL5 finished 22.5% below XZ and extracts tens of times more slowly. It requires 64-bit Windows.
+
+[BSL5 study](BSL5_RESEARCH.md) · [Per-file measurements](bsl5_results.json) · [BSL5 tests](test_bsl5.py) · [Native library](bsl5_nucleo/src/lib.rs)
+
+## General data, BSL2 and BSL3
 
 | Method | Encoded bytes across 11 files | Implementation |
 |---|---:|---|

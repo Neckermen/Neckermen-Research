@@ -1,10 +1,24 @@
 [Início](../README.pt-BR.md) · [English](README.md)
 
-# Duas formas de revelar padrões nos dados
+# Três formas de revelar padrões nos dados
 
-O BSL reorganiza bytes antes de compactar. O BSA prevê amostras de áudio e codifica os erros de previsão. Os dois precisam reconstruir o arquivo exatamente. Os conjuntos são diferentes: compare métodos **dentro** de cada tabela.
+O BSL2 e o BSL3 reorganizam bytes antes de compactar. O BSL5 prevê cada bit a partir do que já leu. O BSA prevê amostras de áudio e codifica os erros de previsão. Todos precisam reconstruir o arquivo exatamente. Os conjuntos são diferentes: compare métodos **dentro** de cada tabela.
 
-## Dados gerais
+## BSL5, a versão mais recente
+
+| Método | Bytes codificados em 86 arquivos | Implementação |
+|---|---:|---|
+| BSL5 `padrao` | 2.236.278 | [Codec com modelo](bsl5.py) |
+| BSL4 | 2.854.477 | [Codec por blocos](bsl_max.py) |
+| XZ preset 9e | 2.884.556 | [Medições](bsl5_results.json) |
+| BSL3 | 3.420.128 | [Codec de fluxo](bsl3.py) |
+| BSL2 | 3.553.629 | [Codec por blocos](bsl_v2.py) |
+
+O BSL5 ficou 22,5% abaixo do XZ e extrai dezenas de vezes mais devagar. Requer Windows de 64 bits.
+
+[Estudo BSL5](BSL5_RESEARCH.pt-BR.md) · [Medições por arquivo](bsl5_results.json) · [Testes do BSL5](test_bsl5.py) · [Biblioteca nativa](bsl5_nucleo/src/lib.rs)
+
+## Dados gerais, BSL2 e BSL3
 
 | Método | Bytes codificados em 11 arquivos | Implementação |
 |---|---:|---|
