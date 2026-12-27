@@ -19,6 +19,25 @@ A list x₁, …, xₙ is combined with an operation ∗, and we store only the 
 ## Foundation
 Assume that ∗ is associative, so grouping does not matter. A stretch from l + 1 to r has the value B = xₗ₊₁ ∗ … ∗ xᵣ, and Pᵣ = Pₗ ∗ B.
 
+<!-- formula: stretch -->
+<details>
+<summary>Understand this formula: <code>Pᵣ = Pₗ ∗ B</code></summary>
+
+**In words.** The running result up to r is the one up to l, combined with the stretch between them.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `Pᵣ` Running result up to r | The result of combining every item from the first to position r. r is for right. | Pᵣ = x₁ ∗ … ∗ xᵣ. It is stored beforehand. |
+| `=` Equals | Both sides have the same value. | Equality: the two expressions denote the same value, under the conditions stated in the text. |
+| `Pₗ` Running result up to l | The same thing, stopping earlier, at position l. l is for left. | Pₗ = x₁ ∗ … ∗ xₗ, with l smaller than r. |
+| `∗` Some operation | It can be a sum, a minimum or another one. It is not necessarily multiplication. | A fixed associative operation. The study asks when Pₗ and Pᵣ determine B. |
+| `B` The stretch | The value of the items between l and r. It is what we want to find out. | B = xₗ₊₁ ∗ … ∗ xᵣ. It can always be recovered exactly when the operation is cancellative. |
+
+**With numbers.** With sums, the list 3, 5, 2 has P₁ = 3 and P₃ = 10. So 10 = 3 + B, and the stretch 5, 2 is worth B = 7.
+
+</details>
+<!-- /formula -->
+
 Call the operation **cancellative** if a ∗ x = a ∗ y always forces x = y.
 
 ## Proof

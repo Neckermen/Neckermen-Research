@@ -1,0 +1,99 @@
+{
+ "formulas": [
+  {
+   "id": "division",
+   "parts": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     " = ",
+     "="
+    ],
+    [
+     "q",
+     "q"
+    ],
+    [
+     "·",
+     "·"
+    ],
+    [
+     "b",
+     "b"
+    ],
+    [
+     " + ",
+     "+"
+    ],
+    [
+     "r",
+     "r"
+    ]
+   ],
+   "reading": {
+    "en": "The number a holds b exactly q times, and r is left over.",
+    "pt": "O número a contém b exatamente q vezes, e sobra r."
+   },
+   "numbers": {
+    "en": "With a = 17 and b = 5: 17 = 3 · 5 + 2. Three subtractions become one division.",
+    "pt": "Com a = 17 e b = 5: 17 = 3 · 5 + 2. Três subtrações viram uma divisão."
+   },
+   "check": [
+    "17 == 3 * 5 + 2",
+    "divmod(17, 5) == (3, 2)"
+   ]
+  }
+ ],
+ "symbols": {
+  "a": {
+   "en": {
+    "name": "The larger number",
+    "basic": "The number from which we keep subtracting.",
+    "exact": "Dividend, an integer a ≥ 0."
+   },
+   "pt": {
+    "name": "O número que será dividido",
+    "basic": "O número do qual vamos subtraindo.",
+    "exact": "Dividendo, um inteiro a ≥ 0."
+   }
+  },
+  "q": {
+   "en": {
+    "name": "Quotient",
+    "basic": "How many times b fits in a. It is also how many subtractions are skipped at once.",
+    "exact": "The only integer with 0 ≤ a − q·b < b."
+   },
+   "pt": {
+    "name": "Quociente",
+    "basic": "Quantas vezes b cabe em a. É também quantas subtrações são puladas de uma vez.",
+    "exact": "O único inteiro com 0 ≤ a − q·b < b."
+   }
+  },
+  "b": {
+   "en": {
+    "name": "The number subtracted",
+    "basic": "The number taken away each time.",
+    "exact": "Divisor, an integer b > 0. With b = 0 the subtraction never advances."
+   },
+   "pt": {
+    "name": "O número subtraído",
+    "basic": "O número que é retirado a cada vez.",
+    "exact": "Divisor, um inteiro b > 0. Com b = 0 a subtração não avança."
+   }
+  },
+  "r": {
+   "en": {
+    "name": "Remainder",
+    "basic": "What is left when b no longer fits. r is for remainder.",
+    "exact": "Remainder, with 0 ≤ r < b. The pairs (a, b) and (b, r) have the same common divisors."
+   },
+   "pt": {
+    "name": "Resto",
+    "basic": "O que sobra quando b não cabe mais. r é de resto.",
+    "exact": "Resto, com 0 ≤ r < b. Os pares (a, b) e (b, r) têm os mesmos divisores comuns."
+   }
+  }
+ }
+}

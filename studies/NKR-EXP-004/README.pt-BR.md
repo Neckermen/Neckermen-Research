@@ -21,6 +21,24 @@ O [NKR-EXP-003](../NKR-EXP-003/README.pt-BR.md) avisou que classificar transform
 ## Fundamentação
 O bloco contém a sequência i² + 3i + 1 em inteiros de 64 bits, 1 MiB no total. As segundas diferenças a transformam em uma constante, então uma das transformações a comprime em 100 bytes. Trocamos 8.192 bytes por ruído aleatório em 23 posições diferentes. Em cada uma, comparamos a escolha normal com o teste completo das 30 transformações. O modo opcional de blocos pequenos foi desligado para isolar a escolha.
 
+<!-- formula: sequence -->
+<details>
+<summary>Entender esta fórmula: <code>i² + 3i + 1</code></summary>
+
+**Em palavras.** O número na posição i: a posição ao quadrado, mais três vezes a posição, mais um.
+
+| Parte | Básico | Técnico |
+|:--|:--|:--|
+| `i²` i ao quadrado | A posição multiplicada por ela mesma. i é de índice, o lugar na lista. | Termo de segundo grau, com i = 0, 1, 2, … É ele que torna as segundas diferenças constantes e iguais a 2. |
+| `+` Mais | Some o que vem depois. | Adição. |
+| `3i` Três vezes i | Um número colado a uma letra indica multiplicação. O sinal fica escondido. | Termo linear. Soma 3 às primeiras diferenças e nada às segundas. |
+| `1` Um | O valor inicial, quando a posição é zero. | Termo constante. Desaparece nas primeiras diferenças. |
+
+**Com números.** As posições 0, 1, 2 e 3 dão 1, 5, 11 e 19. As diferenças são 4, 6 e 8, e as diferenças delas são sempre 2.
+
+</details>
+<!-- /formula -->
+
 ## Evidência
 | Ruído exatamente no centro | Bytes |
 |:--|--:|

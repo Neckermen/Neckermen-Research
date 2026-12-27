@@ -1,0 +1,79 @@
+{
+ "formulas": [
+  {
+   "id": "bits",
+   "parts": [
+    [
+     "log₂",
+     "log"
+    ],
+    [
+     " 3",
+     "3"
+    ],
+    [
+     " ≈ ",
+     "≈"
+    ],
+    [
+     {
+      "en": "1.585",
+      "pt": "1,585"
+     },
+     "v"
+    ]
+   ],
+   "reading": {
+    "en": "Choosing among three equally likely options takes about 1.585 bits.",
+    "pt": "Escolher entre três opções igualmente prováveis custa cerca de 1,585 bit."
+   },
+   "numbers": {
+    "en": "2 raised to 1.585 gives 3.00. For 65,536 readings, 65,536 × 1.585 / 8 is about 12,984 bytes.",
+    "pt": "2 elevado a 1,585 dá 3,00. Para 65.536 leituras, 65.536 × 1,585 / 8 dá cerca de 12.984 bytes."
+   },
+   "check": [
+    "round(2 ** 1.585, 2) == 3.0",
+    "round(65536 * log2(3) / 8) == 12984",
+    "abs(65536 * 1.585 / 8 - 12984) < 1"
+   ]
+  }
+ ],
+ "symbols": {
+  "log": {
+   "en": {
+    "name": "Logarithm in base 2",
+    "basic": "It asks: 2 raised to what gives this number? It measures information in bits.",
+    "exact": "For a uniform choice among N options, the entropy is log₂ N bits."
+   },
+   "pt": {
+    "name": "Logaritmo na base 2",
+    "basic": "Pergunta: 2 elevado a quanto dá este número? Mede informação em bits.",
+    "exact": "Para uma escolha uniforme entre N opções, a entropia é log₂ N bits."
+   }
+  },
+  "3": {
+   "en": {
+    "name": "Three",
+    "basic": "The three possible moves of a sensor: −1, 0 and +1.",
+    "exact": "Number of equally likely outcomes at each reading."
+   },
+   "pt": {
+    "name": "Três",
+    "basic": "As três mudanças possíveis do sensor: −1, 0 e +1.",
+    "exact": "Número de resultados equiprováveis em cada leitura."
+   }
+  },
+  "v": {
+   "en": {
+    "name": "Bits per reading",
+    "basic": "The least each reading can cost, on average. Without compression it costs 8.",
+    "exact": "Entropy per byte of the simulated source. No lossless method does better on average."
+   },
+   "pt": {
+    "name": "Bits por leitura",
+    "basic": "O mínimo que cada leitura pode custar, em média. Sem comprimir, custa 8.",
+    "exact": "Entropia por byte da fonte simulada. Nenhum método sem perdas faz melhor em média."
+   }
+  }
+ }
+}

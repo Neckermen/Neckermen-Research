@@ -21,6 +21,27 @@ When does a loop of repeated subtractions collapse into a single step, and how m
 ## Foundation
 For integers a ≥ 0 and b > 0, write a = q·b + r with 0 ≤ r < b. The number q is the quotient and r the remainder.
 
+<!-- formula: division -->
+<details>
+<summary>Understand this formula: <code>a = q·b + r</code></summary>
+
+**In words.** The number a holds b exactly q times, and r is left over.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `a` The larger number | The number from which we keep subtracting. | Dividend, an integer a ≥ 0. |
+| `=` Equals | Both sides have the same value. | Equality: the two expressions denote the same value, under the conditions stated in the text. |
+| `q` Quotient | How many times b fits in a. It is also how many subtractions are skipped at once. | The only integer with 0 ≤ a − q·b < b. |
+| `·` Times | Multiply. The dot avoids confusion with the letter x. | Multiplication of numbers. |
+| `b` The number subtracted | The number taken away each time. | Divisor, an integer b > 0. With b = 0 the subtraction never advances. |
+| `+` Plus | Add what comes next. | Addition. |
+| `r` Remainder | What is left when b no longer fits. r is for remainder. | Remainder, with 0 ≤ r < b. The pairs (a, b) and (b, r) have the same common divisors. |
+
+**With numbers.** With a = 17 and b = 5: 17 = 3 · 5 + 2. Three subtractions become one division.
+
+</details>
+<!-- /formula -->
+
 ## Proof
 **The jump.** Subtracting b from a, k times, gives a − k·b. While k < q, the value is still at least b, so the loop goes on. At k = q the value is r < b, and the loop stops. The whole phase takes q subtractions and leaves r.
 

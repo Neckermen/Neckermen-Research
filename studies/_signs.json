@@ -1,0 +1,110 @@
+{
+ "=": {
+  "en": {
+   "name": "Equals",
+   "basic": "Both sides have the same value.",
+   "exact": "Equality: the two expressions denote the same value, under the conditions stated in the text."
+  },
+  "pt": {
+   "name": "Igual",
+   "basic": "Os dois lados têm o mesmo valor.",
+   "exact": "Igualdade: as duas expressões denotam o mesmo valor, nas condições ditas no texto."
+  }
+ },
+ "≈": {
+  "en": {
+   "name": "Approximately",
+   "basic": "Almost the same. The value was rounded.",
+   "exact": "Approximate equality. Here it only marks rounding."
+  },
+  "pt": {
+   "name": "Aproximadamente",
+   "basic": "Quase igual. O valor foi arredondado.",
+   "exact": "Igualdade aproximada. Aqui ela só indica arredondamento."
+  }
+ },
+ "+": {
+  "en": {
+   "name": "Plus",
+   "basic": "Add what comes next.",
+   "exact": "Addition."
+  },
+  "pt": {
+   "name": "Mais",
+   "basic": "Some o que vem depois.",
+   "exact": "Adição."
+  }
+ },
+ "−": {
+  "en": {
+   "name": "Minus",
+   "basic": "Take away what comes next.",
+   "exact": "Subtraction, or the opposite of a number when nothing comes before it."
+  },
+  "pt": {
+   "name": "Menos",
+   "basic": "Tire o que vem depois.",
+   "exact": "Subtração, ou o oposto de um número quando não há nada antes."
+  }
+ },
+ "·": {
+  "en": {
+   "name": "Times",
+   "basic": "Multiply. The dot avoids confusion with the letter x.",
+   "exact": "Multiplication of numbers."
+  },
+  "pt": {
+   "name": "Vezes",
+   "basic": "Multiplique. O ponto evita confusão com a letra x.",
+   "exact": "Multiplicação de números."
+  }
+ },
+ "/": {
+  "en": {
+   "name": "Divided by",
+   "basic": "Split the number before it by the number after it.",
+   "exact": "Division. The divisor cannot be zero."
+  },
+  "pt": {
+   "name": "Dividido por",
+   "basic": "Divida o número de antes pelo de depois.",
+   "exact": "Divisão. O divisor não pode ser zero."
+  }
+ },
+ "call": {
+  "en": {
+   "name": "Parentheses of a function",
+   "basic": "They do not multiply. Inside them is what the function receives.",
+   "exact": "Function application: F(x) is the value of F at the argument x."
+  },
+  "pt": {
+   "name": "Parênteses de função",
+   "basic": "Aqui eles não multiplicam. Dentro deles está o que a função recebe.",
+   "exact": "Aplicação de função: F(x) é o valor de F no argumento x."
+  }
+ },
+ "group": {
+  "en": {
+   "name": "Parentheses that group",
+   "basic": "Work out what is inside them first.",
+   "exact": "They fix the order of the operations."
+  },
+  "pt": {
+   "name": "Parênteses que agrupam",
+   "basic": "Faça primeiro a conta que está dentro deles.",
+   "exact": "Eles fixam a ordem das operações."
+  }
+ },
+ ",": {
+  "en": {
+   "name": "Comma",
+   "basic": "It separates the things that go in.",
+   "exact": "It separates the arguments of a function."
+  },
+  "pt": {
+   "name": "Vírgula",
+   "basic": "Separa as coisas que entram.",
+   "exact": "Separa os argumentos de uma função."
+  }
+ }
+}

@@ -1,5 +1,11 @@
 [Neckermen Research](README.md) / **Archive history** · [Português](CHANGELOG.pt-BR.md)
 
+## 27 December 2026 · Interactive notation
+
+- Seventeen formulas in fifteen studies can be explored part by part, in words or with rigour. See [U(f, c) = 0](studies/NKR-HYP-001/README.md#foundation) and [the jump of a thousand steps](studies/NKR-PRP-004/README.md#proof).
+- Each study explains its own letters, because the same letter means different things in different studies. Every example has its arithmetic checked by a program.
+- Correction in NKR-EXP-005: the floor is about 12,984 bytes. The text said 12,983.
+
 ## 27 December 2026 · BSL5, public blind test and new fields
 
 - **BSL5 joins the archive**, with its code, [report](compression/BSL5_RESEARCH.md) and [study](studies/NKR-EXP-007/README.md). BSL4, which had not been published, comes with it as part of the reader. Older formats did not change.

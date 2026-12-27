@@ -22,6 +22,28 @@ Seja v(S) = 1 se alguma sequência feita só com os componentes de S alcança a 
 - O **valor de Shapley** de um componente é sua contribuição média em todas as ordens de entrada possíveis.
 - A **interação** entre dois componentes é v(AB) − v(A) − v(B) + v(∅). É positiva quando um precisa do outro e negativa quando qualquer um basta.
 
+<!-- formula: interaction -->
+<details>
+<summary>Entender esta fórmula: <code>v(AB) − v(A) − v(B) + v(∅)</code></summary>
+
+**Em palavras.** O que A e B conseguem juntos, menos o que cada um consegue sozinho, com um ajuste pelo que existe sem nenhum.
+
+| Parte | Básico | Técnico |
+|:--|:--|:--|
+| `v` Valor de um conjunto | Vale 1 se aqueles componentes alcançam a meta e 0 se não alcançam. v é de valor. | Função definida nos subconjuntos de componentes, como na teoria dos jogos cooperativos. |
+| `( )` Parênteses de função | Aqui eles não multiplicam. Dentro deles está o que a função recebe. | Aplicação de função: F(x) é o valor de F no argumento x. |
+| `AB` A e B juntos | Os dois componentes disponíveis. Não é uma multiplicação. | Forma curta do conjunto {A, B}. |
+| `−` Menos | Tire o que vem depois. | Subtração, ou o oposto de um número quando não há nada antes. |
+| `A` Só A | Só o componente A disponível. | Forma curta do conjunto {A}. |
+| `B` Só B | Só o componente B disponível. | Forma curta do conjunto {B}. |
+| `+` Mais | Some o que vem depois. | Adição. |
+| `∅` Nada | Nenhum componente disponível. O sinal ∅ quer dizer “vazio”. | Conjunto vazio. Este termo corrige o valor que já existe sem nenhum componente. |
+
+**Com números.** Se os dois são necessários: 1 − 0 − 0 + 0 = 1. Se qualquer um basta: 1 − 1 − 1 + 0 = −1.
+
+</details>
+<!-- /formula -->
+
 ## Demonstração
 **Mesmo crédito, situações opostas.** Caso 1: A e B são necessários, então v(A) = v(B) = 0 e v(AB) = 1. Caso 2: qualquer um basta, então v(A) = v(B) = v(AB) = 1. Por simetria, cada componente recebe valor de Shapley 1/2 nos dois casos. A interação é +1 no primeiro e −1 no segundo. O crédito sozinho não distingue parceiros de substitutos. ∎
 

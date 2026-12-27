@@ -19,6 +19,25 @@ Uma lista x₁, …, xₙ é combinada com uma operação ∗, e guardamos só o
 ## Fundamentação
 Suponha que ∗ é associativa, ou seja, o agrupamento não importa. O trecho de l + 1 até r tem o valor B = xₗ₊₁ ∗ … ∗ xᵣ, e Pᵣ = Pₗ ∗ B.
 
+<!-- formula: stretch -->
+<details>
+<summary>Entender esta fórmula: <code>Pᵣ = Pₗ ∗ B</code></summary>
+
+**Em palavras.** O acumulado até r é o acumulado até l, combinado com o trecho entre os dois.
+
+| Parte | Básico | Técnico |
+|:--|:--|:--|
+| `Pᵣ` Acumulado até r | O resultado de combinar todos os itens, do primeiro até a posição r. r é de right, direita em inglês. | Pᵣ = x₁ ∗ … ∗ xᵣ. Fica guardado de antemão. |
+| `=` Igual | Os dois lados têm o mesmo valor. | Igualdade: as duas expressões denotam o mesmo valor, nas condições ditas no texto. |
+| `Pₗ` Acumulado até l | A mesma coisa, parando antes, na posição l. l é de left, esquerda em inglês. | Pₗ = x₁ ∗ … ∗ xₗ, com l menor que r. |
+| `∗` Uma operação qualquer | Pode ser soma, mínimo ou outra. Não é necessariamente multiplicação. | Uma operação associativa fixada. O estudo pergunta quando Pₗ e Pᵣ determinam B. |
+| `B` O trecho | O valor dos itens entre l e r. É o que queremos descobrir. | B = xₗ₊₁ ∗ … ∗ xᵣ. Sempre pode ser recuperado exatamente quando a operação é cancelativa. |
+
+**Com números.** Com somas, a lista 3, 5, 2 tem P₁ = 3 e P₃ = 10. Então 10 = 3 + B, e o trecho 5, 2 vale B = 7.
+
+</details>
+<!-- /formula -->
+
 Chame a operação de **cancelativa** se a ∗ x = a ∗ y sempre obriga x = y.
 
 ## Demonstração

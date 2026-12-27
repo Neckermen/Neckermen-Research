@@ -31,6 +31,25 @@ Quando todos os casos observados se encaixam, quanto foi estabelecido?
 ## Resultados
 O que um histórico limpo dá é um limite. Se n casos são sorteados da mesma fonte que os casos futuros, e nenhum falha, então com 95% de confiança a taxa de falha é no máximo 1 − 0,05^(1/n).
 
+<!-- formula: bound -->
+<details>
+<summary>Entender esta fórmula: <code>1 − 0,05^(1/n)</code></summary>
+
+**Em palavras.** A maior taxa de falha que ainda combina com n testes sem nenhuma falha, com 95% de confiança.
+
+| Parte | Básico | Técnico |
+|:--|:--|:--|
+| `1` O total | Representa 100%. Tirando a taxa de acerto, sobra a taxa de falha. | Se u é a taxa de falha, um caso passa com probabilidade 1 − u. A fórmula resolve (1 − u)ⁿ = 0,05 em u. |
+| `−` Menos | Tire o que vem depois. | Subtração, ou o oposto de um número quando não há nada antes. |
+| `0,05` Risco aceito | Os 5% que faltam para chegar a 95% de confiança. | Probabilidade de n acertos seguidos quando a taxa de falha está exatamente no limite. |
+| `^(1/ )` Raiz de ordem n | Desfaz uma multiplicação repetida uma vez por teste. O sinal ^ quer dizer “elevado a”. | Elevar a 1/n é o inverso de elevar a n. Depende de casos independentes e sorteados da mesma fonte. |
+| `n` Número de testes | Quantos testes foram feitos, todos sem falha. n é de número. | Quantidade de casos sorteados, com zero falhas observadas. |
+
+**Com números.** Com n = 100 testes: 1 − 0,05^(1/100) = 0,0295, ou seja, 2,95%.
+
+</details>
+<!-- /formula -->
+
 | Testes sorteados, sem falhas | A taxa de falha é no máximo |
 |--:|--:|
 | 12 | 22,1% |

@@ -1,0 +1,91 @@
+{
+ "formulas": [
+  {
+   "id": "stretch",
+   "parts": [
+    [
+     "Pᵣ",
+     "Pr"
+    ],
+    [
+     " = ",
+     "="
+    ],
+    [
+     "Pₗ",
+     "Pl"
+    ],
+    [
+     " ∗ ",
+     "*"
+    ],
+    [
+     "B",
+     "B"
+    ]
+   ],
+   "reading": {
+    "en": "The running result up to r is the one up to l, combined with the stretch between them.",
+    "pt": "O acumulado até r é o acumulado até l, combinado com o trecho entre os dois."
+   },
+   "numbers": {
+    "en": "With sums, the list 3, 5, 2 has P₁ = 3 and P₃ = 10. So 10 = 3 + B, and the stretch 5, 2 is worth B = 7.",
+    "pt": "Com somas, a lista 3, 5, 2 tem P₁ = 3 e P₃ = 10. Então 10 = 3 + B, e o trecho 5, 2 vale B = 7."
+   },
+   "check": [
+    "3 + 5 + 2 == 10",
+    "10 - 3 == 5 + 2 == 7"
+   ]
+  }
+ ],
+ "symbols": {
+  "Pr": {
+   "en": {
+    "name": "Running result up to r",
+    "basic": "The result of combining every item from the first to position r. r is for right.",
+    "exact": "Pᵣ = x₁ ∗ … ∗ xᵣ. It is stored beforehand."
+   },
+   "pt": {
+    "name": "Acumulado até r",
+    "basic": "O resultado de combinar todos os itens, do primeiro até a posição r. r é de right, direita em inglês.",
+    "exact": "Pᵣ = x₁ ∗ … ∗ xᵣ. Fica guardado de antemão."
+   }
+  },
+  "Pl": {
+   "en": {
+    "name": "Running result up to l",
+    "basic": "The same thing, stopping earlier, at position l. l is for left.",
+    "exact": "Pₗ = x₁ ∗ … ∗ xₗ, with l smaller than r."
+   },
+   "pt": {
+    "name": "Acumulado até l",
+    "basic": "A mesma coisa, parando antes, na posição l. l é de left, esquerda em inglês.",
+    "exact": "Pₗ = x₁ ∗ … ∗ xₗ, com l menor que r."
+   }
+  },
+  "*": {
+   "en": {
+    "name": "Some operation",
+    "basic": "It can be a sum, a minimum or another one. It is not necessarily multiplication.",
+    "exact": "A fixed associative operation. The study asks when Pₗ and Pᵣ determine B."
+   },
+   "pt": {
+    "name": "Uma operação qualquer",
+    "basic": "Pode ser soma, mínimo ou outra. Não é necessariamente multiplicação.",
+    "exact": "Uma operação associativa fixada. O estudo pergunta quando Pₗ e Pᵣ determinam B."
+   }
+  },
+  "B": {
+   "en": {
+    "name": "The stretch",
+    "basic": "The value of the items between l and r. It is what we want to find out.",
+    "exact": "B = xₗ₊₁ ∗ … ∗ xᵣ. It can always be recovered exactly when the operation is cancellative."
+   },
+   "pt": {
+    "name": "O trecho",
+    "basic": "O valor dos itens entre l e r. É o que queremos descobrir.",
+    "exact": "B = xₗ₊₁ ∗ … ∗ xᵣ. Sempre pode ser recuperado exatamente quando a operação é cancelativa."
+   }
+  }
+ }
+}

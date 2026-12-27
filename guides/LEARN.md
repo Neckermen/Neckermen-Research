@@ -53,5 +53,8 @@ This small program predicts your next key from the last three. It then pays for 
 
 The studies: [BSL5](../studies/NKR-EXP-007/README.md) and [why no compressor shortens everything](../studies/NKR-PRP-008/README.md).
 
+## Reading a formula
+A formula is a sentence written with signs. In the studies, press “Understand this formula” and then any part of it. A good order: [U(f, c) = 0](../studies/NKR-HYP-001/README.md), [a = q·b + r](../studies/NKR-PRP-005/README.md) and [the cost of a guess](../studies/NKR-PRP-009/README.md).
+
 ## Using this in a class
 Each experiment takes about ten minutes. Ask for a prediction before anyone touches the control, write it on the board and compare. The programs that check the numbers need only Python and are next to each study.

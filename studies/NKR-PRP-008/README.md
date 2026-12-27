@@ -22,6 +22,23 @@ Lossless means that the output determines the input. Two different inputs theref
 ## Proof
 **Whole bytes.** There are 256ⁿ files of n bytes. The outputs with at most n − k bytes number 1 + 256 + … + 256ⁿ⁻ᵏ, which is less than (256/255) · 256ⁿ⁻ᵏ. So less than (256/255)/256ᵏ of the files can lose k bytes or more. ∎
 
+<!-- formula: share -->
+<details>
+<summary>Understand this formula: <code>(256/255)/256ᵏ</code></summary>
+
+**In words.** Less than this share of the files can lose k bytes or more.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `(256/255)` Small excess | A number just above 1. It accounts for all the even shorter outputs. | Limit of the geometric series 1 + 1/256 + 1/256² + … |
+| `/` Divided by | Split the number before it by the number after it. | Division. The divisor cannot be zero. |
+| `256ᵏ` 256 to the power k | Each byte saved divides the number of possible outputs by 256. k is how many bytes were saved. | Ratio between the number of files of n bytes and of n − k bytes. |
+
+**With numbers.** With k = 1: (256/255)/256 = 1/255, about 0.392% of the files.
+
+</details>
+<!-- /formula -->
+
 **On average.** Hand out the shortest outputs first, which is the best any code can do. For all files of n bits, the average output then has n − 2 + (n + 2)/2ⁿ bits. Even the perfect compressor saves less than two bits per file, on average. ∎
 
 ## Results

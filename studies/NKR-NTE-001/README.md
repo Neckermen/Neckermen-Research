@@ -27,6 +27,24 @@ Report two rates. **Accuracy** is right answers divided by attempted ones. **Cov
 
 The choice depends on what a mistake costs. If a right answer earns 1 point, a blank earns 0 and a mistake loses c points, the cautious score is 10 and the bold score is 72 − 8c. They tie at c = 7.75. Below that, attempting more is better. Above it, caution wins.
 
+<!-- formula: score -->
+<details>
+<summary>Understand this formula: <code>72 − 8c</code></summary>
+
+**In words.** The bold strategy earns 72 points and loses c points for each of its 8 mistakes.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `72` Right answers | The 72 questions it got right, worth 1 point each. | Gain with a reward of 1 per right answer and 0 per blank. |
+| `−` Minus | Take away what comes next. | Subtraction, or the opposite of a number when nothing comes before it. |
+| `8` Mistakes | The 8 questions it got wrong. Next to c, it means 8 times c. | Number of wrong answers among the 80 attempted. |
+| `c` Cost of a mistake | How many points each mistake takes away. c is for cost. | Penalty per wrong answer. The two strategies tie at c = 7.75. |
+
+**With numbers.** With c = 7.75: 72 − 8 × 7.75 = 72 − 62 = 10, the same score as the cautious one.
+
+</details>
+<!-- /formula -->
+
 ## Limits
 The numbers are illustrative and do not come from an experiment. The calculation assumes that every question has the same value and that every mistake costs the same.
 

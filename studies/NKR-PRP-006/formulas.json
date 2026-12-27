@@ -1,0 +1,258 @@
+{
+ "formulas": [
+  {
+   "id": "tail",
+   "parts": [
+    [
+     "I",
+     "I"
+    ],
+    [
+     " = ",
+     "="
+    ],
+    [
+     "Σ",
+     "S"
+    ],
+    [
+     " ",
+     null
+    ],
+    [
+     "C(",
+     "C"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     ", ",
+     "C"
+    ],
+    [
+     "i",
+     "i"
+    ],
+    [
+     ")",
+     "C"
+    ],
+    [
+     "·",
+     "·"
+    ],
+    [
+     "pⁱ",
+     "pi"
+    ],
+    [
+     "·",
+     "·"
+    ],
+    [
+     "(1 − p)ⁿ⁻ⁱ",
+     "qi"
+    ]
+   ],
+   "reading": {
+    "en": "Add the chances of exactly i machines failing, for each i from k to n.",
+    "pt": "Some as chances de exatamente i máquinas falharem, para cada i de k até n."
+   },
+   "numbers": {
+    "en": "Four machines, 1% each, at least two down: the terms for 2, 3 and 4 failures add up to 0.0592%.",
+    "pt": "Quatro máquinas, 1% cada, pelo menos duas fora: as parcelas de 2, 3 e 4 falhas somam 0,0592%."
+   },
+   "check": [
+    "round(100 * sum(comb(4, i) * 0.01**i * 0.99**(4-i) for i in (2, 3, 4)), 4) == 0.0592"
+   ]
+  },
+  {
+   "id": "mixture",
+   "parts": [
+    [
+     "P",
+     "P"
+    ],
+    [
+     " = ",
+     "="
+    ],
+    [
+     "β",
+     "b"
+    ],
+    [
+     "·",
+     "·"
+    ],
+    [
+     "p",
+     "p"
+    ],
+    [
+     " + ",
+     "+"
+    ],
+    [
+     "(1 − β)",
+     "b1"
+    ],
+    [
+     "·",
+     "·"
+    ],
+    [
+     "I",
+     "I"
+    ]
+   ],
+   "reading": {
+    "en": "The total risk mixes two worlds: the one where all fail together and the one where each fails alone.",
+    "pt": "O risco total mistura dois mundos: aquele em que todas falham juntas e aquele em que cada uma falha sozinha."
+   },
+   "numbers": {
+    "en": "With p = 1%, β = 10% and I = 0.0592%: 0.1 · 1% + 0.9 · 0.0592% = 0.1533%.",
+    "pt": "Com p = 1%, β = 10% e I = 0,0592%: 0,1 · 1% + 0,9 · 0,0592% = 0,1533%."
+   },
+   "check": [
+    "round(0.1 * 1 + 0.9 * 0.0592, 4) == 0.1533"
+   ]
+  }
+ ],
+ "symbols": {
+  "I": {
+   "en": {
+    "name": "Risk if independent",
+    "basic": "The chance of losing at least k machines when one does not affect another. I is for independent.",
+    "exact": "Upper tail of the binomial distribution with parameters n and p."
+   },
+   "pt": {
+    "name": "Risco se forem independentes",
+    "basic": "A chance de perder pelo menos k máquinas quando uma não afeta a outra. I é de independentes.",
+    "exact": "Cauda superior da distribuição binomial de parâmetros n e p."
+   }
+  },
+  "S": {
+   "en": {
+    "name": "Sum of many terms",
+    "basic": "Repeat the calculation for each i, from k to n, and add everything. Σ is the Greek letter sigma, for sum.",
+    "exact": "Finite summation over the index i, with limits k and n."
+   },
+   "pt": {
+    "name": "Soma de várias parcelas",
+    "basic": "Repita a conta para cada i, de k até n, e some tudo. Σ é a letra grega sigma, de soma.",
+    "exact": "Somatório finito no índice i, com limites k e n."
+   }
+  },
+  "C": {
+   "en": {
+    "name": "Ways to choose",
+    "basic": "In how many ways i machines can be chosen out of n. For 2 out of 4, there are 6.",
+    "exact": "Binomial coefficient n! / (i!·(n − i)!)."
+   },
+   "pt": {
+    "name": "Maneiras de escolher",
+    "basic": "De quantas maneiras dá para escolher i máquinas entre n. Para 2 entre 4, são 6.",
+    "exact": "Coeficiente binomial n! / (i!·(n − i)!)."
+   }
+  },
+  "n": {
+   "en": {
+    "name": "Number of machines",
+    "basic": "How many machines there are.",
+    "exact": "Size of the group. The system stops with at least k of the n down."
+   },
+   "pt": {
+    "name": "Número de máquinas",
+    "basic": "Quantas máquinas existem.",
+    "exact": "Tamanho do grupo. O sistema para com pelo menos k das n fora."
+   }
+  },
+  "i": {
+   "en": {
+    "name": "How many failed",
+    "basic": "The number of machines down in this term of the sum.",
+    "exact": "Summation index, an integer from k to n."
+   },
+   "pt": {
+    "name": "Quantas falharam",
+    "basic": "O número de máquinas fora nesta parcela da soma.",
+    "exact": "Índice da soma, um inteiro de k a n."
+   }
+  },
+  "pi": {
+   "en": {
+    "name": "These i fail",
+    "basic": "The chance of i machines failing: p multiplied by itself i times.",
+    "exact": "Product of i equal probabilities. It uses independence."
+   },
+   "pt": {
+    "name": "Estas i falham",
+    "basic": "A chance de i máquinas falharem: p multiplicado por ele mesmo i vezes.",
+    "exact": "Produto de i probabilidades iguais. Usa a independência."
+   }
+  },
+  "qi": {
+   "en": {
+    "name": "The others work",
+    "basic": "The chance of all the remaining machines working.",
+    "exact": "Product of n − i probabilities 1 − p. It uses independence."
+   },
+   "pt": {
+    "name": "As outras funcionam",
+    "basic": "A chance de todas as máquinas restantes funcionarem.",
+    "exact": "Produto de n − i probabilidades 1 − p. Usa a independência."
+   }
+  },
+  "P": {
+   "en": {
+    "name": "Total risk",
+    "basic": "The chance of the system stopping, counting both possibilities.",
+    "exact": "Law of total probability, splitting on whether the fate is shared."
+   },
+   "pt": {
+    "name": "Risco total",
+    "basic": "A chance de o sistema parar, contando as duas possibilidades.",
+    "exact": "Lei da probabilidade total, separando os casos com e sem destino comum."
+   }
+  },
+  "b": {
+   "en": {
+    "name": "Shared cause",
+    "basic": "How often the whole group shares the same fate. β is the Greek letter beta.",
+    "exact": "Mixture weight, from 0 to 1, of the beta-factor model. Tests on a single machine do not reveal it."
+   },
+   "pt": {
+    "name": "Causa comum",
+    "basic": "Com que frequência o grupo todo tem o mesmo destino. β é a letra grega beta.",
+    "exact": "Peso da mistura, de 0 a 1, do modelo de fator beta. Testes em uma só máquina não o revelam."
+   }
+  },
+  "p": {
+   "en": {
+    "name": "Chance of one failing",
+    "basic": "The chance of one machine failing. If the fate is shared, it is also the chance of all failing.",
+    "exact": "Marginal failure probability, the same in both cases."
+   },
+   "pt": {
+    "name": "Chance de uma falhar",
+    "basic": "A chance de uma máquina falhar. Com destino comum, é também a chance de todas falharem.",
+    "exact": "Probabilidade marginal de falha, a mesma nos dois casos."
+   }
+  },
+  "b1": {
+   "en": {
+    "name": "No shared cause",
+    "basic": "The rest of the time, when each machine fails on its own.",
+    "exact": "Complementary weight. The two weights add up to 1."
+   },
+   "pt": {
+    "name": "Sem causa comum",
+    "basic": "O resto do tempo, quando cada máquina falha por conta própria.",
+    "exact": "Peso complementar. Os dois pesos somam 1."
+   }
+  }
+ }
+}

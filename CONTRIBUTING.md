@@ -19,9 +19,12 @@ A study is one folder in [studies/](studies/):
 |:--|:--|
 | `study.json` | Identifier, field, kind of evidence, title, question and short answer in both languages |
 | `README.md` and `README.pt-BR.md` | The text, with the same sections in both languages |
+| `formulas.json` | The meaning of every part of a formula, in words and with rigour, when there is a formula |
 | `verify.py` | A program that recomputes every number quoted, when there are any |
 
 The sections are Summary, Problem, Foundation, Hypothesis when there is one, Proof or Evidence, Results, Limits, Open questions and References. Leave out a section that has nothing to say.
+
+A letter has no fixed meaning: p is a chance in one study and a speed in another. So each study explains its own letters, and only signs such as = are shared, in `studies/_signs.json`. The formula goes where the text says `<!-- formula: name -->`. The check refuses a part without an explanation, a language missing, a formula that is not in the text and an example whose arithmetic is wrong.
 
 The identifier is `NKR`, a type and a number: HYP for a hypothesis, PRP for a proposition, CEX for a counterexample, EXP for an experiment and NTE for a note. Numbers are never reused.
 

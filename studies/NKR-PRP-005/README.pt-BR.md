@@ -21,6 +21,27 @@ Quando um laço de subtrações repetidas se reduz a um único passo, e quanto i
 ## Fundamentação
 Para inteiros a ≥ 0 e b > 0, escreva a = q·b + r com 0 ≤ r < b. O número q é o quociente e r é o resto.
 
+<!-- formula: division -->
+<details>
+<summary>Entender esta fórmula: <code>a = q·b + r</code></summary>
+
+**Em palavras.** O número a contém b exatamente q vezes, e sobra r.
+
+| Parte | Básico | Técnico |
+|:--|:--|:--|
+| `a` O número que será dividido | O número do qual vamos subtraindo. | Dividendo, um inteiro a ≥ 0. |
+| `=` Igual | Os dois lados têm o mesmo valor. | Igualdade: as duas expressões denotam o mesmo valor, nas condições ditas no texto. |
+| `q` Quociente | Quantas vezes b cabe em a. É também quantas subtrações são puladas de uma vez. | O único inteiro com 0 ≤ a − q·b < b. |
+| `·` Vezes | Multiplique. O ponto evita confusão com a letra x. | Multiplicação de números. |
+| `b` O número subtraído | O número que é retirado a cada vez. | Divisor, um inteiro b > 0. Com b = 0 a subtração não avança. |
+| `+` Mais | Some o que vem depois. | Adição. |
+| `r` Resto | O que sobra quando b não cabe mais. r é de resto. | Resto, com 0 ≤ r < b. Os pares (a, b) e (b, r) têm os mesmos divisores comuns. |
+
+**Com números.** Com a = 17 e b = 5: 17 = 3 · 5 + 2. Três subtrações viram uma divisão.
+
+</details>
+<!-- /formula -->
+
 ## Demonstração
 **O salto.** Subtrair b de a, k vezes, dá a − k·b. Enquanto k < q, o valor ainda é pelo menos b e o laço continua. Em k = q o valor é r < b, e o laço para. A fase inteira custa q subtrações e deixa r.
 

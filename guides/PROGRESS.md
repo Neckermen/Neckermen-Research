@@ -20,6 +20,7 @@ In a [blind test with 67 public files](../studies/NKR-EXP-008/README.md), BSL5 s
 
 ## What changed in the archive
 - The archive now has studies in [computational physics](../studies/NKR-PRP-007/README.md) and [information theory](../studies/NKR-PRP-008/README.md).
+- Formulas now explain themselves, part by part. Start with [this one](../studies/NKR-HYP-001/README.md).
 - The [learning page](LEARN.md) has five interactive experiments.
 - The [method](METHOD.md) is written down, and every program was [run again in other environments](REPRODUCTIONS.md).
 - Tests, links and privacy are checked automatically at every change.

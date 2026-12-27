@@ -564,7 +564,7 @@ Medido. Medições próprias de técnicas conhecidas.
 <summary><strong>Como ler um registro</strong></summary>
 <br>
 
-Todo registro informa como seu resultado se sustenta. O código no nome repete a informação: HYP para hipótese, PRP para proposição, CEX para contraexemplo, EXP para experimento e NTE para nota.
+Todo registro informa como seu resultado se sustenta. O código no nome repete a informação: HYP para hipótese, PRP para proposição, CEX para contraexemplo, EXP para experimento e NTE para nota. Onde houver uma fórmula, abra “Entender esta fórmula” para ver o que cada parte significa naquele estudo.
 
 - **Demonstrado.** O argumento está completo e vale em todos os casos que abrange.
 - **Refutado.** Um contraexemplo mostra que uma afirmação tentadora é falsa.

@@ -1,0 +1,59 @@
+{
+ "formulas": [
+  {
+   "id": "share",
+   "parts": [
+    [
+     "(256/255)",
+     "a"
+    ],
+    [
+     "/",
+     "/"
+    ],
+    [
+     "256ᵏ",
+     "b"
+    ]
+   ],
+   "reading": {
+    "en": "Less than this share of the files can lose k bytes or more.",
+    "pt": "Menos do que esta parcela dos arquivos pode perder k bytes ou mais."
+   },
+   "numbers": {
+    "en": "With k = 1: (256/255)/256 = 1/255, about 0.392% of the files.",
+    "pt": "Com k = 1: (256/255)/256 = 1/255, cerca de 0,392% dos arquivos."
+   },
+   "check": [
+    "F(256,255) / 256 == F(1,255)",
+    "round(100/255, 3) == 0.392"
+   ]
+  }
+ ],
+ "symbols": {
+  "a": {
+   "en": {
+    "name": "Small excess",
+    "basic": "A number just above 1. It accounts for all the even shorter outputs.",
+    "exact": "Limit of the geometric series 1 + 1/256 + 1/256² + …"
+   },
+   "pt": {
+    "name": "Pequena sobra",
+    "basic": "Um número logo acima de 1. Ele conta também as saídas ainda mais curtas.",
+    "exact": "Limite da série geométrica 1 + 1/256 + 1/256² + …"
+   }
+  },
+  "b": {
+   "en": {
+    "name": "256 to the power k",
+    "basic": "Each byte saved divides the number of possible outputs by 256. k is how many bytes were saved.",
+    "exact": "Ratio between the number of files of n bytes and of n − k bytes."
+   },
+   "pt": {
+    "name": "256 elevado a k",
+    "basic": "Cada byte economizado divide por 256 o número de saídas possíveis. k é quantos bytes foram economizados.",
+    "exact": "Razão entre o número de arquivos de n bytes e o de n − k bytes."
+   }
+  }
+ }
+}

@@ -21,6 +21,29 @@ What is the cost of coding with wrong chances, and what is the cost of discoveri
 ## Foundation
 A coin gives 1 with chance p. You believe the chance is q. Each 1 costs −log₂ q bits and each 0 costs −log₂(1 − q), so the average cost is C(q) = −p log₂ q − (1 − p) log₂(1 − q). When q = p, this is the entropy H(p), the lowest average any lossless code can reach for long sequences.
 
+<!-- formula: cost -->
+<details>
+<summary>Understand this formula: <code>C(q) = −p log₂ q − (1 − p) log₂(1 − q)</code></summary>
+
+**In words.** The average cost of one event, when the real chance is p and you believe it is q.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `C` Average cost | How many bits each event takes, on average. C is for cost. | Cross-entropy between the real chance p and the believed chance q, in bits. |
+| `( )` Parentheses of a function | They do not multiply. Inside them is what the function receives. | Function application: F(x) is the value of F at the argument x. |
+| `q` Chance you believe | Your guess about the chance of a 1. It may be wrong. | Model probability, with 0 < q < 1. The cost is lowest when q = p. |
+| `=` Equals | Both sides have the same value. | Equality: the two expressions denote the same value, under the conditions stated in the text. |
+| `−` Minus sign | The logarithm of a chance is never positive. The minus sign turns the cost into a positive number. | For 0 < q < 1, log₂ q < 0, so −log₂ q > 0. |
+| `p` Real chance of a 1 | How often a 1 really happens. Here p is a chance, not a speed. | Probability of the source. It is the weight of the cost of each 1. |
+| `log₂ q` What each 1 costs | With the minus sign, it is the cost in bits. The less you expected a 1, the more it costs. | −log₂ q is the ideal length of a symbol whose believed chance is q. |
+| `(1 − p)` Real chance of a 0 | The rest of the time, when a 0 comes out. | Complement of p. The two weights add up to 1. |
+| `log₂(1 − q)` What each 0 costs | The same idea for the 0, which you expected with chance 1 − q. | −log₂(1 − q) is the ideal length of the other symbol. |
+
+**With numbers.** With p = 0.9 and q = 0.5, each event costs 0.9 · 1 + 0.1 · 1 = 1 bit. With q = 0.9, it costs 0.469.
+
+</details>
+<!-- /formula -->
+
 ## Proof
 **Wrong beliefs never pay.** The extra C(q) − C(p) equals −p log₂(q/p) − (1 − p) log₂((1 − q)/(1 − p)). Since log₂ x ≤ (x − 1)/ln 2, the extra is at least −(q − p + p − q)/ln 2 = 0. It is zero only when q = p. ∎
 

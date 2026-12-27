@@ -1,5 +1,6 @@
 """Checks before publishing: every study is complete in both languages, local links resolve, generated files are current."""
 import json, pathlib, re, subprocess, sys
+import formulas
 from urllib.parse import unquote
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -18,6 +19,11 @@ for en in sorted([*(ROOT / "guides").glob("*.md"), *(ROOT / "compression").glob(
             errors.append(f"{en.name}: no Portuguese version")
         elif count(en.read_text(encoding="utf-8")) != count(pt.read_text(encoding="utf-8")):
             errors.append(f"{en.name}: languages differ in structure")
+explained = 0
+for d in sorted((ROOT / "studies").glob("NKR-*")):
+    errors += formulas.problems(d, lambda l: (d / ("README.md" if l == "en" else "README.pt-BR.md")).read_text(encoding="utf-8"))
+    explained += len(formulas.load(d))
+print(f"{explained} formulas explained part by part")
 seen = 0
 for f in [p for p in ROOT.rglob("*") if p.suffix in (".md", ".html") and ".git" not in p.parts and ".venv" not in p.parts]:
     t = f.read_text(encoding="utf-8")

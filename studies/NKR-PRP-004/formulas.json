@@ -1,0 +1,116 @@
+{
+ "formulas": [
+  {
+   "id": "jump",
+   "parts": [
+    [
+     "xₙ",
+     "xn"
+    ],
+    [
+     " = ",
+     "="
+    ],
+    [
+     "π",
+     "pi"
+    ],
+    [
+     " + ",
+     "+"
+    ],
+    [
+     "λⁿ",
+     "ln"
+    ],
+    [
+     "·",
+     "·"
+    ],
+    [
+     "(",
+     "group"
+    ],
+    [
+     "x₀",
+     "x0"
+    ],
+    [
+     " − ",
+     "−"
+    ],
+    [
+     "π",
+     "pi"
+    ],
+    [
+     ")",
+     "group"
+    ]
+   ],
+   "reading": {
+    "en": "The chance after n steps is the balance point plus what is left of the initial distance.",
+    "pt": "A chance depois de n passos é o ponto de equilíbrio mais o que sobrou da distância inicial."
+   },
+   "numbers": {
+    "en": "With p = 0.3, q = 0.4 and x₀ = 0, the balance is 3/7 and λ = 0.3. After 2 steps: 3/7 + 0.09 · (0 − 3/7) = 0.39.",
+    "pt": "Com p = 0,3, q = 0,4 e x₀ = 0, o equilíbrio é 3/7 e λ = 0,3. Depois de 2 passos: 3/7 + 0,09 · (0 − 3/7) = 0,39."
+   },
+   "check": [
+    "F(3,7) + F(9,100) * (0 - F(3,7)) == F(39,100)",
+    "F(3,10) + F(3,10) * F(3,10) == F(39,100)",
+    "F(3,10) / (F(3,10) + F(4,10)) == F(3,7)"
+   ]
+  }
+ ],
+ "symbols": {
+  "xn": {
+   "en": {
+    "name": "Chance after n steps",
+    "basic": "The chance of being in state 1 after n steps. The small n is a label, not a power.",
+    "exact": "Probability of state 1 at time n, a number from 0 to 1."
+   },
+   "pt": {
+    "name": "Chance depois de n passos",
+    "basic": "A chance de estar no estado 1 depois de n passos. O n pequeno é uma etiqueta, não uma potência.",
+    "exact": "Probabilidade do estado 1 no instante n, um número de 0 a 1."
+   }
+  },
+  "pi": {
+   "en": {
+    "name": "Balance point",
+    "basic": "The chance that no longer changes. Here π is not 3.14. It is only a letter.",
+    "exact": "Stationary probability of state 1: π = p / (p + q), when p + q > 0."
+   },
+   "pt": {
+    "name": "Ponto de equilíbrio",
+    "basic": "A chance que não muda mais. Aqui π não é 3,14. É só uma letra.",
+    "exact": "Probabilidade estacionária do estado 1: π = p / (p + q), quando p + q > 0."
+   }
+  },
+  "ln": {
+   "en": {
+    "name": "What is left after n steps",
+    "basic": "Each step multiplies the distance by λ. The raised n says how many times. λ is the Greek letter lambda.",
+    "exact": "λ = 1 − p − q, the second eigenvalue of the chain. If |λ| < 1, λⁿ tends to 0."
+   },
+   "pt": {
+    "name": "O que sobra depois de n passos",
+    "basic": "Cada passo multiplica a distância por λ. O n elevado diz quantas vezes. λ é a letra grega lambda.",
+    "exact": "λ = 1 − p − q, o segundo autovalor da cadeia. Se |λ| < 1, λⁿ tende a 0."
+   }
+  },
+  "x0": {
+   "en": {
+    "name": "Initial chance",
+    "basic": "The chance of being in state 1 at the start, before any step.",
+    "exact": "Initial probability of state 1. x₀ − π is the initial distance to the balance point."
+   },
+   "pt": {
+    "name": "Chance inicial",
+    "basic": "A chance de estar no estado 1 no começo, antes de qualquer passo.",
+    "exact": "Probabilidade inicial do estado 1. x₀ − π é a distância inicial até o equilíbrio."
+   }
+  }
+ }
+}

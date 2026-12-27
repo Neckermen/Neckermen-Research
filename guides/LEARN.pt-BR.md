@@ -53,5 +53,8 @@ Este pequeno programa prevê sua próxima tecla a partir das três últimas. Dep
 
 Os estudos: [BSL5](../studies/NKR-EXP-007/README.pt-BR.md) e [por que nenhum compressor encurta tudo](../studies/NKR-PRP-008/README.pt-BR.md).
 
+## Ler uma fórmula
+Uma fórmula é uma frase escrita com sinais. Nos estudos, toque em “Entender esta fórmula” e depois em qualquer parte dela. Uma boa ordem: [U(f, c) = 0](../studies/NKR-HYP-001/README.pt-BR.md), [a = q·b + r](../studies/NKR-PRP-005/README.pt-BR.md) e [o custo de um palpite](../studies/NKR-PRP-009/README.pt-BR.md).
+
 ## Para usar em aula
 Cada experimento leva cerca de dez minutos. Peça um palpite antes de alguém mexer no controle, anote no quadro e compare. Os programas que conferem os números só precisam de Python e estão ao lado de cada estudo.

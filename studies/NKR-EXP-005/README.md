@@ -21,7 +21,25 @@ When data from several sources is interleaved, which earlier byte is worth compa
 ## Foundation
 For a distance d, replace each byte by its difference from the byte d positions earlier, modulo 256. The first d bytes stay as they are. Adding the differences back in order restores the original.
 
-Each simulated sensor moves by −1, 0 or +1 with equal chance at every reading. That carries log₂ 3 ≈ 1.585 bits per byte, so on average no lossless method can go below about 12,983 bytes for these 65,536-byte files, apart from tiny fixed costs.
+Each simulated sensor moves by −1, 0 or +1 with equal chance at every reading. That carries log₂ 3 ≈ 1.585 bits per byte, so on average no lossless method can go below about 12,984 bytes for these 65,536-byte files, apart from tiny fixed costs.
+
+<!-- formula: bits -->
+<details>
+<summary>Understand this formula: <code>log₂ 3 ≈ 1.585</code></summary>
+
+**In words.** Choosing among three equally likely options takes about 1.585 bits.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `log₂` Logarithm in base 2 | It asks: 2 raised to what gives this number? It measures information in bits. | For a uniform choice among N options, the entropy is log₂ N bits. |
+| `3` Three | The three possible moves of a sensor: −1, 0 and +1. | Number of equally likely outcomes at each reading. |
+| `≈` Approximately | Almost the same. The value was rounded. | Approximate equality. Here it only marks rounding. |
+| `1.585` Bits per reading | The least each reading can cost, on average. Without compression it costs 8. | Entropy per byte of the simulated source. No lossless method does better on average. |
+
+**With numbers.** 2 raised to 1.585 gives 3.00. For 65,536 readings, 65,536 × 1.585 / 8 is about 12,984 bytes.
+
+</details>
+<!-- /formula -->
 
 ## Evidence
 Median compressed size over ten files, with zlib-ng 1.3.1 at level 6:

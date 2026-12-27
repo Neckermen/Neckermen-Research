@@ -564,7 +564,7 @@ Measured. Original measurements of known techniques.
 <summary><strong>How to read a record</strong></summary>
 <br>
 
-Every record states how its result is supported. The code in the name repeats it: HYP for a hypothesis, PRP for a proposition, CEX for a counterexample, EXP for an experiment and NTE for a note.
+Every record states how its result is supported. The code in the name repeats it: HYP for a hypothesis, PRP for a proposition, CEX for a counterexample, EXP for an experiment and NTE for a note. Where there is a formula, open “Understand this formula” to see what each part means in that study.
 
 - **Proved.** The argument is complete and holds in every case it covers.
 - **Refuted.** A counterexample shows that a tempting claim is false.

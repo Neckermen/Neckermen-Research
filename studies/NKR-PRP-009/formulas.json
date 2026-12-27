@@ -1,0 +1,151 @@
+{
+ "formulas": [
+  {
+   "id": "cost",
+   "parts": [
+    [
+     "C",
+     "C"
+    ],
+    [
+     "(",
+     "call"
+    ],
+    [
+     "q",
+     "q"
+    ],
+    [
+     ")",
+     "call"
+    ],
+    [
+     " = ",
+     "="
+    ],
+    [
+     "−",
+     "neg"
+    ],
+    [
+     "p",
+     "p"
+    ],
+    [
+     " log₂ q",
+     "lq"
+    ],
+    [
+     " − ",
+     "neg"
+    ],
+    [
+     "(1 − p)",
+     "p1"
+    ],
+    [
+     " log₂(1 − q)",
+     "lq1"
+    ]
+   ],
+   "reading": {
+    "en": "The average cost of one event, when the real chance is p and you believe it is q.",
+    "pt": "O custo médio de um evento, quando a chance real é p e você acredita que é q."
+   },
+   "numbers": {
+    "en": "With p = 0.9 and q = 0.5, each event costs 0.9 · 1 + 0.1 · 1 = 1 bit. With q = 0.9, it costs 0.469.",
+    "pt": "Com p = 0,9 e q = 0,5, cada evento custa 0,9 · 1 + 0,1 · 1 = 1 bit. Com q = 0,9, custa 0,469."
+   },
+   "check": [
+    "abs(-0.9*log2(0.5) - 0.1*log2(0.5) - 1) < 1e-12",
+    "round(-0.9*log2(0.9) - 0.1*log2(0.1), 3) == 0.469"
+   ]
+  }
+ ],
+ "symbols": {
+  "C": {
+   "en": {
+    "name": "Average cost",
+    "basic": "How many bits each event takes, on average. C is for cost.",
+    "exact": "Cross-entropy between the real chance p and the believed chance q, in bits."
+   },
+   "pt": {
+    "name": "Custo médio",
+    "basic": "Quantos bits cada evento gasta, em média. C é de custo.",
+    "exact": "Entropia cruzada entre a chance real p e a chance acreditada q, em bits."
+   }
+  },
+  "q": {
+   "en": {
+    "name": "Chance you believe",
+    "basic": "Your guess about the chance of a 1. It may be wrong.",
+    "exact": "Model probability, with 0 < q < 1. The cost is lowest when q = p."
+   },
+   "pt": {
+    "name": "Chance em que você acredita",
+    "basic": "Seu palpite sobre a chance de sair 1. Pode estar errado.",
+    "exact": "Probabilidade do modelo, com 0 < q < 1. O custo é mínimo quando q = p."
+   }
+  },
+  "neg": {
+   "en": {
+    "name": "Minus sign",
+    "basic": "The logarithm of a chance is never positive. The minus sign turns the cost into a positive number.",
+    "exact": "For 0 < q < 1, log₂ q < 0, so −log₂ q > 0."
+   },
+   "pt": {
+    "name": "Sinal de menos",
+    "basic": "O logaritmo de uma chance nunca é positivo. O menos transforma o custo em um número positivo.",
+    "exact": "Para 0 < q < 1, log₂ q < 0, então −log₂ q > 0."
+   }
+  },
+  "p": {
+   "en": {
+    "name": "Real chance of a 1",
+    "basic": "How often a 1 really happens. Here p is a chance, not a speed.",
+    "exact": "Probability of the source. It is the weight of the cost of each 1."
+   },
+   "pt": {
+    "name": "Chance real de sair 1",
+    "basic": "Com que frequência sai 1 de verdade. Aqui p é uma chance, não uma velocidade.",
+    "exact": "Probabilidade da fonte. É o peso do custo de cada 1."
+   }
+  },
+  "lq": {
+   "en": {
+    "name": "What each 1 costs",
+    "basic": "With the minus sign, it is the cost in bits. The less you expected a 1, the more it costs.",
+    "exact": "−log₂ q is the ideal length of a symbol whose believed chance is q."
+   },
+   "pt": {
+    "name": "Quanto custa cada 1",
+    "basic": "Com o sinal de menos, é o custo em bits. Quanto menos você esperava o 1, mais caro ele sai.",
+    "exact": "−log₂ q é o comprimento ideal de um símbolo cuja chance acreditada é q."
+   }
+  },
+  "p1": {
+   "en": {
+    "name": "Real chance of a 0",
+    "basic": "The rest of the time, when a 0 comes out.",
+    "exact": "Complement of p. The two weights add up to 1."
+   },
+   "pt": {
+    "name": "Chance real de sair 0",
+    "basic": "O resto das vezes, quando sai 0.",
+    "exact": "Complemento de p. Os dois pesos somam 1."
+   }
+  },
+  "lq1": {
+   "en": {
+    "name": "What each 0 costs",
+    "basic": "The same idea for the 0, which you expected with chance 1 − q.",
+    "exact": "−log₂(1 − q) is the ideal length of the other symbol."
+   },
+   "pt": {
+    "name": "Quanto custa cada 0",
+    "basic": "A mesma ideia para o 0, que você esperava com chance 1 − q.",
+    "exact": "−log₂(1 − q) é o comprimento ideal do outro símbolo."
+   }
+  }
+ }
+}

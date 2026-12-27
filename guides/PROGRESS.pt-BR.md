@@ -20,6 +20,7 @@ Em uma [prova cega com 67 arquivos públicos](../studies/NKR-EXP-008/README.pt-B
 
 ## O que mudou no acervo
 - O acervo agora tem estudos de [física computacional](../studies/NKR-PRP-007/README.pt-BR.md) e de [teoria da informação](../studies/NKR-PRP-008/README.pt-BR.md).
+- As fórmulas agora se explicam, parte por parte. Comece por [esta](../studies/NKR-HYP-001/README.pt-BR.md).
 - A [página de ensino](LEARN.pt-BR.md) tem cinco experimentos interativos.
 - O [método](METHOD.pt-BR.md) está escrito, e todos os programas [rodaram de novo em outros ambientes](REPRODUCTIONS.pt-BR.md).
 - Testes, links e privacidade são conferidos automaticamente a cada mudança.

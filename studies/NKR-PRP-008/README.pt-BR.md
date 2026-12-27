@@ -22,6 +22,23 @@ Sem perdas quer dizer que a saída determina a entrada. Por isso, duas entradas 
 ## Demonstração
 **Em bytes inteiros.** Existem 256ⁿ arquivos de n bytes. As saídas com no máximo n − k bytes são 1 + 256 + … + 256ⁿ⁻ᵏ, menos do que (256/255) · 256ⁿ⁻ᵏ. Logo, menos de (256/255)/256ᵏ dos arquivos podem perder k bytes ou mais. ∎
 
+<!-- formula: share -->
+<details>
+<summary>Entender esta fórmula: <code>(256/255)/256ᵏ</code></summary>
+
+**Em palavras.** Menos do que esta parcela dos arquivos pode perder k bytes ou mais.
+
+| Parte | Básico | Técnico |
+|:--|:--|:--|
+| `(256/255)` Pequena sobra | Um número logo acima de 1. Ele conta também as saídas ainda mais curtas. | Limite da série geométrica 1 + 1/256 + 1/256² + … |
+| `/` Dividido por | Divida o número de antes pelo de depois. | Divisão. O divisor não pode ser zero. |
+| `256ᵏ` 256 elevado a k | Cada byte economizado divide por 256 o número de saídas possíveis. k é quantos bytes foram economizados. | Razão entre o número de arquivos de n bytes e o de n − k bytes. |
+
+**Com números.** Com k = 1: (256/255)/256 = 1/255, cerca de 0,392% dos arquivos.
+
+</details>
+<!-- /formula -->
+
 **Na média.** Distribua primeiro as saídas mais curtas, o melhor que qualquer código pode fazer. Para todos os arquivos de n bits, a saída média tem então n − 2 + (n + 2)/2ⁿ bits. Até o compressor perfeito economiza menos de dois bits por arquivo, em média. ∎
 
 ## Resultados

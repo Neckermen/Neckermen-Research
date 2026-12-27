@@ -21,6 +21,27 @@ Let U(f, c) be the usefulness of operation f in context c, for a stated measure,
 
 Suppose f was tested only on a subset S of all contexts C, and U(f, c) = 0 for every c in S. It does not follow that U(f, c) = 0 on the rest of C. Take C = {0, 1}, S = {0} and U(f, c) = c. This limits what can be inferred. It does not say that every operation is useful somewhere.
 
+<!-- formula: useful -->
+<details>
+<summary>Understand this formula: <code>U(f, c) = 0</code></summary>
+
+**In words.** In context c, operation f did not help more than the baseline.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `U` Usefulness | How much the operation helped, compared with a baseline agreed beforehand. U is for usefulness. | A function of two arguments. It has a value only after the measure, the baseline and the resource budget are fixed. |
+| `( )` Parentheses of a function | They do not multiply. Inside them is what the function receives. | Function application: F(x) is the value of F at the argument x. |
+| `f` Operation | The step being tested. It may be one part of a larger method. f is the usual letter for something that acts. | An element of the set of operations considered. On the dial they are called A and B. |
+| `,` Comma | It separates the things that go in. | It separates the arguments of a function. |
+| `c` Context | The situation in which the operation is used. c is for context. | An element of the set C. It includes the task, the input distribution, the objective and the constraints. |
+| `=` Equals | Both sides have the same value. | Equality: the two expressions denote the same value, under the conditions stated in the text. |
+| `0` Zero | The same as the baseline. It does not mean that the operation does nothing, nor that it is useless elsewhere. | Zero is the level of the baseline, and worse than that is negative. Being 0 for every c in S does not force 0 outside S. |
+
+**With numbers.** On the dial, blind guessing is right 1/4 of the time. A method that is also right 1/4 of the time has usefulness 1/4 − 1/4 = 0.
+
+</details>
+<!-- /formula -->
+
 ## Hypothesis
 - Parts of low-performing algorithms can improve solutions in specific contexts.
 - Combinations of discarded parts can beat conventional alternatives on an equal budget.

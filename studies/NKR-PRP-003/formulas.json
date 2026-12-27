@@ -1,0 +1,142 @@
+{
+ "formulas": [
+  {
+   "id": "order",
+   "parts": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "(",
+     "call"
+    ],
+    [
+     "f",
+     "f"
+    ],
+    [
+     "(",
+     "call"
+    ],
+    [
+     "D",
+     "D"
+    ],
+    [
+     "(",
+     "call"
+    ],
+    [
+     "x",
+     "x"
+    ],
+    [
+     ")",
+     "call"
+    ],
+    [
+     ")",
+     "call"
+    ],
+    [
+     ")",
+     "call"
+    ],
+    [
+     " = ",
+     "="
+    ],
+    [
+     "D",
+     "D"
+    ],
+    [
+     "(",
+     "call"
+    ],
+    [
+     "f",
+     "f"
+    ],
+    [
+     "(",
+     "call"
+    ],
+    [
+     "x",
+     "x"
+    ],
+    [
+     ")",
+     "call"
+    ],
+    [
+     ")",
+     "call"
+    ]
+   ],
+   "reading": {
+    "en": "Removing repeats before applying f makes no difference if they are removed again at the end.",
+    "pt": "Retirar repetidos antes de aplicar f não muda nada, se eles forem retirados de novo no fim."
+   },
+   "numbers": {
+    "en": "With x = (3, 3, −3, 5) and f the absolute value, both sides give (3, 5).",
+    "pt": "Com x = (3, 3, −3, 5) e f o valor absoluto, os dois lados dão (3, 5)."
+   },
+   "check": [
+    "(lambda D, m, x: D(m(D(x))) == D(m(x)) == [3, 5])(lambda s: list(dict.fromkeys(s)), lambda s: [abs(v) for v in s], [3, 3, -3, 5])"
+   ]
+  }
+ ],
+ "symbols": {
+  "D": {
+   "en": {
+    "name": "Remove repeats",
+    "basic": "It keeps only the first time each value appears. D is for distinct.",
+    "exact": "D(x) is the subsequence of first occurrences of x, in the same order."
+   },
+   "pt": {
+    "name": "Retirar repetidos",
+    "basic": "Guarda só a primeira vez que cada valor aparece. D é de distintos.",
+    "exact": "D(x) é a subsequência das primeiras ocorrências de x, na mesma ordem."
+   }
+  },
+  "f": {
+   "en": {
+    "name": "A change to each item",
+    "basic": "A rule applied to every item in the list, one by one.",
+    "exact": "Any function, applied item by item. It does not need to be one-to-one."
+   },
+   "pt": {
+    "name": "Uma mudança em cada item",
+    "basic": "Uma regra aplicada a cada item da lista, um por um.",
+    "exact": "Uma função qualquer, aplicada item a item. Não precisa ser injetiva."
+   }
+  },
+  "x": {
+   "en": {
+    "name": "The list",
+    "basic": "The original list. Here x is not a single number.",
+    "exact": "A finite sequence of values. The equality holds for all of them."
+   },
+   "pt": {
+    "name": "A lista",
+    "basic": "A lista original. Aqui x não é um número só.",
+    "exact": "Uma sequência finita de valores. A igualdade vale para todas."
+   }
+  },
+  "call": {
+   "en": {
+    "name": "One thing inside another",
+    "basic": "Read from the inside out: the innermost step happens first.",
+    "exact": "Composition of functions. D(f(x)) applies f first and D afterwards."
+   },
+   "pt": {
+    "name": "Uma coisa dentro da outra",
+    "basic": "Leia de dentro para fora: o passo mais interno acontece primeiro.",
+    "exact": "Composição de funções. D(f(x)) aplica f primeiro e D depois."
+   }
+  }
+ }
+}

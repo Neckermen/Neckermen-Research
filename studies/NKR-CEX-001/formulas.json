@@ -1,0 +1,97 @@
+{
+ "formulas": [
+  {
+   "id": "bound",
+   "parts": [
+    [
+     "1",
+     "one"
+    ],
+    [
+     " − ",
+     "−"
+    ],
+    [
+     {
+      "en": "0.05",
+      "pt": "0,05"
+     },
+     "risk"
+    ],
+    [
+     "^(1/",
+     "root"
+    ],
+    [
+     "n",
+     "n"
+    ],
+    [
+     ")",
+     "root"
+    ]
+   ],
+   "reading": {
+    "en": "The highest failure rate that still fits n tests with no failure, at 95% confidence.",
+    "pt": "A maior taxa de falha que ainda combina com n testes sem nenhuma falha, com 95% de confiança."
+   },
+   "numbers": {
+    "en": "With n = 100 tests: 1 − 0.05^(1/100) = 0.0295, that is, 2.95%.",
+    "pt": "Com n = 100 testes: 1 − 0,05^(1/100) = 0,0295, ou seja, 2,95%."
+   },
+   "check": [
+    "round(1 - 0.05 ** (1/100), 4) == 0.0295"
+   ]
+  }
+ ],
+ "symbols": {
+  "one": {
+   "en": {
+    "name": "The whole",
+    "basic": "It stands for 100%. Taking away the success rate leaves the failure rate.",
+    "exact": "If u is the failure rate, a case passes with probability 1 − u. The formula solves (1 − u)ⁿ = 0.05 for u."
+   },
+   "pt": {
+    "name": "O total",
+    "basic": "Representa 100%. Tirando a taxa de acerto, sobra a taxa de falha.",
+    "exact": "Se u é a taxa de falha, um caso passa com probabilidade 1 − u. A fórmula resolve (1 − u)ⁿ = 0,05 em u."
+   }
+  },
+  "risk": {
+   "en": {
+    "name": "Accepted risk",
+    "basic": "The 5% that is missing to reach 95% confidence.",
+    "exact": "The probability of n passes in a row when the failure rate is exactly at the bound."
+   },
+   "pt": {
+    "name": "Risco aceito",
+    "basic": "Os 5% que faltam para chegar a 95% de confiança.",
+    "exact": "Probabilidade de n acertos seguidos quando a taxa de falha está exatamente no limite."
+   }
+  },
+  "root": {
+   "en": {
+    "name": "Root of order n",
+    "basic": "It undoes a multiplication repeated once per test. The sign ^ means “raised to”.",
+    "exact": "Raising to 1/n is the inverse of raising to n. It relies on independent cases drawn from the same source."
+   },
+   "pt": {
+    "name": "Raiz de ordem n",
+    "basic": "Desfaz uma multiplicação repetida uma vez por teste. O sinal ^ quer dizer “elevado a”.",
+    "exact": "Elevar a 1/n é o inverso de elevar a n. Depende de casos independentes e sorteados da mesma fonte."
+   }
+  },
+  "n": {
+   "en": {
+    "name": "Number of tests",
+    "basic": "How many tests were done, all without failure. n is for number.",
+    "exact": "Number of cases drawn at random, with zero failures observed."
+   },
+   "pt": {
+    "name": "Número de testes",
+    "basic": "Quantos testes foram feitos, todos sem falha. n é de número.",
+    "exact": "Quantidade de casos sorteados, com zero falhas observadas."
+   }
+  }
+ }
+}

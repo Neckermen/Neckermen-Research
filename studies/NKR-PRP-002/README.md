@@ -26,6 +26,25 @@ Let S be a set of positive integers. Write ⟨S⟩ for all the sums of one or mo
 
 Everything in ⟨S⟩ is reachable, since sums are allowed. For the other direction it is enough to see that ⟨S⟩ is already closed under both operations. A sum of two sums of seeds is a sum of seeds. For a product, let a and b be in ⟨S⟩. Then a·b = b + b + … + b, with a terms, and that is again a sum of seeds. ∎
 
+<!-- formula: product -->
+<details>
+<summary>Understand this formula: <code>a·b = b + b + … + b</code></summary>
+
+**In words.** Multiplying a by b is the same as adding b, a times.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `a` How many times | A number that was already built. Here it says how many times to add. | A positive integer in ⟨S⟩. The argument fails for negatives and fractions. |
+| `·` Times | Multiply. The dot avoids confusion with the letter x. | Multiplication of numbers. |
+| `b` The number repeated | Another number that was already built. It is the one being added. | An element of ⟨S⟩, that is, already a sum of seeds. |
+| `=` Equals | Both sides have the same value. | Equality: the two expressions denote the same value, under the conditions stated in the text. |
+| `b + b + … + b` Repeated sum | The number b added a times. The dots stand for the ones in between. | A sum with a terms, each in ⟨S⟩. So the product also belongs to ⟨S⟩. |
+
+**With numbers.** With a = 3 and b = 5: 3 · 5 = 5 + 5 + 5 = 15.
+
+</details>
+<!-- /formula -->
+
 **Two consequences.** If g divides every seed, it divides everything reachable, so 7 is impossible from 2, 4 and 6. If the seeds have no common divisor, every number beyond some point is reachable. For two such seeds a and b, the last gap is a·b − a − b, a classical result.
 
 ## Results

@@ -1,0 +1,102 @@
+{
+ "formulas": [
+  {
+   "id": "useful",
+   "parts": [
+    [
+     "U",
+     "U"
+    ],
+    [
+     "(",
+     "call"
+    ],
+    [
+     "f",
+     "f"
+    ],
+    [
+     ", ",
+     ","
+    ],
+    [
+     "c",
+     "c"
+    ],
+    [
+     ")",
+     "call"
+    ],
+    [
+     " = ",
+     "="
+    ],
+    [
+     "0",
+     "0"
+    ]
+   ],
+   "reading": {
+    "en": "In context c, operation f did not help more than the baseline.",
+    "pt": "No contexto c, a operação f não ajudou mais do que a referência."
+   },
+   "numbers": {
+    "en": "On the dial, blind guessing is right 1/4 of the time. A method that is also right 1/4 of the time has usefulness 1/4 − 1/4 = 0.",
+    "pt": "No seletor, o palpite cego acerta 1/4 das vezes. Um método que também acerta 1/4 tem utilidade 1/4 − 1/4 = 0."
+   },
+   "check": [
+    "F(1,4) - F(1,4) == 0"
+   ]
+  }
+ ],
+ "symbols": {
+  "U": {
+   "en": {
+    "name": "Usefulness",
+    "basic": "How much the operation helped, compared with a baseline agreed beforehand. U is for usefulness.",
+    "exact": "A function of two arguments. It has a value only after the measure, the baseline and the resource budget are fixed."
+   },
+   "pt": {
+    "name": "Utilidade",
+    "basic": "Quanto a operação ajudou, comparada com uma referência combinada antes. U é de utilidade.",
+    "exact": "Função de dois argumentos. Só tem valor depois de fixados a medida, a referência e o orçamento de recursos."
+   }
+  },
+  "f": {
+   "en": {
+    "name": "Operation",
+    "basic": "The step being tested. It may be one part of a larger method. f is the usual letter for something that acts.",
+    "exact": "An element of the set of operations considered. On the dial they are called A and B."
+   },
+   "pt": {
+    "name": "Operação",
+    "basic": "O passo que está sendo testado. Pode ser parte de um método maior. f é a letra usual para algo que age.",
+    "exact": "Elemento do conjunto de operações consideradas. No seletor elas se chamam A e B."
+   }
+  },
+  "c": {
+   "en": {
+    "name": "Context",
+    "basic": "The situation in which the operation is used. c is for context.",
+    "exact": "An element of the set C. It includes the task, the input distribution, the objective and the constraints."
+   },
+   "pt": {
+    "name": "Contexto",
+    "basic": "A situação em que a operação é usada. c é de contexto.",
+    "exact": "Elemento do conjunto C. Inclui a tarefa, a distribuição das entradas, o objetivo e as restrições."
+   }
+  },
+  "0": {
+   "en": {
+    "name": "Zero",
+    "basic": "The same as the baseline. It does not mean that the operation does nothing, nor that it is useless elsewhere.",
+    "exact": "Zero is the level of the baseline, and worse than that is negative. Being 0 for every c in S does not force 0 outside S."
+   },
+   "pt": {
+    "name": "Zero",
+    "basic": "Igual à referência. Não quer dizer que a operação não faz nada, nem que seja inútil em outro lugar.",
+    "exact": "Zero é o nível da referência, e pior que ela é negativo. Valer 0 para todo c em S não obriga a valer 0 fora de S."
+   }
+  }
+ }
+}

@@ -1,5 +1,11 @@
 [Início](README.pt-BR.md) · [English](CHANGELOG.md)
 
+## 27 de dezembro de 2026 · Notação interativa
+
+- Dezessete fórmulas em quinze estudos podem ser exploradas parte por parte, em palavras ou com rigor. Veja [U(f, c) = 0](studies/NKR-HYP-001/README.pt-BR.md#fundamentação) e [o salto de mil passos](studies/NKR-PRP-004/README.pt-BR.md#demonstração).
+- Cada estudo explica as próprias letras, porque a mesma letra tem sentidos diferentes em estudos diferentes. A conta de cada exemplo é conferida por um programa.
+- Correção no NKR-EXP-005: o piso é de cerca de 12.984 bytes. O texto dizia 12.983.
+
 ## 27 de dezembro de 2026 · BSL5, prova cega pública e áreas novas
 
 - **O BSL5 entra no acervo**, com código, [relatório](compression/BSL5_RESEARCH.pt-BR.md) e [estudo](studies/NKR-EXP-007/README.pt-BR.md). O BSL4, que não tinha sido publicado, vem junto como parte do leitor. Os formatos antigos não mudaram.

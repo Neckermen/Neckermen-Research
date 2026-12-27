@@ -5,7 +5,7 @@ A new study needs only its folder in studies/. Nothing here has to change unless
 """
 import base64, hashlib, html, json, pathlib, re
 import markdown
-import charts
+import charts, formulas
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 STUDIES, DOCS, ASSETS = ROOT / "studies", ROOT / "docs", ROOT / "assets"
@@ -56,14 +56,14 @@ MONTHS = {"en": "January February March April May June July August September Oct
 T = {
     "en": dict(lang="en", visit="Open the interactive site", menu="Main menu", near="Other studies", other="Português", tag="Independent research in mathematics and computing", lead="Each record says what was proved, what was measured, and where it stops holding.",
         browse="Browse the archive", search="Search the archive", all="All", record="record", records="records", read="Read the full study", none="No record matches. Clear the search or choose another kind of evidence.",
-        clear="Clear filters", how="How to read a record", hownote="Every record states how its result is supported. The code in the name repeats it: HYP for a hypothesis, PRP for a proposition, CEX for a counterexample, EXP for an experiment and NTE for a note.",
+        clear="Clear filters", how="How to read a record", hownote="Every record states how its result is supported. The code in the name repeats it: HYP for a hypothesis, PRP for a proposition, CEX for a counterexample, EXP for an experiment and NTE for a note. Where there is a formula, open “Understand this formula” to see what each part means in that study.",
         novel="A separate line says what is new. Most of what is here is known mathematics, explained and checked again. When we looked for an earlier source and did not find one, the record says so and still claims no priority.",
         join="Take part", joinnote="A failed replication is as useful as a successful one.", disc="Ask or discuss", issue="Report an error", contrib="Propose a study", rep="Repeat a compression test", home="Archive", theme="Theme", skip="Skip to content",
         onpage="On this page", contents="In this study", recorded="Recorded on", src="Source on GitHub", check="Run the check", checknote="This program recomputes the numbers quoted here.", saved="saved results", prev="Previous", next="Next", cite="How to cite", foot="Maintained by Neckermen.",
         field_cap="Combine the magenta numbers by adding and multiplying, as often as you like. Blue squares can be reached. Empty ones never can.", field_hint="Press any square to add or remove a starting number.", why="Why multiplying does not help", status="Evidence"),
     "pt": dict(lang="pt-BR", visit="Abrir o site interativo", menu="Menu principal", near="Outros estudos", other="English", tag="Pesquisa independente em matemática e computação", lead="Cada registro diz o que foi provado, o que foi medido e onde o resultado deixa de valer.",
         browse="Explore o acervo", search="Buscar no acervo", all="Todos", record="registro", records="registros", read="Ler o estudo completo", none="Nenhum registro corresponde. Limpe a busca ou escolha outro tipo de evidência.",
-        clear="Limpar filtros", how="Como ler um registro", hownote="Todo registro informa como seu resultado se sustenta. O código no nome repete a informação: HYP para hipótese, PRP para proposição, CEX para contraexemplo, EXP para experimento e NTE para nota.",
+        clear="Limpar filtros", how="Como ler um registro", hownote="Todo registro informa como seu resultado se sustenta. O código no nome repete a informação: HYP para hipótese, PRP para proposição, CEX para contraexemplo, EXP para experimento e NTE para nota. Onde houver uma fórmula, abra “Entender esta fórmula” para ver o que cada parte significa naquele estudo.",
         novel="Uma linha separada diz o que há de novo. A maior parte do que está aqui é matemática conhecida, explicada e conferida de novo. Quando procuramos uma fonte anterior e não achamos, o registro diz isso e ainda assim não reivindica prioridade.",
         join="Participe", joinnote="Uma reprodução que falha é tão útil quanto uma que dá certo.", disc="Perguntar ou discutir", issue="Apontar um erro", contrib="Propor um estudo", rep="Repetir um teste de compressão", home="Acervo", theme="Tema", skip="Ir para o conteúdo",
         onpage="Nesta página", contents="Neste estudo", recorded="Registrado em", src="Fonte no GitHub", check="Rodar a verificação", checknote="Este programa recalcula os números citados aqui.", saved="resultados salvos", prev="Anterior", next="Próximo", cite="Como citar", foot="Mantido por Neckermen.",
@@ -104,9 +104,10 @@ def load():
     out = []
     for d in STUDIES.glob("NKR-*"):
         s = json.loads((d / "study.json").read_text(encoding="utf-8"))
-        s["dir"] = d
+        s["dir"], s["formulas"] = d, formulas.load(d)
         for l in LANGS:
             body = re.sub(r"<!-- (head|foot) -->.*?<!-- /\1 -->\s*", "", (d / FILE[l]).read_text(encoding="utf-8"), flags=re.S).strip()
+            body = formulas.MARK.sub(lambda m: f"<!-- formula: {m.group(1)} -->", body)
             s.setdefault("body", {})[l] = body
             s.setdefault("sections", {})[l] = re.findall(r"^## (.+?)\n(.*?)(?=^## |\Z)", body, re.S | re.M)
         out.append(s)
@@ -142,7 +143,7 @@ def study_readmes(studies, figs):
             foot = ""
             if (s["dir"] / "verify.py").exists():
                 foot = f"\n\n<!-- foot -->\n## {t['check']}\n\n{t['checknote']} [verify.py](verify.py), [{t['saved']}](results.json).\n\n```bash\npython studies/{s['id']}/verify.py\n```\n<!-- /foot -->"
-            write(s["dir"] / FILE[l], "\n".join(head) + "<!-- /head -->\n\n" + s["body"][l] + foot)
+            write(s["dir"] / FILE[l], "\n".join(head) + "<!-- /head -->\n\n" + formulas.MARK.sub(lambda m: formulas.for_github(s["formulas"][m.group(1)], l), s["body"][l]) + foot)
 
 
 def home_readmes(studies):
@@ -190,7 +191,7 @@ LOGO = '<svg class="logo" viewBox="0 0 31 31" aria-hidden="true">' + "".join(
     f'<rect x="{k%3*11+.75}" y="{k//3*11+.75}" width="7.5" height="7.5" class="{"s" if k+1 in (3,5) else "r" if charts.reach({3,5},9)[k+1] else "g"}"/>' for k in range(9)) + "</svg>"
 
 
-def to_html(md, l, ident=""):
+def to_html(md, l, ident="", forms=None):
     def link(m):
         text, url = m.group(1), m.group(2)
         k = re.match(r"\.\./(NKR-[A-Z]+-\d+)/README", url)
@@ -206,6 +207,7 @@ def to_html(md, l, ident=""):
         return m.group(0)
     h = markdown.markdown(re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, md), extensions=["tables", "sane_lists"])
     h = re.sub(r' style="text-align: (\w+);"', r' class="\1"', h)
+    h = formulas.MARK.sub(lambda m: formulas.for_site(forms[m.group(1)], l) if forms else "", h)
     return h.replace("<table>", '<div class="table"><table>').replace("</table>", "</table></div>")
 
 
@@ -333,7 +335,7 @@ def site(studies, figs):
                     show = f'<div class="play" data-widget="{w}"></div>'
                 if key in figs[l]:
                     show += f'<figure class="chart">{charts.paint(figs[l][key], "site")}</figure>'
-            secs = "".join(f'<details class="sec" id="{slug(h)}" open><summary><h2>{esc(h)}</h2></summary><div class="prose">{to_html(b, l, s["id"])}</div></details>' + (show if n == 0 else "") for n, (h, b) in enumerate(s["sections"][l]))
+            secs = "".join(f'<details class="sec" id="{slug(h)}" open><summary><h2>{esc(h)}</h2></summary><div class="prose">{to_html(b, l, s["id"], s["formulas"])}</div></details>' + (show if n == 0 else "") for n, (h, b) in enumerate(s["sections"][l]))
             if (s["dir"] / "verify.py").exists():
                 base = f"{REPO}/blob/main/studies/{s['id']}"
                 secs += f'<details class="sec" id="check" open><summary><h2>{t["check"]}</h2></summary><div class="prose"><p>{t["checknote"]} <a href="{base}/verify.py">verify.py</a>, <a href="{base}/results.json">{t["saved"]}</a>.</p><pre><code>python studies/{s["id"]}/verify.py</code></pre></div></details>'

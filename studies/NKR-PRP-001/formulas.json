@@ -1,0 +1,159 @@
+{
+ "formulas": [
+  {
+   "id": "interaction",
+   "parts": [
+    [
+     "v",
+     "v"
+    ],
+    [
+     "(",
+     "call"
+    ],
+    [
+     "AB",
+     "AB"
+    ],
+    [
+     ")",
+     "call"
+    ],
+    [
+     " − ",
+     "−"
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "(",
+     "call"
+    ],
+    [
+     "A",
+     "A"
+    ],
+    [
+     ")",
+     "call"
+    ],
+    [
+     " − ",
+     "−"
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "(",
+     "call"
+    ],
+    [
+     "B",
+     "B"
+    ],
+    [
+     ")",
+     "call"
+    ],
+    [
+     " + ",
+     "+"
+    ],
+    [
+     "v",
+     "v"
+    ],
+    [
+     "(",
+     "call"
+    ],
+    [
+     "∅",
+     "e"
+    ],
+    [
+     ")",
+     "call"
+    ]
+   ],
+   "reading": {
+    "en": "What A and B achieve together, minus what each achieves alone, corrected for what exists with neither.",
+    "pt": "O que A e B conseguem juntos, menos o que cada um consegue sozinho, com um ajuste pelo que existe sem nenhum."
+   },
+   "numbers": {
+    "en": "If both are needed: 1 − 0 − 0 + 0 = 1. If either one is enough: 1 − 1 − 1 + 0 = −1.",
+    "pt": "Se os dois são necessários: 1 − 0 − 0 + 0 = 1. Se qualquer um basta: 1 − 1 − 1 + 0 = −1."
+   },
+   "check": [
+    "1 - 0 - 0 + 0 == 1",
+    "1 - 1 - 1 + 0 == -1"
+   ]
+  }
+ ],
+ "symbols": {
+  "v": {
+   "en": {
+    "name": "Value of a set",
+    "basic": "It is 1 if those components can reach the goal and 0 if they cannot. v is for value.",
+    "exact": "Function defined on subsets of components, as in cooperative game theory."
+   },
+   "pt": {
+    "name": "Valor de um conjunto",
+    "basic": "Vale 1 se aqueles componentes alcançam a meta e 0 se não alcançam. v é de valor.",
+    "exact": "Função definida nos subconjuntos de componentes, como na teoria dos jogos cooperativos."
+   }
+  },
+  "AB": {
+   "en": {
+    "name": "A and B together",
+    "basic": "Both components available. It is not a multiplication.",
+    "exact": "Short form of the set {A, B}."
+   },
+   "pt": {
+    "name": "A e B juntos",
+    "basic": "Os dois componentes disponíveis. Não é uma multiplicação.",
+    "exact": "Forma curta do conjunto {A, B}."
+   }
+  },
+  "A": {
+   "en": {
+    "name": "Only A",
+    "basic": "Only component A available.",
+    "exact": "Short form of the set {A}."
+   },
+   "pt": {
+    "name": "Só A",
+    "basic": "Só o componente A disponível.",
+    "exact": "Forma curta do conjunto {A}."
+   }
+  },
+  "B": {
+   "en": {
+    "name": "Only B",
+    "basic": "Only component B available.",
+    "exact": "Short form of the set {B}."
+   },
+   "pt": {
+    "name": "Só B",
+    "basic": "Só o componente B disponível.",
+    "exact": "Forma curta do conjunto {B}."
+   }
+  },
+  "e": {
+   "en": {
+    "name": "Nothing",
+    "basic": "No component available. The sign ∅ means “empty”.",
+    "exact": "Empty set. This term corrects the value that exists without any component."
+   },
+   "pt": {
+    "name": "Nada",
+    "basic": "Nenhum componente disponível. O sinal ∅ quer dizer “vazio”.",
+    "exact": "Conjunto vazio. Este termo corrige o valor que já existe sem nenhum componente."
+   }
+  }
+ }
+}

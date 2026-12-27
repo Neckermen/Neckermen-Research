@@ -22,6 +22,25 @@ For a list x, let D(x) keep only the first occurrence of each value, in order. L
 ## Proof
 **1. One extra clean-up makes the order irrelevant.** D(f(D(x))) = D(f(x)) for every list and every function. Removing from x a later copy of a value v removes from f(x) a later copy of f(v). Removing a later copy never changes which first occurrences exist, nor their order. ∎
 
+<!-- formula: order -->
+<details>
+<summary>Understand this formula: <code>D(f(D(x))) = D(f(x))</code></summary>
+
+**In words.** Removing repeats before applying f makes no difference if they are removed again at the end.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `D` Remove repeats | It keeps only the first time each value appears. D is for distinct. | D(x) is the subsequence of first occurrences of x, in the same order. |
+| `( )` One thing inside another | Read from the inside out: the innermost step happens first. | Composition of functions. D(f(x)) applies f first and D afterwards. |
+| `f` A change to each item | A rule applied to every item in the list, one by one. | Any function, applied item by item. It does not need to be one-to-one. |
+| `x` The list | The original list. Here x is not a single number. | A finite sequence of values. The equality holds for all of them. |
+| `=` Equals | Both sides have the same value. | Equality: the two expressions denote the same value, under the conditions stated in the text. |
+
+**With numbers.** With x = (3, 3, −3, 5) and f the absolute value, both sides give (3, 5).
+
+</details>
+<!-- /formula -->
+
 **2. When the second item differs.** Let d₁ and d₂ be the first two distinct values of x. Compare the second item of f(D(x)) with the second item of D(f(x)). They differ if and only if f(d₁) = f(d₂).
 
 The second item of f(D(x)) is f(d₂). If f(d₁) ≠ f(d₂), then f(d₂) is also the second distinct value to appear in f(x), so the two agree. If f(d₁) = f(d₂), then in D(f(x)) the second item is some value different from f(d₁), or does not exist, so they differ. ∎

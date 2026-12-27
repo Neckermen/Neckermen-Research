@@ -204,5 +204,38 @@
     reset(); draw();
   };
 
+  // Interactive notation: one explanation at a time, at the level the reader chose
+  var levelNow = "basic";
+  try { if (localStorage.getItem("level") === "exact") levelNow = "exact"; } catch (e) { /* private mode */ }
+  var boxes = $$(".fx");
+  var setLevel = function (v, keep) {
+    boxes.forEach(function (b) { b.dataset.level = v; $$("[data-level]", b).forEach(function (x) { x.setAttribute("aria-pressed", String(x.dataset.level === v)); }); });
+    if (keep) try { localStorage.setItem("level", v); } catch (e) { /* private mode */ }
+  };
+  boxes.forEach(function (box) {
+    var names = {}, items = $$(".fx-parts > div", box);
+    items.forEach(function (d) { names[d.dataset.k] = $("dt", d).textContent.slice($(".sym", d).textContent.length).trim(); });
+    var parts = $$(".fx-line [data-k]", box).map(function (s) {
+      var b = document.createElement("button");
+      b.type = "button"; b.dataset.k = s.dataset.k; while (s.firstChild) b.appendChild(s.firstChild);
+      b.setAttribute("aria-label", b.textContent + ", " + names[s.dataset.k]);
+      s.parentNode.replaceChild(b, s); return b;
+    });
+    var pick = function (k) {
+      parts.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.k === k)); });
+      items.forEach(function (d) { d.hidden = d.dataset.k !== k; });
+    };
+    $(".fx-line", box).addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) pick(b.dataset.k); });
+    $(".fx-line", box).addEventListener("keydown", function (e) {
+      var to = parts.indexOf(e.target) + (e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0);
+      if (e.key.indexOf("Arrow") !== 0 || !parts[to] || parts[to] === e.target) return;
+      parts[to].focus(); pick(parts[to].dataset.k); e.preventDefault();
+    });
+    $(".fx-levels", box).hidden = false;
+    $(".fx-levels", box).addEventListener("click", function (e) { if (e.target.dataset.level) setLevel(e.target.dataset.level, true); });
+    box.classList.add("live"); pick(parts[0].dataset.k);
+  });
+  setLevel(levelNow);
+
   $$("[data-widget]").forEach(function (b) { W[b.dataset.widget](b); });
 })();

@@ -31,6 +31,25 @@ When every observed case fits, how much has been established?
 ## Results
 What a clean record does give is a bound. If n cases are drawn at random from the same source as future cases, and none fails, then with 95% confidence the failure rate is at most 1 − 0.05^(1/n).
 
+<!-- formula: bound -->
+<details>
+<summary>Understand this formula: <code>1 − 0.05^(1/n)</code></summary>
+
+**In words.** The highest failure rate that still fits n tests with no failure, at 95% confidence.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `1` The whole | It stands for 100%. Taking away the success rate leaves the failure rate. | If u is the failure rate, a case passes with probability 1 − u. The formula solves (1 − u)ⁿ = 0.05 for u. |
+| `−` Minus | Take away what comes next. | Subtraction, or the opposite of a number when nothing comes before it. |
+| `0.05` Accepted risk | The 5% that is missing to reach 95% confidence. | The probability of n passes in a row when the failure rate is exactly at the bound. |
+| `^(1/ )` Root of order n | It undoes a multiplication repeated once per test. The sign ^ means “raised to”. | Raising to 1/n is the inverse of raising to n. It relies on independent cases drawn from the same source. |
+| `n` Number of tests | How many tests were done, all without failure. n is for number. | Number of cases drawn at random, with zero failures observed. |
+
+**With numbers.** With n = 100 tests: 1 − 0.05^(1/100) = 0.0295, that is, 2.95%.
+
+</details>
+<!-- /formula -->
+
 | Random tests, no failures | Failure rate is at most |
 |--:|--:|
 | 12 | 22.1% |

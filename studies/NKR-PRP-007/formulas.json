@@ -1,0 +1,188 @@
+{
+ "formulas": [
+  {
+   "id": "euler",
+   "parts": [
+    [
+     "(q + hp)²",
+     "nq"
+    ],
+    [
+     " + ",
+     "+"
+    ],
+    [
+     "(p − hq)²",
+     "np"
+    ],
+    [
+     " = ",
+     "="
+    ],
+    [
+     "(1 + h²)",
+     "g"
+    ],
+    [
+     "(q² + p²)",
+     "E"
+    ]
+   ],
+   "reading": {
+    "en": "After one step, the energy is the old one multiplied by a number greater than 1.",
+    "pt": "Depois de um passo, a energia é a antiga multiplicada por um número maior que 1."
+   },
+   "numbers": {
+    "en": "With q = 1, p = 0 and h = 0.1: 1² + 0.1² = 1.01, which is 1.01 times the initial energy, 1.",
+    "pt": "Com q = 1, p = 0 e h = 0,1: 1² + 0,1² = 1,01, que é 1,01 vez a energia inicial, 1."
+   },
+   "check": [
+    "(1 + F(1,10)*0)**2 + (0 - F(1,10)*1)**2 == F(101,100) == (1 + F(1,10)**2) * (1 + 0)"
+   ]
+  },
+  {
+   "id": "invariant",
+   "parts": [
+    [
+     "I",
+     "I"
+    ],
+    [
+     " = ",
+     "="
+    ],
+    [
+     "q²",
+     "q2"
+    ],
+    [
+     " + ",
+     "+"
+    ],
+    [
+     "p²",
+     "p2"
+    ],
+    [
+     " − ",
+     "−"
+    ],
+    [
+     "hqp",
+     "x"
+    ]
+   ],
+   "reading": {
+    "en": "The energy, with a small correction, keeps the same value forever.",
+    "pt": "A energia, com uma pequena correção, mantém o mesmo valor para sempre."
+   },
+   "numbers": {
+    "en": "With h = 0.1, from q = 1 and p = 0, one step gives p = −0.1 and q = 0.99. Then 0.9801 + 0.01 + 0.0099 = 1, as at the start.",
+    "pt": "Com h = 0,1, partindo de q = 1 e p = 0, um passo dá p = −0,1 e q = 0,99. Então 0,9801 + 0,01 + 0,0099 = 1, como no início."
+   },
+   "check": [
+    "F(99,100)**2 + F(1,10)**2 - F(1,10)*F(99,100)*F(-1,10) == 1",
+    "0 - F(1,10)*1 == F(-1,10) and 1 + F(1,10)*F(-1,10) == F(99,100)",
+    "F(9801,10000) + F(1,100) + F(99,10000) == 1"
+   ]
+  }
+ ],
+ "symbols": {
+  "nq": {
+   "en": {
+    "name": "New position, squared",
+    "basic": "The position q plus the walk made in one step: time h times speed p.",
+    "exact": "Square of q⁺ = q + hp, Euler's step for the position."
+   },
+   "pt": {
+    "name": "Nova posição, ao quadrado",
+    "basic": "A posição q mais o quanto se andou em um passo: tempo h vezes velocidade p.",
+    "exact": "Quadrado de q⁺ = q + hp, o passo de Euler para a posição."
+   }
+  },
+  "np": {
+   "en": {
+    "name": "New speed, squared",
+    "basic": "The speed p minus what the spring pulled back in one step.",
+    "exact": "Square of p⁺ = p − hq, Euler's step for the speed."
+   },
+   "pt": {
+    "name": "Nova velocidade, ao quadrado",
+    "basic": "A velocidade p menos o que a mola puxou de volta em um passo.",
+    "exact": "Quadrado de p⁺ = p − hq, o passo de Euler para a velocidade."
+   }
+  },
+  "g": {
+   "en": {
+    "name": "Growth factor",
+    "basic": "One plus a positive number. It is always greater than 1, however small the step h.",
+    "exact": "After n steps it becomes (1 + h²)ⁿ, which has no upper limit for h ≠ 0."
+   },
+   "pt": {
+    "name": "Fator de crescimento",
+    "basic": "Um mais um número positivo. É sempre maior que 1, por menor que seja o passo h.",
+    "exact": "Depois de n passos vira (1 + h²)ⁿ, que não tem limite superior para h ≠ 0."
+   }
+  },
+  "E": {
+   "en": {
+    "name": "Energy",
+    "basic": "Position squared plus speed squared. In a real spring without friction, it never changes.",
+    "exact": "Twice the energy, in units where mass and stiffness equal 1."
+   },
+   "pt": {
+    "name": "Energia",
+    "basic": "Posição ao quadrado mais velocidade ao quadrado. Numa mola real sem atrito, não muda nunca.",
+    "exact": "O dobro da energia, em unidades em que massa e rigidez valem 1."
+   }
+  },
+  "I": {
+   "en": {
+    "name": "What is conserved",
+    "basic": "A quantity that the corrected recipe does not let change. I is for invariant.",
+    "exact": "Exact invariant of the symplectic Euler method for the ideal spring."
+   },
+   "pt": {
+    "name": "O que se conserva",
+    "basic": "Uma quantidade que a receita corrigida não deixa mudar. I é de invariante.",
+    "exact": "Invariante exato do método de Euler simplético para a mola ideal."
+   }
+  },
+  "q2": {
+   "en": {
+    "name": "Position squared",
+    "basic": "The part of the energy stored in the stretched spring. q is the usual letter for position.",
+    "exact": "Twice the potential energy, with stiffness 1."
+   },
+   "pt": {
+    "name": "Posição ao quadrado",
+    "basic": "A parte da energia guardada na mola esticada. q é a letra usual para posição.",
+    "exact": "O dobro da energia potencial, com rigidez 1."
+   }
+  },
+  "p2": {
+   "en": {
+    "name": "Speed squared",
+    "basic": "The part of the energy that is in the motion. Here p is not a chance. It is the speed.",
+    "exact": "Twice the kinetic energy. With mass 1, momentum and speed have the same value."
+   },
+   "pt": {
+    "name": "Velocidade ao quadrado",
+    "basic": "A parte da energia que está no movimento. Aqui p não é chance. É a velocidade.",
+    "exact": "O dobro da energia cinética. Com massa 1, momento e velocidade têm o mesmo valor."
+   }
+  },
+  "x": {
+   "en": {
+    "name": "The correction",
+    "basic": "Step size times position times speed. It is small when the step is small.",
+    "exact": "Cross term. For h < 2 it keeps the energy between I/(1 + h/2) and I/(1 − h/2)."
+   },
+   "pt": {
+    "name": "A correção",
+    "basic": "Tamanho do passo vezes posição vezes velocidade. É pequena quando o passo é pequeno.",
+    "exact": "Termo cruzado. Para h < 2, mantém a energia entre I/(1 + h/2) e I/(1 − h/2)."
+   }
+  }
+ }
+}

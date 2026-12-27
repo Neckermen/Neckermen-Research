@@ -1,0 +1,74 @@
+{
+ "formulas": [
+  {
+   "id": "score",
+   "parts": [
+    [
+     "72",
+     "72"
+    ],
+    [
+     " − ",
+     "−"
+    ],
+    [
+     "8",
+     "8"
+    ],
+    [
+     "c",
+     "c"
+    ]
+   ],
+   "reading": {
+    "en": "The bold strategy earns 72 points and loses c points for each of its 8 mistakes.",
+    "pt": "A estratégia ousada ganha 72 pontos e perde c pontos em cada um dos 8 erros."
+   },
+   "numbers": {
+    "en": "With c = 7.75: 72 − 8 × 7.75 = 72 − 62 = 10, the same score as the cautious one.",
+    "pt": "Com c = 7,75: 72 − 8 × 7,75 = 72 − 62 = 10, a mesma nota da cautelosa."
+   },
+   "check": [
+    "72 - 8 * 7.75 == 10"
+   ]
+  }
+ ],
+ "symbols": {
+  "72": {
+   "en": {
+    "name": "Right answers",
+    "basic": "The 72 questions it got right, worth 1 point each.",
+    "exact": "Gain with a reward of 1 per right answer and 0 per blank."
+   },
+   "pt": {
+    "name": "Acertos",
+    "basic": "As 72 perguntas que ela acertou, valendo 1 ponto cada.",
+    "exact": "Ganho com prêmio de 1 por acerto e 0 por questão em branco."
+   }
+  },
+  "8": {
+   "en": {
+    "name": "Mistakes",
+    "basic": "The 8 questions it got wrong. Next to c, it means 8 times c.",
+    "exact": "Number of wrong answers among the 80 attempted."
+   },
+   "pt": {
+    "name": "Erros",
+    "basic": "As 8 perguntas que ela errou. Colado ao c, quer dizer 8 vezes c.",
+    "exact": "Número de respostas erradas entre as 80 tentadas."
+   }
+  },
+  "c": {
+   "en": {
+    "name": "Cost of a mistake",
+    "basic": "How many points each mistake takes away. c is for cost.",
+    "exact": "Penalty per wrong answer. The two strategies tie at c = 7.75."
+   },
+   "pt": {
+    "name": "Custo de um erro",
+    "basic": "Quantos pontos cada erro tira. c é de custo.",
+    "exact": "Penalidade por resposta errada. As duas estratégias empatam em c = 7,75."
+   }
+  }
+ }
+}

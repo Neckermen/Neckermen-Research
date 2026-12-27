@@ -21,6 +21,27 @@ Seja U(f, c) a utilidade da operação f no contexto c, para uma medida, uma ref
 
 Suponha que f foi testada só em um subconjunto S de todos os contextos C, com U(f, c) = 0 para todo c em S. Daí não se conclui que U(f, c) = 0 no resto de C. Tome C = {0, 1}, S = {0} e U(f, c) = c. Isso limita o que se pode inferir. Não diz que toda operação é útil em algum lugar.
 
+<!-- formula: useful -->
+<details>
+<summary>Entender esta fórmula: <code>U(f, c) = 0</code></summary>
+
+**Em palavras.** No contexto c, a operação f não ajudou mais do que a referência.
+
+| Parte | Básico | Técnico |
+|:--|:--|:--|
+| `U` Utilidade | Quanto a operação ajudou, comparada com uma referência combinada antes. U é de utilidade. | Função de dois argumentos. Só tem valor depois de fixados a medida, a referência e o orçamento de recursos. |
+| `( )` Parênteses de função | Aqui eles não multiplicam. Dentro deles está o que a função recebe. | Aplicação de função: F(x) é o valor de F no argumento x. |
+| `f` Operação | O passo que está sendo testado. Pode ser parte de um método maior. f é a letra usual para algo que age. | Elemento do conjunto de operações consideradas. No seletor elas se chamam A e B. |
+| `,` Vírgula | Separa as coisas que entram. | Separa os argumentos de uma função. |
+| `c` Contexto | A situação em que a operação é usada. c é de contexto. | Elemento do conjunto C. Inclui a tarefa, a distribuição das entradas, o objetivo e as restrições. |
+| `=` Igual | Os dois lados têm o mesmo valor. | Igualdade: as duas expressões denotam o mesmo valor, nas condições ditas no texto. |
+| `0` Zero | Igual à referência. Não quer dizer que a operação não faz nada, nem que seja inútil em outro lugar. | Zero é o nível da referência, e pior que ela é negativo. Valer 0 para todo c em S não obriga a valer 0 fora de S. |
+
+**Com números.** No seletor, o palpite cego acerta 1/4 das vezes. Um método que também acerta 1/4 tem utilidade 1/4 − 1/4 = 0.
+
+</details>
+<!-- /formula -->
+
 ## Hipótese
 - Partes de algoritmos de baixo desempenho podem melhorar soluções em contextos específicos.
 - Combinações de partes descartadas podem superar alternativas convencionais com o mesmo orçamento.

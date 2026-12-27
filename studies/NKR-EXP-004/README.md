@@ -21,6 +21,24 @@ BSL3 decides how to compress a block of about a million bytes by looking at 8,19
 ## Foundation
 The block holds the sequence i² + 3i + 1 as 64-bit integers, 1 MiB in all. Second differences turn it into a constant, so one transform compresses it to 100 bytes. We replaced 8,192 bytes with random noise at 23 different positions. For each one we compared the normal choice with a full test of all 30 transforms. The optional small-block mode was turned off to isolate the choice.
 
+<!-- formula: sequence -->
+<details>
+<summary>Understand this formula: <code>i² + 3i + 1</code></summary>
+
+**In words.** The number at position i: the position squared, plus three times the position, plus one.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `i²` i squared | The position multiplied by itself. i is for index, the place in the list. | Second-degree term, with i = 0, 1, 2, … It is what makes the second differences constant and equal to 2. |
+| `+` Plus | Add what comes next. | Addition. |
+| `3i` Three times i | A number next to a letter means multiplication. The sign is left out. | Linear term. It adds 3 to the first differences and nothing to the second. |
+| `1` One | The starting value, when the position is zero. | Constant term. It disappears in the first differences. |
+
+**With numbers.** Positions 0, 1, 2 and 3 give 1, 5, 11 and 19. The differences are 4, 6 and 8, and their own differences are always 2.
+
+</details>
+<!-- /formula -->
+
 ## Evidence
 | Noise in the exact centre | Bytes |
 |:--|--:|

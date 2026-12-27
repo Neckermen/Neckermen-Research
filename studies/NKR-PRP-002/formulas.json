@@ -1,0 +1,78 @@
+{
+ "formulas": [
+  {
+   "id": "product",
+   "parts": [
+    [
+     "a",
+     "a"
+    ],
+    [
+     "·",
+     "·"
+    ],
+    [
+     "b",
+     "b"
+    ],
+    [
+     " = ",
+     "="
+    ],
+    [
+     "b + b + … + b",
+     "sum"
+    ]
+   ],
+   "reading": {
+    "en": "Multiplying a by b is the same as adding b, a times.",
+    "pt": "Multiplicar a por b é o mesmo que somar b, a vezes."
+   },
+   "numbers": {
+    "en": "With a = 3 and b = 5: 3 · 5 = 5 + 5 + 5 = 15.",
+    "pt": "Com a = 3 e b = 5: 3 · 5 = 5 + 5 + 5 = 15."
+   },
+   "check": [
+    "3 * 5 == 5 + 5 + 5 == 15"
+   ]
+  }
+ ],
+ "symbols": {
+  "a": {
+   "en": {
+    "name": "How many times",
+    "basic": "A number that was already built. Here it says how many times to add.",
+    "exact": "A positive integer in ⟨S⟩. The argument fails for negatives and fractions."
+   },
+   "pt": {
+    "name": "Quantas vezes",
+    "basic": "Um número que já foi construído. Aqui ele diz quantas vezes somar.",
+    "exact": "Inteiro positivo em ⟨S⟩. O argumento falha com negativos e frações."
+   }
+  },
+  "b": {
+   "en": {
+    "name": "The number repeated",
+    "basic": "Another number that was already built. It is the one being added.",
+    "exact": "An element of ⟨S⟩, that is, already a sum of seeds."
+   },
+   "pt": {
+    "name": "O número repetido",
+    "basic": "Outro número que já foi construído. É ele que vai sendo somado.",
+    "exact": "Elemento de ⟨S⟩, ou seja, já é uma soma de sementes."
+   }
+  },
+  "sum": {
+   "en": {
+    "name": "Repeated sum",
+    "basic": "The number b added a times. The dots stand for the ones in between.",
+    "exact": "A sum with a terms, each in ⟨S⟩. So the product also belongs to ⟨S⟩."
+   },
+   "pt": {
+    "name": "Soma repetida",
+    "basic": "O número b somado a vezes. As reticências são as parcelas do meio.",
+    "exact": "Soma com a parcelas, cada uma em ⟨S⟩. Logo o produto também está em ⟨S⟩."
+   }
+  }
+ }
+}

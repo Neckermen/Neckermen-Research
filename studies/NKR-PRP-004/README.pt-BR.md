@@ -28,6 +28,29 @@ Subtraia π dos dois lados do passo: T(x) − π = (1 − p − q)·(x − π). 
 
 xₙ = π + λⁿ·(x₀ − π). ∎
 
+<!-- formula: jump -->
+<details>
+<summary>Entender esta fórmula: <code>xₙ = π + λⁿ·(x₀ − π)</code></summary>
+
+**Em palavras.** A chance depois de n passos é o ponto de equilíbrio mais o que sobrou da distância inicial.
+
+| Parte | Básico | Técnico |
+|:--|:--|:--|
+| `xₙ` Chance depois de n passos | A chance de estar no estado 1 depois de n passos. O n pequeno é uma etiqueta, não uma potência. | Probabilidade do estado 1 no instante n, um número de 0 a 1. |
+| `=` Igual | Os dois lados têm o mesmo valor. | Igualdade: as duas expressões denotam o mesmo valor, nas condições ditas no texto. |
+| `π` Ponto de equilíbrio | A chance que não muda mais. Aqui π não é 3,14. É só uma letra. | Probabilidade estacionária do estado 1: π = p / (p + q), quando p + q > 0. |
+| `+` Mais | Some o que vem depois. | Adição. |
+| `λⁿ` O que sobra depois de n passos | Cada passo multiplica a distância por λ. O n elevado diz quantas vezes. λ é a letra grega lambda. | λ = 1 − p − q, o segundo autovalor da cadeia. Se \|λ\| < 1, λⁿ tende a 0. |
+| `·` Vezes | Multiplique. O ponto evita confusão com a letra x. | Multiplicação de números. |
+| `( )` Parênteses que agrupam | Faça primeiro a conta que está dentro deles. | Eles fixam a ordem das operações. |
+| `x₀` Chance inicial | A chance de estar no estado 1 no começo, antes de qualquer passo. | Probabilidade inicial do estado 1. x₀ − π é a distância inicial até o equilíbrio. |
+| `−` Menos | Tire o que vem depois. | Subtração, ou o oposto de um número quando não há nada antes. |
+
+**Com números.** Com p = 0,3, q = 0,4 e x₀ = 0, o equilíbrio é 3/7 e λ = 0,3. Depois de 2 passos: 3/7 + 0,09 · (0 − 3/7) = 0,39.
+
+</details>
+<!-- /formula -->
+
 Se p + q = 0, nada muda e xₙ = x₀.
 
 **O que λ informa.** Se |λ| < 1, o ponto de partida é esquecido e x tende a π. Se p = q = 1, então λ = −1 e o sistema alterna para sempre: 0, 1, 0, 1. O ponto de equilíbrio π = 1/2 existe e nunca é aproximado.

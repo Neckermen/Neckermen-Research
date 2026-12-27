@@ -19,9 +19,12 @@ Um estudo é uma pasta em [studies/](studies/):
 |:--|:--|
 | `study.json` | Identificador, área, tipo de evidência, título, pergunta e resposta curta nos dois idiomas |
 | `README.md` e `README.pt-BR.md` | O texto, com as mesmas seções nos dois idiomas |
+| `formulas.json` | O significado de cada parte de uma fórmula, em palavras e com rigor, quando houver fórmula |
 | `verify.py` | Um programa que recalcula todos os números citados, quando houver |
 
 As seções são Resumo, Problema, Fundamentação, Hipótese quando houver, Demonstração ou Evidência, Resultados, Limitações, Questões abertas e Referências. Deixe de fora a seção que não tiver o que dizer.
+
+Uma letra não tem sentido fixo: p é uma chance em um estudo e uma velocidade em outro. Por isso cada estudo explica as próprias letras, e só sinais como = são comuns a todos, em `studies/_signs.json`. A fórmula entra onde o texto diz `<!-- formula: nome -->`. A conferência recusa uma parte sem explicação, um idioma faltando, uma fórmula que não está no texto e um exemplo com a conta errada.
 
 O identificador é `NKR`, um tipo e um número: HYP para hipótese, PRP para proposição, CEX para contraexemplo, EXP para experimento e NTE para nota. Números nunca são reaproveitados.
 

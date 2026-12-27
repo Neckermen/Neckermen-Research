@@ -21,7 +21,25 @@ Quando dados de várias fontes estão intercalados, com qual byte anterior vale 
 ## Fundamentação
 Para uma distância d, troque cada byte pela diferença em relação ao byte d posições antes, módulo 256. Os primeiros d bytes ficam como estão. Somar as diferenças de volta, em ordem, recupera o original.
 
-Cada sensor simulado varia −1, 0 ou +1 com chances iguais a cada leitura. Isso carrega log₂ 3 ≈ 1,585 bit por byte, então em média nenhum método sem perdas desce muito abaixo de 12.983 bytes nesses arquivos de 65.536 bytes, fora pequenos custos fixos.
+Cada sensor simulado varia −1, 0 ou +1 com chances iguais a cada leitura. Isso carrega log₂ 3 ≈ 1,585 bit por byte, então em média nenhum método sem perdas desce muito abaixo de 12.984 bytes nesses arquivos de 65.536 bytes, fora pequenos custos fixos.
+
+<!-- formula: bits -->
+<details>
+<summary>Entender esta fórmula: <code>log₂ 3 ≈ 1,585</code></summary>
+
+**Em palavras.** Escolher entre três opções igualmente prováveis custa cerca de 1,585 bit.
+
+| Parte | Básico | Técnico |
+|:--|:--|:--|
+| `log₂` Logaritmo na base 2 | Pergunta: 2 elevado a quanto dá este número? Mede informação em bits. | Para uma escolha uniforme entre N opções, a entropia é log₂ N bits. |
+| `3` Três | As três mudanças possíveis do sensor: −1, 0 e +1. | Número de resultados equiprováveis em cada leitura. |
+| `≈` Aproximadamente | Quase igual. O valor foi arredondado. | Igualdade aproximada. Aqui ela só indica arredondamento. |
+| `1,585` Bits por leitura | O mínimo que cada leitura pode custar, em média. Sem comprimir, custa 8. | Entropia por byte da fonte simulada. Nenhum método sem perdas faz melhor em média. |
+
+**Com números.** 2 elevado a 1,585 dá 3,00. Para 65.536 leituras, 65.536 × 1,585 / 8 dá cerca de 12.984 bytes.
+
+</details>
+<!-- /formula -->
 
 ## Evidência
 Mediana do tamanho comprimido em dez arquivos, com zlib-ng 1.3.1 no nível 6:

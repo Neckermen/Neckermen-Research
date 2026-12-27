@@ -22,6 +22,28 @@ Let v(S) = 1 if some sequence built only from the components in S reaches the go
 - The **Shapley value** of a component is its average contribution over every order in which components can join.
 - The **interaction** of two components is v(AB) − v(A) − v(B) + v(∅). It is positive when they need each other and negative when either one is enough.
 
+<!-- formula: interaction -->
+<details>
+<summary>Understand this formula: <code>v(AB) − v(A) − v(B) + v(∅)</code></summary>
+
+**In words.** What A and B achieve together, minus what each achieves alone, corrected for what exists with neither.
+
+| Part | Basic | Technical |
+|:--|:--|:--|
+| `v` Value of a set | It is 1 if those components can reach the goal and 0 if they cannot. v is for value. | Function defined on subsets of components, as in cooperative game theory. |
+| `( )` Parentheses of a function | They do not multiply. Inside them is what the function receives. | Function application: F(x) is the value of F at the argument x. |
+| `AB` A and B together | Both components available. It is not a multiplication. | Short form of the set {A, B}. |
+| `−` Minus | Take away what comes next. | Subtraction, or the opposite of a number when nothing comes before it. |
+| `A` Only A | Only component A available. | Short form of the set {A}. |
+| `B` Only B | Only component B available. | Short form of the set {B}. |
+| `+` Plus | Add what comes next. | Addition. |
+| `∅` Nothing | No component available. The sign ∅ means “empty”. | Empty set. This term corrects the value that exists without any component. |
+
+**With numbers.** If both are needed: 1 − 0 − 0 + 0 = 1. If either one is enough: 1 − 1 − 1 + 0 = −1.
+
+</details>
+<!-- /formula -->
+
 ## Proof
 **Equal credit, opposite situations.** Case 1: both A and B are required, so v(A) = v(B) = 0 and v(AB) = 1. Case 2: either one is enough, so v(A) = v(B) = v(AB) = 1. By symmetry each component gets Shapley value 1/2 in both cases. The interaction is +1 in the first and −1 in the second. Credit alone cannot tell teammates from substitutes. ∎
 
