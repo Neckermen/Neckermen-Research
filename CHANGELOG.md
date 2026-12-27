@@ -1,5 +1,12 @@
 [Neckermen Research](README.md) / **Archive history** · [Português](CHANGELOG.pt-BR.md)
 
+## 27 December 2026 · New look and clearer experiments
+
+- The [learning page](guides/LEARN.md) was rebuilt. The five experiments now show the thing itself: a dial, a hundred machines, two springs, a diary and a row of keys. Each one starts with a guess and ends with what was seen.
+- The spring used to be drawn as a graph of position and speed, and the cost of a guess only as a number. Both were hard to understand without knowing the subject.
+- The site has a new look built on the square of the number board. The top of each study takes the colour of its kind of evidence.
+- Animations show a cause or a change. Those who ask their device for less motion see the final state at once.
+
 ## 27 December 2026 · Interactive notation
 
 - Seventeen formulas in fifteen studies can be explored part by part, in words or with rigour. See [U(f, c) = 0](studies/NKR-HYP-001/README.md#foundation) and [the jump of a thousand steps](studies/NKR-PRP-004/README.md#proof).

@@ -1,5 +1,12 @@
 [Início](README.pt-BR.md) · [English](CHANGELOG.md)
 
+## 27 de dezembro de 2026 · Visual novo e experimentos mais claros
+
+- A [página de ensino](guides/LEARN.pt-BR.md) foi refeita. Os cinco experimentos agora mostram a própria coisa: um seletor, cem máquinas, duas molas, um diário e uma fileira de teclas. Cada um começa com um palpite e termina com o que foi visto.
+- A mola aparecia como um gráfico de posição e velocidade, e o custo de um palpite, só como um número. Os dois eram difíceis de entender sem conhecer o assunto.
+- O site tem um visual novo, construído com o quadrado do quadro de números. O topo de cada estudo assume a cor do seu tipo de evidência.
+- As animações mostram uma causa ou uma mudança. Quem pede menos movimento no aparelho vê logo o estado final.
+
 ## 27 de dezembro de 2026 · Notação interativa
 
 - Dezessete fórmulas em quinze estudos podem ser exploradas parte por parte, em palavras ou com rigor. Veja [U(f, c) = 0](studies/NKR-HYP-001/README.pt-BR.md#fundamentação) e [o salto de mil passos](studies/NKR-PRP-004/README.pt-BR.md#demonstração).

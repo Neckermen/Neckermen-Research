@@ -2,54 +2,64 @@
 
 # Aprenda mexendo
 
-Cinco experimentos curtos, do mais fácil ao mais difícil. Mexa primeiro, responda à pergunta e depois leia o estudo.
+Cinco experimentos curtos, do mais fácil ao mais difícil. Dê um palpite primeiro, depois teste e veja se acertou.
 <!-- github -->
 
 As partes interativas estão no [site](https://neckermen.github.io/Neckermen-Research/docs/pt/learn.html).
 <!-- /github -->
 
 ## 1. Dois movimentos errados, uma resposta certa
-Um botão giratório tem quatro posições. O objetivo é terminar onde começou. Nenhum dos dois movimentos consegue isso sozinho.
+Um seletor tem quatro posições. Você precisa terminar exatamente onde começou.
+
+<div class="predict" data-right="3"><p>Qual destes funciona?</p><ul><li>Um à frente</li><li>Um atrás</li><li>Um à frente e depois um atrás</li></ul></div>
 
 <!-- widget: dial -->
 
-<details class="quiz"><summary>Se cada movimento falha sozinho, por que o par sempre funciona?</summary><p>Um desfaz o outro. Quem testasse um movimento por vez jogaria os dois fora.</p></details>
+**O que você viu.** Um movimento desfaz o outro. Quem testasse um por vez teria jogado os dois fora.
 
 O estudo: [dois movimentos errados, uma resposta certa](../studies/NKR-HYP-001/README.pt-BR.md).
 
 ## 2. O que um histórico limpo diz
-Uma máquina passou em todos os testes até agora. Com que frequência ela ainda pode falhar?
+Cem máquinas têm o mesmo defeito escondido: cada uma falha 1 vez em 50. Todas passam por 100 testes.
+
+<div class="predict" data-right="2"><p>Quantas ainda parecem perfeitas depois de 100 testes?</p><ul><li>Nenhuma</li><li>Cerca de 13</li><li>Cerca de 50</li></ul></div>
 
 <!-- widget: bound -->
 
-<details class="quiz"><summary>Depois de 100 testes sem falha, a máquina é segura?</summary><p>Não necessariamente. Uma taxa de falha de até 2,95% ainda combinaria com esse histórico, com 95% de confiança.</p></details>
+**O que você viu.** Nunca ter falhado não é o mesmo que nunca falhar. Quanto mais raro o defeito, mais tempo ele fica escondido. O quadro mostra a quantidade esperada, não um sorteio.
 
 O estudo: [certa em todos os testes e mesmo assim errada](../studies/NKR-CEX-001/README.pt-BR.md).
 
 ## 3. Uma mola que explode
-Uma mola sem atrito deveria repetir o mesmo círculo para sempre. Uma das receitas cria energia do nada.
+O computador simula uma mola em passos pequenos. Ele usa duas receitas quase iguais. A única diferença é qual velocidade move o bloco: a antiga ou a que acabou de ser atualizada.
+
+<div class="predict" data-right="2"><p>Sem atrito, o que acontece com a receita 1?</p><ul><li>Balança igual para sempre</li><li>Balança cada vez mais</li><li>Vai parando aos poucos</li></ul></div>
 
 <!-- widget: spring -->
 
-<details class="quiz"><summary>Um passo menor cura a primeira receita?</summary><p>Não, só adia o problema. A energia é multiplicada por 1 + h² a cada passo, e isso é sempre maior que 1.</p></details>
+**O que você viu.** Um erro pequeno repetido muitas vezes vira um erro grande. Bastou trocar a ordem de duas contas para manter a energia sob controle.
 
 O estudo: [a mola que ganha energia sozinha](../studies/NKR-PRP-007/README.pt-BR.md).
 
 ## 4. O preço de uma surpresa
-Contar o esperado é rápido. Contar uma surpresa demora. Mova o segundo controle e veja quanto custa acreditar errado.
+Em uma cidade, 18 de cada 20 dias são de sol. Você escreve um diário e escolhe antes quanto espaço cada tipo de dia vai ocupar.
+
+<div class="predict" data-right="1"><p>Para economizar espaço, quantos dias de sol você deve esperar?</p><ul><li>18, o número real</li><li>20, sempre sol</li><li>10, metade e metade</li></ul></div>
 
 <!-- widget: coin -->
 
-<details class="quiz"><summary>Onde fica o menor custo, e ele pode ser zero?</summary><p>Fica onde sua crença é igual à chance real. Só chega perto de zero quando o evento é quase certo.</p></details>
+**O que você viu.** O melhor palpite é o verdadeiro. Um palpite errado sempre custa mais, e um muito errado custa mais do que não dar palpite nenhum.
 
 O estudo: [o preço de um palpite errado](../studies/NKR-PRP-009/README.pt-BR.md).
 
 ## 5. Um programa que aprende enquanto lê
-Este pequeno programa prevê sua próxima tecla a partir das três últimas. Depois paga pelos erros e se ajusta. O BSL5 faz o mesmo com cada bit de um arquivo, usando muito mais pistas.
+Este pequeno programa começa sem saber nada. Ele olha suas últimas teclas, aposta na próxima e aprende com os erros.
+
+<div class="predict" data-right="1"><p>Qual sequência é mais fácil de guardar em pouco espaço?</p><ul><li>AABAABAABAAB</li><li>ABBABAAABBAB</li><li>As duas dão no mesmo</li></ul></div>
 
 <!-- widget: guess -->
 
-<details class="quiz"><summary>Por que o padrão AAB fica quase de graça?</summary><p>Depois de algumas repetições, as duas últimas teclas já dizem qual vem a seguir. A surpresa some, e o custo some com ela.</p></details>
+**O que você viu.** O que dá para prever quase não precisa ser guardado. O BSL5 faz isso com cada bit de um arquivo, usando muito mais pistas.
 
 Os estudos: [BSL5](../studies/NKR-EXP-007/README.pt-BR.md) e [por que nenhum compressor encurta tudo](../studies/NKR-PRP-008/README.pt-BR.md).
 

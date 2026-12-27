@@ -60,14 +60,14 @@ T = {
         novel="A separate line says what is new. Most of what is here is known mathematics, explained and checked again. When we looked for an earlier source and did not find one, the record says so and still claims no priority.",
         join="Take part", joinnote="A failed replication is as useful as a successful one.", disc="Ask or discuss", issue="Report an error", contrib="Propose a study", rep="Repeat a compression test", home="Archive", theme="Theme", skip="Skip to content",
         onpage="On this page", contents="In this study", recorded="Recorded on", src="Source on GitHub", check="Run the check", checknote="This program recomputes the numbers quoted here.", saved="saved results", prev="Previous", next="Next", cite="How to cite", foot="Maintained by Neckermen.",
-        field_cap="Combine the magenta numbers by adding and multiplying, as often as you like. Blue squares can be reached. Empty ones never can.", field_hint="Press any square to add or remove a starting number.", why="Why multiplying does not help", status="Evidence"),
+        field_cap="Start from a few numbers. Add and multiply them as often as you like.", seed="starting number", yes="can be reached", no="impossible", tryit="Learn by trying", field_hint="Press any square to add or remove a starting number.", why="Why multiplying does not help", status="Evidence"),
     "pt": dict(lang="pt-BR", visit="Abrir o site interativo", menu="Menu principal", near="Outros estudos", other="English", tag="Pesquisa independente em matemática e computação", lead="Cada registro diz o que foi provado, o que foi medido e onde o resultado deixa de valer.",
         browse="Explore o acervo", search="Buscar no acervo", all="Todos", record="registro", records="registros", read="Ler o estudo completo", none="Nenhum registro corresponde. Limpe a busca ou escolha outro tipo de evidência.",
         clear="Limpar filtros", how="Como ler um registro", hownote="Todo registro informa como seu resultado se sustenta. O código no nome repete a informação: HYP para hipótese, PRP para proposição, CEX para contraexemplo, EXP para experimento e NTE para nota. Onde houver uma fórmula, abra “Entender esta fórmula” para ver o que cada parte significa naquele estudo.",
         novel="Uma linha separada diz o que há de novo. A maior parte do que está aqui é matemática conhecida, explicada e conferida de novo. Quando procuramos uma fonte anterior e não achamos, o registro diz isso e ainda assim não reivindica prioridade.",
         join="Participe", joinnote="Uma reprodução que falha é tão útil quanto uma que dá certo.", disc="Perguntar ou discutir", issue="Apontar um erro", contrib="Propor um estudo", rep="Repetir um teste de compressão", home="Acervo", theme="Tema", skip="Ir para o conteúdo",
         onpage="Nesta página", contents="Neste estudo", recorded="Registrado em", src="Fonte no GitHub", check="Rodar a verificação", checknote="Este programa recalcula os números citados aqui.", saved="resultados salvos", prev="Anterior", next="Próximo", cite="Como citar", foot="Mantido por Neckermen.",
-        field_cap="Combine os números em magenta somando e multiplicando, quantas vezes quiser. Os quadrados azuis são alcançáveis. Os vazios nunca são.", field_hint="Toque em qualquer quadrado para incluir ou retirar um número inicial.", why="Por que multiplicar não ajuda", status="Evidência"),
+        field_cap="Comece com alguns números. Some e multiplique quantas vezes quiser.", seed="número inicial", yes="dá para alcançar", no="impossível", tryit="Aprenda mexendo", field_hint="Toque em qualquer quadrado para incluir ou retirar um número inicial.", why="Por que multiplicar não ajuda", status="Evidência"),
 }
 WIDGETS = {"NKR-HYP-001": "dial", "NKR-PRP-002": "field", "NKR-PRP-004": "chain", "NKR-PRP-005": "euclid", "NKR-PRP-006": "machines", "NKR-CEX-001": "bound", "NKR-PRP-007": "spring", "NKR-PRP-009": "coin", "NKR-EXP-007": "guess"}
 # Pages written in guides/ and shown on the site: file, address, menu label.
@@ -93,6 +93,10 @@ def board(l, n, seeds):
     cells = "".join(f'<button type="button" class="{"s" if k in seeds else "r" if ok[k] else ""}">{k}</button>' for k in range(1, n + 1))
     text = {"en": f"The last gap is {last}. Everything after it can be reached.", "pt": f"A última lacuna é {last}. Depois dela, tudo pode ser alcançado."}[l]
     return f'<div data-widget="field" data-n="{n}" data-seeds="{" ".join(map(str, seeds))}"><div class="cells">{cells}</div><p class="sum" aria-live="polite">{text}</p></div>'
+
+
+def legend(t):
+    return f'<span class="key"><span><i class="s"></i>{t["seed"]}</span><span><i class="r"></i>{t["yes"]}</span><span><i></i>{t["no"]}</span></span>'
 
 
 def write(path, content):
@@ -257,9 +261,12 @@ def guide_pages():
             secs = re.findall(r"^## (.+?)\n(.*?)(?=^## |\Z)", md, re.S | re.M)
             toc = "".join(f'<li><a href="#{slug(h)}">{esc(h)}</a></li>' for h, _ in secs)
             text = "".join(f'<details class="sec" id="{slug(h)}" open><summary><h2>{esc(h)}</h2></summary><div class="prose">{guide_html(b, l)}</div></details>' for h, b in secs)
-            body = f"""<article><header class="top"><p class="crumb"><a href="index.html">Neckermen Research Lab</a> / {esc(title)}</p><h1>{esc(title)}</h1><div class="lead">{guide_html(intro.strip(), l)}</div></header>
+            body = f"""<article{" class=\"course\"" if address == "learn" else ""}><header class="top"><p class="crumb"><a href="index.html">Neckermen Research Lab</a> / {esc(title)}</p><h1>{esc(title)}</h1><div class="lead">{guide_html(intro.strip(), l)}</div></header>
 <div class="cols"><nav class="toc" aria-label="{T[l]['onpage']}"><p>{T[l]['onpage']}</p><ol>{toc}</ol></nav><div class="text">{text}</div></div></article>"""
             write(DOCS / l / f"{address}.html", page(l, f"{address}.html", f"{title} | Neckermen Research Lab", re.sub(r"[*\[\]]|\(.*?\)", "", intro.strip().split("\n\n")[0]), body))
+
+
+current = lambda a, name: ' aria-current="page"' if name == a + ".html" else ""
 
 
 def page(l, name, title, desc, body, depth=1):
@@ -279,7 +286,7 @@ def page(l, name, title, desc, body, depth=1):
 <body>
 <a class="skip" href="#main">{t['skip']}</a>
 <header class="bar"><a class="brand" href="index.html">{LOGO}<span>Neckermen Research Lab</span></a>
-<nav aria-label="{t['menu']}"><a href="index.html#archive">{t['home']}</a>{"".join(f'<a href="{a}.html">{n[l]}</a>' for _, a, n in PAGES if a in MENU)}<a href="{REPO}">GitHub</a></nav>
+<nav aria-label="{t['menu']}"><a href="index.html#archive">{t['home']}</a>{"".join(f'<a href="{a}.html"{current(a, name)}>{n[l]}</a>' for _, a, n in PAGES if a in MENU)}<a href="{REPO}">GitHub</a></nav>
 <div class="tools"><a href="../{o}/{name}" lang="{T[o]['lang']}" hreflang="{T[o]['lang']}">{t['other']}</a><button type="button" id="theme">{t['theme']}</button></div></header>
 <main id="main">
 {body}
@@ -312,12 +319,12 @@ def site(studies, figs):
                                 f'<div class="open"><p class="answer">{esc(s["answer"][l])}</p><a class="go" href="{s["id"]}.html">{t["read"]}</a><span class="id">{s["id"]}</span><div class="parts">{parts}</div></div></details>')
                 inner.append(f'<details class="sub" open><summary>{sname[l]}</summary>{"".join(rows)}</details>')
             k = len(mine)
-            tree.append(f'<details class="field"><summary><h3>{name[l]}</h3><span class="n">{k} {t["record"] if k == 1 else t["records"]}</span></summary><div class="subs">{"".join(inner)}</div></details>')
+            tree.append(f'<details class="field"><summary><h3>{name[l]}</h3><span class="row-marks" aria-hidden="true">{"".join(mark(s["evidence"]) for s in mine)}</span><span class="n">{k} {t["record"] if k == 1 else t["records"]}</span></summary><div class="subs">{"".join(inner)}</div></details>')
         used = [e for e in EVIDENCE if any(s["evidence"] == e for s in studies)]
         chips = f'<button type="button" class="chip" data-kind="" aria-pressed="true">{t["all"]}</button>' + "".join(f'<button type="button" class="chip" data-kind="{e}" aria-pressed="false">{mark(e)}{EVIDENCE[e][0][l]}</button>' for e in used)
         defs = "".join(f"<div><dt>{mark(e)}{EVIDENCE[e][0][l]}</dt><dd>{EVIDENCE[e][1][l]}</dd></div>" for e in EVIDENCE)
-        body = f"""<section class="hero"><div class="say"><h1>{t['tag']}</h1><p>{t['lead']}</p><a class="button" href="#archive">{t['browse']}</a></div>
-<figure class="play">{board(l, 96, (11, 15, 24))}<figcaption>{t['field_cap']} <span class="hint">{t['field_hint']}</span> <a href="NKR-PRP-002.html">{t['why']}</a></figcaption></figure></section>
+        body = f"""<section class="hero"><div class="say"><h1>{t['tag']}</h1><p>{t['lead']}</p><div class="doors"><a class="button" href="learn.html">{t['tryit']}</a><a class="button line" href="#archive">{t['browse']}</a></div></div>
+<figure class="play">{board(l, 96, (11, 15, 24))}<figcaption>{t['field_cap']}{legend(t)} <span class="hint">{t['field_hint']}</span> <a href="NKR-PRP-002.html">{t['why']}</a></figcaption></figure></section>
 <section id="archive"><h2>{t['browse']}</h2><div class="filters"><label class="find"><span>{t['search']}</span><input type="search" id="q" autocomplete="off"></label><div class="chips" role="group" aria-label="{t['status']}">{chips}</div></div>
 <div class="tree">{"".join(tree)}</div><p class="empty" hidden>{t['none']} <button type="button" id="clear">{t['clear']}</button></p></section>
 <section id="how"><h2>{t['how']}</h2><p class="wide">{t['hownote']}</p><dl class="kinds">{defs}</dl><p class="wide">{t['novel']}</p></section>
@@ -329,7 +336,7 @@ def site(studies, figs):
             w, key = WIDGETS.get(s["id"]), s["id"][4:]
             show = ""
             if w == "field":
-                show = f'<figure class="play">{board(l, 96, (6, 10, 15))}<figcaption>{t["field_cap"]} <span class="hint">{t["field_hint"]}</span></figcaption></figure>'
+                show = f'<figure class="play">{board(l, 96, (6, 10, 15))}<figcaption>{t["field_cap"]}{legend(t)} <span class="hint">{t["field_hint"]}</span></figcaption></figure>'
             else:
                 if w:
                     show = f'<div class="play" data-widget="{w}"></div>'
@@ -344,7 +351,7 @@ def site(studies, figs):
             for j, lab, cls in ((i - 1, t["prev"], "prev"), (i + 1, t["next"], "next")):
                 if 0 <= j < len(studies):
                     near += f'<a class="{cls}" href="{studies[j]["id"]}.html"><span>{lab}</span>{esc(studies[j]["title"][l])}</a>'
-            body = f"""<article><header class="top"><p class="crumb"><a href="index.html#archive">{t['home']}</a> / {fname} / {s['id']}</p><h1>{esc(s['title'][l])}</h1><p class="ask">{esc(s['question'][l])}</p><p class="answer">{esc(s['answer'][l])}</p>
+            body = f"""<article><header class="top {s['evidence']}">{mark(s['evidence'])}<p class="crumb"><a href="index.html#archive">{t['home']}</a> / {fname} / {s['id']}</p><h1>{esc(s['title'][l])}</h1><p class="ask">{esc(s['question'][l])}</p><p class="answer">{esc(s['answer'][l])}</p>
 <p class="state">{mark(s['evidence'])}<strong>{EVIDENCE[s['evidence']][0][l]}.</strong> {NOVELTY[s['novelty']][l]}. {t['recorded']} {date(s['date'], l)}. <a href="{REPO}/blob/main/studies/{s['id']}/{FILE[l]}">{t['src']}</a></p></header>
 <div class="cols"><nav class="toc" aria-label="{t['contents']}"><p>{t['contents']}</p><ol>{toc}</ol></nav><div class="text">{secs}</div></div>
 <nav class="near" aria-label="{t['near']}">{near}</nav></article>"""
