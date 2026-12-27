@@ -22,7 +22,7 @@ O estudo [NKR-EXP-007](../NKR-EXP-007/README.pt-BR.md) deixou de fora os parente
 Todos esses programas preveem um bit por vez e misturam muitos palpites. PAQ e cmix usam muito mais palpites por bit, por isso demoram muito mais. As ferramentas especializadas conhecem um só formato: o JPEG XL reempacota imagens JPEG e o FLAC guarda som. Um arquivo já comprimido precisa primeiro ser aberto e depois refeito idêntico, e cada programa consegue abrir coisas diferentes.
 
 ## Evidência
-**Prova cega.** O [protocolo](../../compression/corpus/PROTOCOL.pt-BR.md) foi publicado primeiro. O identificador daquele commit decidiu depois a ordem dos arquivos. Tamanhos em bytes, 67 arquivos, 15.525.303 no original:
+**Prova cega.** O [protocolo](../../compression/corpus/PROTOCOL.pt-BR.md) foi publicado primeiro. O identificador daquele commit, `88e6de4`, decidiu depois a ordem dos arquivos. O histórico foi reescrito em 27 de dezembro de 2026, sem mudar os arquivos, e o mesmo commit agora é o [7a8b5c4](https://github.com/Neckermen/Neckermen-Research/commit/7a8b5c49bf0201bcd38327e32d2f358eca202b0d). O identificador original continua no manifesto, mas o histórico sozinho não prova mais que ele veio antes da escolha. Tamanhos em bytes, 67 arquivos, 15.525.303 no original:
 
 | Programa | Bytes | BSL5 contra ele |
 |:--|--:|--:|

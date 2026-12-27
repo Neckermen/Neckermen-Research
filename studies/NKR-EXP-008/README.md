@@ -22,7 +22,7 @@ Study [NKR-EXP-007](../NKR-EXP-007/README.md) left out the closest relatives of 
 All these programs predict one bit at a time and mix many guesses. PAQ and cmix use many more guesses per bit, so they take much longer. Specialised tools know a single format: JPEG XL repacks JPEG images and FLAC stores sound. A file already compressed must first be opened and later rebuilt exactly, and each program can open different things.
 
 ## Evidence
-**Blind test.** The [protocol](../../compression/corpus/PROTOCOL.md) was published first. The identifier of that commit then decided the order of the files. Sizes in bytes, 67 files, 15,525,303 originally:
+**Blind test.** The [protocol](../../compression/corpus/PROTOCOL.md) was published first. The identifier of that commit, `88e6de4`, then decided the order of the files. The history was rewritten on 27 December 2026, with no change to the files, so the same commit is now [7a8b5c4](https://github.com/Neckermen/Neckermen-Research/commit/7a8b5c49bf0201bcd38327e32d2f358eca202b0d). The original identifier stays in the manifest, but the history alone no longer proves that it came before the choice. Sizes in bytes, 67 files, 15,525,303 originally:
 
 | Program | Bytes | BSL5 against it |
 |:--|--:|--:|
