@@ -1,5 +1,6 @@
 {
   "numpy": "2.5.3",
+  "libzstd": "1.5.5",
   "bytes": 1048576,
   "noise_bytes": 8192,
   "central_offset": 520192,

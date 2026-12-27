@@ -3,7 +3,7 @@ import pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from _check import save
 
-import hashlib
+import ctypes, hashlib
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "compression"))
 import numpy as np
@@ -36,7 +36,8 @@ for at in places:
 mid = with_noise(centre)
 nested = bsl3.encode(mid)
 assert bsl3.decode(nested) == mid
-save(__file__, {"numpy": np.__version__, "bytes": N, "noise_bytes": NOISE, "central_offset": centre,
+v2.lib.ZSTD_versionString.restype = ctypes.c_char_p
+save(__file__, {"numpy": np.__version__, "libzstd": v2.lib.ZSTD_versionString().decode(), "bytes": N, "noise_bytes": NOISE, "central_offset": centre,
                 "sha256_central_case": hashlib.sha256(mid).hexdigest(),
                 "clean": measure(clean), "central": {"sampled": measure(mid), "nested_default": len(nested),
                 "all_30": measure(mid, top=30), "zstd3": len(v2.zc(mid, 3))}, "sweep": sweep})

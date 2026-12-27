@@ -1,0 +1,21 @@
+{
+  "id": "NKR-PRP-009",
+  "order": 21,
+  "field": "info",
+  "subfield": "cost",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-26",
+  "title": {
+    "en": "The price of a wrong guess",
+    "pt": "O preço de um palpite errado"
+  },
+  "question": {
+    "en": "How much does it cost to believe the wrong chance?",
+    "pt": "Quanto custa acreditar na chance errada?"
+  },
+  "answer": {
+    "en": "Always something, never a gain. Learning the right chance on the way costs only a few bits.",
+    "pt": "Sempre alguma coisa, nunca um ganho. Aprender a chance certa no caminho custa poucos bits."
+  }
+}

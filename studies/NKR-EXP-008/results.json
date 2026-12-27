@@ -1,0 +1,550 @@
+{
+  "sets": {
+    "blind": {
+      "files": 67,
+      "bytes": 15525303,
+      "encoded": {
+        "BSL5 padrao": 5649513,
+        "BSL5 maximo": 5507946,
+        "BSL4": 9480747,
+        "XZ 9e": 9585204,
+        "Zstandard 22": 9819308,
+        "Brotli 11": 9603094,
+        "BZip2 9": 10144805,
+        "paq8px -8": 5746090,
+        "zpaq -m5": 9326970,
+        "precomp + XZ 9e": 7856480
+      },
+      "BSL5_padrao_against_percent": {
+        "BSL4": -40.4,
+        "XZ 9e": -41.1,
+        "Zstandard 22": -42.5,
+        "Brotli 11": -41.2,
+        "BZip2 9": -44.3,
+        "paq8px -8": -1.7,
+        "zpaq -m5": -39.4,
+        "precomp + XZ 9e": -28.1
+      },
+      "by_type": {
+        "program": {
+          "files": 8,
+          "bytes": 3845423,
+          "BSL5 padrao": 825481,
+          "BSL5 maximo": 805441,
+          "BSL4": 1108097,
+          "XZ 9e": 1171084,
+          "Zstandard 22": 1263233,
+          "Brotli 11": 1193279,
+          "BZip2 9": 1401396,
+          "paq8px -8": 698426,
+          "zpaq -m5": 1051801,
+          "precomp + XZ 9e": 1171628
+        },
+        "code": {
+          "files": 8,
+          "bytes": 244160,
+          "BSL5 padrao": 40512,
+          "BSL5 maximo": 40032,
+          "BSL4": 54402,
+          "XZ 9e": 55172,
+          "Zstandard 22": 55871,
+          "Brotli 11": 50380,
+          "BZip2 9": 54410,
+          "paq8px -8": 36212,
+          "zpaq -m5": 52655,
+          "precomp + XZ 9e": 55304
+        },
+        "text": {
+          "files": 8,
+          "bytes": 1325215,
+          "BSL5 padrao": 134514,
+          "BSL5 maximo": 132774,
+          "BSL4": 181485,
+          "XZ 9e": 193488,
+          "Zstandard 22": 195476,
+          "Brotli 11": 183798,
+          "BZip2 9": 183042,
+          "paq8px -8": 116158,
+          "zpaq -m5": 154450,
+          "precomp + XZ 9e": 193588
+        },
+        "data": {
+          "files": 8,
+          "bytes": 648868,
+          "BSL5 padrao": 53012,
+          "BSL5 maximo": 51370,
+          "BSL4": 83126,
+          "XZ 9e": 84200,
+          "Zstandard 22": 88966,
+          "Brotli 11": 80637,
+          "BZip2 9": 91055,
+          "paq8px -8": 44855,
+          "zpaq -m5": 72481,
+          "precomp + XZ 9e": 84280
+        },
+        "png": {
+          "files": 8,
+          "bytes": 1192382,
+          "BSL5 padrao": 395955,
+          "BSL5 maximo": 377007,
+          "BSL4": 1145046,
+          "XZ 9e": 1147824,
+          "Zstandard 22": 1146392,
+          "Brotli 11": 1150408,
+          "BZip2 9": 1153523,
+          "paq8px -8": 1109599,
+          "zpaq -m5": 1140794,
+          "precomp + XZ 9e": 781020
+        },
+        "jpeg": {
+          "files": 8,
+          "bytes": 931554,
+          "BSL5 padrao": 700965,
+          "BSL5 maximo": 700934,
+          "BSL4": 903457,
+          "XZ 9e": 905908,
+          "Zstandard 22": 904667,
+          "Brotli 11": 903150,
+          "BZip2 9": 908246,
+          "paq8px -8": 756842,
+          "zpaq -m5": 903092,
+          "precomp + XZ 9e": 770944,
+          "JPEG XL": 788473
+        },
+        "sound": {
+          "files": 3,
+          "bytes": 412520,
+          "BSL5 padrao": 92886,
+          "BSL5 maximo": 92736,
+          "BSL4": 117297,
+          "XZ 9e": 151968,
+          "Zstandard 22": 173286,
+          "Brotli 11": 151645,
+          "BZip2 9": 145372,
+          "paq8px -8": 86461,
+          "zpaq -m5": 124462,
+          "precomp + XZ 9e": 151740,
+          "FLAC -8ep": 129944
+        },
+        "font": {
+          "files": 8,
+          "bytes": 2142456,
+          "BSL5 padrao": 1016966,
+          "BSL5 maximo": 993702,
+          "BSL4": 1178493,
+          "XZ 9e": 1156172,
+          "Zstandard 22": 1279944,
+          "Brotli 11": 1188922,
+          "BZip2 9": 1447989,
+          "paq8px -8": 888816,
+          "zpaq -m5": 1119516,
+          "precomp + XZ 9e": 1157528
+        },
+        "package": {
+          "files": 8,
+          "bytes": 4782725,
+          "BSL5 padrao": 2389222,
+          "BSL5 maximo": 2313950,
+          "BSL4": 4709344,
+          "XZ 9e": 4719388,
+          "Zstandard 22": 4711473,
+          "Brotli 11": 4700875,
+          "BZip2 9": 4759772,
+          "paq8px -8": 2008721,
+          "zpaq -m5": 4707719,
+          "precomp + XZ 9e": 3490448,
+          "precomp + paq8px -8": 1998245
+        }
+      },
+      "smallest_file_count": {
+        "BSL5 padrao": 12,
+        "XZ 9e": 0,
+        "Zstandard 22": 0,
+        "Brotli 11": 0,
+        "BZip2 9": 0,
+        "paq8px -8": 55,
+        "zpaq -m5": 0,
+        "precomp + XZ 9e": 0
+      }
+    },
+    "canterbury": {
+      "files": 11,
+      "bytes": 2810784,
+      "encoded": {
+        "BSL5 padrao": 353255,
+        "BSL5 maximo": 337186,
+        "BSL4": 427181,
+        "XZ 9e": 493080,
+        "Zstandard 22": 516237,
+        "Brotli 11": 490662,
+        "BZip2 9": 542710,
+        "paq8px -8": 301464,
+        "zpaq -m5": 361718,
+        "precomp + XZ 9e": 492912
+      },
+      "BSL5_padrao_against_percent": {
+        "BSL4": -17.3,
+        "XZ 9e": -28.4,
+        "Zstandard 22": -31.6,
+        "Brotli 11": -28.0,
+        "BZip2 9": -34.9,
+        "paq8px -8": 17.2,
+        "zpaq -m5": -2.3,
+        "precomp + XZ 9e": -28.3
+      },
+      "smallest_file_count": {
+        "BSL5 padrao": 0,
+        "XZ 9e": 0,
+        "Zstandard 22": 0,
+        "Brotli 11": 0,
+        "BZip2 9": 0,
+        "paq8px -8": 11,
+        "zpaq -m5": 0,
+        "precomp + XZ 9e": 0
+      }
+    },
+    "silesia": {
+      "files": 12,
+      "bytes": 211938580,
+      "encoded": {
+        "BSL5 padrao": 35567209,
+        "XZ 9e": 48456004
+      },
+      "BSL5_padrao_against_percent": {
+        "XZ 9e": -26.6
+      },
+      "smallest_file_count": {
+        "BSL5 padrao": 12,
+        "XZ 9e": 0
+      }
+    },
+    "linux": {
+      "files": 72,
+      "bytes": 9837937,
+      "encoded": {
+        "BSL5 leve": 3647561,
+        "BSL5 padrao": 3447908,
+        "BSL4": 5826772,
+        "BSL3": 6299660,
+        "BSL2": 6386306,
+        "XZ 9e": 5921476,
+        "Zstandard 22": 5988505,
+        "Brotli 11": 5882940,
+        "BZip2 9": 6161368
+      },
+      "BSL5_padrao_against_percent": {
+        "BSL4": -40.8,
+        "BSL3": -45.3,
+        "BSL2": -46.0,
+        "XZ 9e": -41.8,
+        "Zstandard 22": -42.4,
+        "Brotli 11": -41.4,
+        "BZip2 9": -44.0
+      },
+      "by_type": {
+        "program": {
+          "files": 12,
+          "bytes": 2640104,
+          "BSL5 leve": 587739,
+          "BSL5 padrao": 550054,
+          "BSL4": 813228,
+          "BSL3": 1100060,
+          "BSL2": 1126928,
+          "XZ 9e": 878820,
+          "Zstandard 22": 930333,
+          "Brotli 11": 882194,
+          "BZip2 9": 1020445
+        },
+        "code": {
+          "files": 12,
+          "bytes": 585278,
+          "BSL5 leve": 88142,
+          "BSL5 padrao": 83937,
+          "BSL4": 115659,
+          "BSL3": 140567,
+          "BSL2": 142838,
+          "XZ 9e": 117024,
+          "Zstandard 22": 118765,
+          "Brotli 11": 108516,
+          "BZip2 9": 116444
+        },
+        "text": {
+          "files": 12,
+          "bytes": 1144301,
+          "BSL5 leve": 152084,
+          "BSL5 padrao": 143071,
+          "BSL4": 187751,
+          "BSL3": 241200,
+          "BSL2": 267191,
+          "XZ 9e": 198604,
+          "Zstandard 22": 202230,
+          "Brotli 11": 187614,
+          "BZip2 9": 194607
+        },
+        "image": {
+          "files": 12,
+          "bytes": 1976312,
+          "BSL5 leve": 1233063,
+          "BSL5 padrao": 1173813,
+          "BSL4": 1919257,
+          "BSL3": 1932406,
+          "BSL2": 1932452,
+          "XZ 9e": 1919860,
+          "Zstandard 22": 1921342,
+          "Brotli 11": 1918687,
+          "BZip2 9": 1932030
+        },
+        "package": {
+          "files": 12,
+          "bytes": 2192553,
+          "BSL5 leve": 669775,
+          "BSL5 padrao": 595321,
+          "BSL4": 1846936,
+          "BSL3": 1879437,
+          "BSL2": 1901292,
+          "XZ 9e": 1857708,
+          "Zstandard 22": 1849789,
+          "Brotli 11": 1840080,
+          "BZip2 9": 1890350
+        },
+        "font": {
+          "files": 12,
+          "bytes": 1299389,
+          "BSL5 leve": 916758,
+          "BSL5 padrao": 901712,
+          "BSL4": 943941,
+          "BSL3": 1005990,
+          "BSL2": 1015605,
+          "XZ 9e": 949460,
+          "Zstandard 22": 966046,
+          "Brotli 11": 945849,
+          "BZip2 9": 1007492
+        }
+      },
+      "smallest_file_count": {
+        "BSL5 padrao": 70,
+        "XZ 9e": 0,
+        "Zstandard 22": 0,
+        "Brotli 11": 2,
+        "BZip2 9": 0
+      }
+    }
+  },
+  "BSL5_padrao_against_published_percent": {
+    "canterbury": {
+      "paq8px v218 -8": 17.2,
+      "paq8px v218 -12L": 17.8,
+      "cmix v21, no dictionary": 14.8,
+      "cmix v21, dictionary": 21.2
+    },
+    "silesia": {
+      "paq8px v218 -12L": 29.1,
+      "precomp + cmix v21, dictionary": 25.9
+    }
+  },
+  "duels": {
+    "paq8px, all": {
+      "files": 67,
+      "BSL5 padrao": 5649513,
+      "rival": 5746090,
+      "change_percent": -1.7,
+      "BSL5_smaller_in": 12
+    },
+    "paq8px, by type": {
+      "program": {
+        "files": 8,
+        "BSL5 padrao": 825481,
+        "rival": 698426,
+        "change_percent": 18.2,
+        "BSL5_smaller_in": 0
+      },
+      "code": {
+        "files": 8,
+        "BSL5 padrao": 40512,
+        "rival": 36212,
+        "change_percent": 11.9,
+        "BSL5_smaller_in": 0
+      },
+      "text": {
+        "files": 8,
+        "BSL5 padrao": 134514,
+        "rival": 116158,
+        "change_percent": 15.8,
+        "BSL5_smaller_in": 0
+      },
+      "data": {
+        "files": 8,
+        "BSL5 padrao": 53012,
+        "rival": 44855,
+        "change_percent": 18.2,
+        "BSL5_smaller_in": 0
+      },
+      "png": {
+        "files": 8,
+        "BSL5 padrao": 395955,
+        "rival": 1109599,
+        "change_percent": -64.3,
+        "BSL5_smaller_in": 8
+      },
+      "jpeg": {
+        "files": 8,
+        "BSL5 padrao": 700965,
+        "rival": 756842,
+        "change_percent": -7.4,
+        "BSL5_smaller_in": 3
+      },
+      "sound": {
+        "files": 3,
+        "BSL5 padrao": 92886,
+        "rival": 86461,
+        "change_percent": 7.4,
+        "BSL5_smaller_in": 0
+      },
+      "font": {
+        "files": 8,
+        "BSL5 padrao": 1016966,
+        "rival": 888816,
+        "change_percent": 14.4,
+        "BSL5_smaller_in": 0
+      },
+      "package": {
+        "files": 8,
+        "BSL5 padrao": 2389222,
+        "rival": 2008721,
+        "change_percent": 18.9,
+        "BSL5_smaller_in": 1
+      }
+    },
+    "paq8px, without PNG": {
+      "files": 59,
+      "BSL5 padrao": 5253558,
+      "rival": 4636491,
+      "change_percent": 13.3,
+      "BSL5_smaller_in": 4
+    },
+    "paq8px, JPEG": {
+      "baseline": {
+        "files": 5,
+        "BSL5 padrao": 420751,
+        "rival": 406341,
+        "change_percent": 3.5,
+        "BSL5_smaller_in": 0
+      },
+      "progressive": {
+        "files": 3,
+        "BSL5 padrao": 280214,
+        "rival": 350501,
+        "change_percent": -20.1,
+        "BSL5_smaller_in": 3
+      }
+    },
+    "best PAQ, not measured for": [
+      "png-4"
+    ],
+    "best PAQ, the other files": {
+      "files": 66,
+      "BSL5 padrao": 5626556,
+      "rival": 5145927,
+      "change_percent": 9.3,
+      "BSL5_smaller_in": 10
+    },
+    "best PAQ, by type": {
+      "program": {
+        "files": 8,
+        "BSL5 padrao": 825481,
+        "rival": 698426,
+        "change_percent": 18.2,
+        "BSL5_smaller_in": 0
+      },
+      "code": {
+        "files": 8,
+        "BSL5 padrao": 40512,
+        "rival": 36212,
+        "change_percent": 11.9,
+        "BSL5_smaller_in": 0
+      },
+      "text": {
+        "files": 8,
+        "BSL5 padrao": 134514,
+        "rival": 116158,
+        "change_percent": 15.8,
+        "BSL5_smaller_in": 0
+      },
+      "data": {
+        "files": 8,
+        "BSL5 padrao": 53012,
+        "rival": 44855,
+        "change_percent": 18.2,
+        "BSL5_smaller_in": 0
+      },
+      "png": {
+        "files": 7,
+        "BSL5 padrao": 372998,
+        "rival": 524943,
+        "change_percent": -28.9,
+        "BSL5_smaller_in": 7
+      },
+      "jpeg": {
+        "files": 8,
+        "BSL5 padrao": 700965,
+        "rival": 756842,
+        "change_percent": -7.4,
+        "BSL5_smaller_in": 3
+      },
+      "sound": {
+        "files": 3,
+        "BSL5 padrao": 92886,
+        "rival": 86461,
+        "change_percent": 7.4,
+        "BSL5_smaller_in": 0
+      },
+      "font": {
+        "files": 8,
+        "BSL5 padrao": 1016966,
+        "rival": 888816,
+        "change_percent": 14.4,
+        "BSL5_smaller_in": 0
+      },
+      "package": {
+        "files": 8,
+        "BSL5 padrao": 2389222,
+        "rival": 1993214,
+        "change_percent": 19.9,
+        "BSL5_smaller_in": 0
+      }
+    },
+    "JPEG XL": {
+      "files": 8,
+      "BSL5 padrao": 700965,
+      "rival": 788473,
+      "change_percent": -11.1,
+      "BSL5_smaller_in": 8
+    },
+    "FLAC": {
+      "files": 3,
+      "BSL5 padrao": 92886,
+      "rival": 129944,
+      "change_percent": -28.5,
+      "BSL5_smaller_in": 3
+    },
+    "precomp + XZ, PNG": {
+      "files": 8,
+      "BSL5 padrao": 395955,
+      "rival": 781020,
+      "change_percent": -49.3,
+      "BSL5_smaller_in": 8
+    },
+    "precomp + XZ, JPEG": {
+      "files": 8,
+      "BSL5 padrao": 700965,
+      "rival": 770944,
+      "change_percent": -9.1,
+      "BSL5_smaller_in": 8
+    }
+  },
+  "canterbury_round_trip_s": {
+    "BSL5 padrao": 5.6,
+    "XZ 9e": 2.4,
+    "paq8px -8": 766.0
+  }
+}

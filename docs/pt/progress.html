@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-YuRQ4nuJ0uF0ixaggZuwo3yVDxI5myY9Vvw+RHwMG8k='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Como o projeto está indo | Neckermen Research Lab</title><meta name="description" content="Atualizado em 27 de dezembro de 2026. O que avançou, o que falhou e o que vem a seguir.">
+<meta property="og:title" content="Como o projeto está indo | Neckermen Research Lab"><meta property="og:description" content="Atualizado em 27 de dezembro de 2026. O que avançou, o que falhou e o que vem a seguir."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/docs/assets/share-pt.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://neckermen.github.io/Neckermen-Research/docs/en/progress.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/docs/pt/progress.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav aria-label="Menu principal"><a href="index.html#archive">Acervo</a><a href="method.html">Método</a><a href="learn.html">Aprender</a><a href="progress.html">Andamento</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../en/progress.html" lang="en" hreflang="en">English</a><button type="button" id="theme">Tema</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html">Neckermen Research Lab</a> / Como o projeto está indo</p><h1>Como o projeto está indo</h1><div class="lead"><p>Atualizado em 27 de dezembro de 2026. O que avançou, o que falhou e o que vem a seguir.</p></div></header>
+<div class="cols"><nav class="toc" aria-label="Nesta página"><p>Nesta página</p><ol><li><a href="#o-que-mais-avançou">O que mais avançou</a></li><li><a href="#o-que-mudou-no-acervo">O que mudou no acervo</a></li><li><a href="#o-que-não-deu-certo">O que não deu certo</a></li><li><a href="#o-que-vem-a-seguir">O que vem a seguir</a></li></ol></nav><div class="text"><details class="sec" id="o-que-mais-avançou" open><summary><h2>O que mais avançou</h2></summary><div class="prose"><p><strong>A linha de compressão BSL.</strong> Quatro versões compactaram os mesmos 86 arquivos, que somavam 10.542.757 bytes:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th class="left">Versão</th>
+<th class="right">Bytes</th>
+<th class="right">Contra o XZ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left">BSL2</td>
+<td class="right">3.553.629</td>
+<td class="right">+23,2%</td>
+</tr>
+<tr>
+<td class="left">BSL3</td>
+<td class="right">3.420.128</td>
+<td class="right">+18,6%</td>
+</tr>
+<tr>
+<td class="left">BSL4</td>
+<td class="right">2.854.477</td>
+<td class="right">−1,0%</td>
+</tr>
+<tr>
+<td class="left">BSL5</td>
+<td class="right">2.236.278</td>
+<td class="right">−22,5%</td>
+</tr>
+</tbody>
+</table></div>
+<p>O salto veio de uma mudança de ideia. As primeiras versões reorganizavam os bytes e chamavam um compressor pronto. O <a href="NKR-EXP-007.html">BSL5</a> prevê cada bit a partir do que já leu.</p>
+<p>Em uma <a href="NKR-EXP-008.html">prova cega com 67 arquivos públicos</a>, o BSL5 ficou 41,1% abaixo do XZ. Ele não é o melhor do mundo: o PAQ fez o arquivo menor em 55 deles. O BSL5 venceu em imagens PNG e JPEG progressivo, e é mais de cem vezes mais rápido que o PAQ.</p></div></details><details class="sec" id="o-que-mudou-no-acervo" open><summary><h2>O que mudou no acervo</h2></summary><div class="prose"><ul>
+<li>O acervo agora tem estudos de <a href="NKR-PRP-007.html">física computacional</a> e de <a href="NKR-PRP-008.html">teoria da informação</a>.</li>
+<li>A <a href="learn.html">página de ensino</a> tem cinco experimentos interativos.</li>
+<li>O <a href="method.html">método</a> está escrito, e todos os programas <a href="reproductions.html">rodaram de novo em outros ambientes</a>.</li>
+<li>Testes, links e privacidade são conferidos automaticamente a cada mudança.</li>
+</ul></div></details><details class="sec" id="o-que-não-deu-certo" open><summary><h2>O que não deu certo</h2></summary><div class="prose"><ul>
+<li>Começar o BSL5 com pesos treinados economizou no máximo 0,05%. Não compensou.</li>
+<li>Trocar a contagem de um contexto pelo último byte visto deixou os arquivos 2,1% maiores.</li>
+<li>Dois estudos deram outros tamanhos com outras versões de bibliotecas. As conclusões se mantiveram, os números não. Os dois foram corrigidos.</li>
+<li>O BSL5 é lento: extrai dezenas de vezes mais devagar que o XZ.</li>
+</ul></div></details><details class="sec" id="o-que-vem-a-seguir" open><summary><h2>O que vem a seguir</h2></summary><div class="prose"><ul>
+<li>Uma revisão das demonstrações e do BSL5 por especialistas. Ninguém de fora do projeto fez isso ainda.</li>
+<li>Um corpus público maior, com arquivos de uso doméstico e não só pacotes de programas.</li>
+<li>Uma auditoria de segurança do leitor do BSL5 antes que alguém o use com arquivos desconhecidos.</li>
+<li>Uma resposta para a <a href="NKR-HYP-001.html">hipótese aberta</a> sobre pares de operações que só funcionam juntas.</li>
+</ul></div></details></div></div></article>
+</main>
+<footer><p>Mantido por Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.pt-BR.md">Como citar</a></p></footer>
+</body>
+</html>

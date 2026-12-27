@@ -1,0 +1,21 @@
+{
+  "id": "NKR-PRP-008",
+  "order": 20,
+  "field": "info",
+  "subfield": "bounds",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-26",
+  "title": {
+    "en": "No compressor shortens everything",
+    "pt": "Nenhum compressor encurta tudo"
+  },
+  "question": {
+    "en": "Can a perfect compressor shrink any file?",
+    "pt": "Um compressor perfeito consegue encolher qualquer arquivo?"
+  },
+  "answer": {
+    "en": "No. At most 0.4% of the files of a given size can lose even one byte.",
+    "pt": "Não. No máximo 0,4% dos arquivos de um mesmo tamanho podem perder um byte que seja."
+  }
+}

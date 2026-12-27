@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-YuRQ4nuJ0uF0ixaggZuwo3yVDxI5myY9Vvw+RHwMG8k='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BSL5 contra os rivais mais fortes | Neckermen Research Lab</title><meta name="description" content="Como o BSL5 se compara a PAQ, cmix e ferramentas especializadas? O PAQ faz arquivos menores na maioria dos casos. O BSL5 vence em imagens PNG e JPEG progressivo, e é mais de cem vezes mais rápido.">
+<meta property="og:title" content="BSL5 contra os rivais mais fortes | Neckermen Research Lab"><meta property="og:description" content="Como o BSL5 se compara a PAQ, cmix e ferramentas especializadas? O PAQ faz arquivos menores na maioria dos casos. O BSL5 vence em imagens PNG e JPEG progressivo, e é mais de cem vezes mais rápido."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/docs/assets/share-pt.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://neckermen.github.io/Neckermen-Research/docs/en/NKR-EXP-008.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/docs/pt/NKR-EXP-008.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav aria-label="Menu principal"><a href="index.html#archive">Acervo</a><a href="method.html">Método</a><a href="learn.html">Aprender</a><a href="progress.html">Andamento</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../en/NKR-EXP-008.html" lang="en" hreflang="en">English</a><button type="button" id="theme">Tema</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html#archive">Acervo</a> / Compressão de dados / NKR-EXP-008</p><h1>BSL5 contra os rivais mais fortes</h1><p class="ask">Como o BSL5 se compara a PAQ, cmix e ferramentas especializadas?</p><p class="answer">O PAQ faz arquivos menores na maioria dos casos. O BSL5 vence em imagens PNG e JPEG progressivo, e é mais de cem vezes mais rápido.</p>
+<p class="state"><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><strong>Medido.</strong> Medições próprias de técnicas conhecidas. Registrado em 27 de dezembro de 2026. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-008/README.pt-BR.md">Fonte no GitHub</a></p></header>
+<div class="cols"><nav class="toc" aria-label="Neste estudo"><p>Neste estudo</p><ol><li><a href="#resumo">Resumo</a></li><li><a href="#problema">Problema</a></li><li><a href="#fundamentação">Fundamentação</a></li><li><a href="#evidência">Evidência</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#limitações">Limitações</a></li><li><a href="#questões-abertas">Questões abertas</a></li><li><a href="#referências">Referências</a></li></ol></nav><div class="text"><details class="sec" id="resumo" open><summary><h2>Resumo</h2></summary><div class="prose"><p>O BSL5 é da mesma família que o PAQ e o cmix, os programas de referência quando o objetivo é o menor arquivo. Comparamos os três em duas coleções padrão, e o BSL5 com o PAQ em 67 arquivos públicos, escolhidos por uma regra publicada antes. O PAQ prevê melhor: fez o arquivo menor em 55 dos 67 casos. O BSL5 venceu onde abre um formato que o PAQ não abre, ou abre melhor: PNG e JPEG progressivo. Também é mais de cem vezes mais rápido.</p></div></details><figure class="chart"><svg xmlns="http://www.w3.org/2000/svg" class="small" viewBox="-16 -10 472 428" role="img" aria-label="Tamanho no BSL5 contra o melhor do PAQ" font-family="Archivo, Helvetica, Arial, sans-serif"><title>Tamanho no BSL5 contra o melhor do PAQ</title><rect x="-16" y="-10" width="472" height="428" fill="var(--bg)"/><text x="0.0" y="22.0" font-size="17" fill="var(--ink)" text-anchor="start" font-weight="600">Tamanho no BSL5 contra o melhor do PAQ</text><text x="281.5" y="66.0" font-size="13" fill="var(--main)" text-anchor="end" font-weight="600">BSL5 é menor</text><text x="301.5" y="66.0" font-size="13" fill="var(--alt)" text-anchor="start" font-weight="600">BSL5 é maior</text><text x="0.0" y="108.0" font-size="15" fill="var(--ink)" text-anchor="start" font-weight="400">PNG</text><rect x="166.0" y="92" width="125.5" height="22" fill="var(--main)"/><text x="158.0" y="108.0" font-size="14" fill="var(--ink)" text-anchor="end" font-weight="600">−28,9%</text><text x="0.0" y="142.0" font-size="15" fill="var(--ink)" text-anchor="start" font-weight="400">JPEG</text><rect x="259.4" y="126" width="32.1" height="22" fill="var(--main)"/><text x="251.4" y="142.0" font-size="14" fill="var(--ink)" text-anchor="end" font-weight="600">−7,4%</text><text x="0.0" y="176.0" font-size="15" fill="var(--ink)" text-anchor="start" font-weight="400">Som</text><rect x="291.5" y="160" width="32.1" height="22" fill="var(--alt)"/><text x="331.7" y="176.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="600">+7,4%</text><text x="0.0" y="210.0" font-size="15" fill="var(--ink)" text-anchor="start" font-weight="400">Código</text><rect x="291.5" y="194" width="51.7" height="22" fill="var(--alt)"/><text x="351.2" y="210.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="600">+11,9%</text><text x="0.0" y="244.0" font-size="15" fill="var(--ink)" text-anchor="start" font-weight="400">Fontes</text><rect x="291.5" y="228" width="62.6" height="22" fill="var(--alt)"/><text x="362.1" y="244.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="600">+14,4%</text><text x="0.0" y="278.0" font-size="15" fill="var(--ink)" text-anchor="start" font-weight="400">Texto</text><rect x="291.5" y="262" width="68.6" height="22" fill="var(--alt)"/><text x="368.2" y="278.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="600">+15,8%</text><text x="0.0" y="312.0" font-size="15" fill="var(--ink)" text-anchor="start" font-weight="400">Programas</text><rect x="291.5" y="296" width="79.1" height="22" fill="var(--alt)"/><text x="378.6" y="312.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="600">+18,2%</text><text x="0.0" y="346.0" font-size="15" fill="var(--ink)" text-anchor="start" font-weight="400">Dados</text><rect x="291.5" y="330" width="79.1" height="22" fill="var(--alt)"/><text x="378.6" y="346.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="600">+18,2%</text><text x="0.0" y="380.0" font-size="15" fill="var(--ink)" text-anchor="start" font-weight="400">Pacotes</text><rect x="291.5" y="364" width="86.5" height="22" fill="var(--alt)"/><text x="386.0" y="380.0" font-size="14" fill="var(--ink)" text-anchor="start" font-weight="600">+19,9%</text><line x1="291.5" x2="291.5" y1="84" y2="398" stroke="var(--ink)" stroke-width="1.5"/></svg></figure><details class="sec" id="problema" open><summary><h2>Problema</h2></summary><div class="prose"><p>O estudo <a href="NKR-EXP-007.html">NKR-EXP-007</a> deixou de fora os parentes mais próximos do BSL5 e usou arquivos privados. Como ele se sai contra eles, em arquivos que qualquer pessoa pode baixar?</p></div></details><details class="sec" id="fundamentação" open><summary><h2>Fundamentação</h2></summary><div class="prose"><p>Todos esses programas preveem um bit por vez e misturam muitos palpites. PAQ e cmix usam muito mais palpites por bit, por isso demoram muito mais. As ferramentas especializadas conhecem um só formato: o JPEG XL reempacota imagens JPEG e o FLAC guarda som. Um arquivo já comprimido precisa primeiro ser aberto e depois refeito idêntico, e cada programa consegue abrir coisas diferentes.</p></div></details><details class="sec" id="evidência" open><summary><h2>Evidência</h2></summary><div class="prose"><p><strong>Prova cega.</strong> O <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/corpus/PROTOCOL.pt-BR.md">protocolo</a> foi publicado primeiro. O identificador daquele commit decidiu depois a ordem dos arquivos. Tamanhos em bytes, 67 arquivos, 15.525.303 no original:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th class="left">Programa</th>
+<th class="right">Bytes</th>
+<th class="right">BSL5 contra ele</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left">BSL5 <code>maximo</code></td>
+<td class="right">5.507.946</td>
+<td class="right"></td>
+</tr>
+<tr>
+<td class="left"><strong>BSL5 <code>padrao</code></strong></td>
+<td class="right"><strong>5.649.513</strong></td>
+<td class="right"></td>
+</tr>
+<tr>
+<td class="left">paq8px v218, -8</td>
+<td class="right">5.746.090</td>
+<td class="right">−1,7%</td>
+</tr>
+<tr>
+<td class="left">precomp e depois XZ</td>
+<td class="right">7.856.480</td>
+<td class="right">−28,1%</td>
+</tr>
+<tr>
+<td class="left">ZPAQ, -m5</td>
+<td class="right">9.326.970</td>
+<td class="right">−39,4%</td>
+</tr>
+<tr>
+<td class="left">XZ, nível 9e</td>
+<td class="right">9.585.204</td>
+<td class="right">−41,1%</td>
+</tr>
+<tr>
+<td class="left">Brotli 11</td>
+<td class="right">9.603.094</td>
+<td class="right">−41,2%</td>
+</tr>
+<tr>
+<td class="left">Zstandard 22</td>
+<td class="right">9.819.308</td>
+<td class="right">−42,5%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Coleções padrão.</strong> As linhas com "publicado" trazem números dos próprios autores. As outras foram medidas aqui.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th class="left">Coleção e programa</th>
+<th class="right">Bytes</th>
+<th class="right">BSL5 contra ele</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left">Canterbury, BSL5 <code>padrao</code></td>
+<td class="right">353.255</td>
+<td class="right"></td>
+</tr>
+<tr>
+<td class="left">Canterbury, paq8px v218 -8</td>
+<td class="right">301.464</td>
+<td class="right">+17,2%</td>
+</tr>
+<tr>
+<td class="left">Canterbury, cmix v21, publicado</td>
+<td class="right">291.395</td>
+<td class="right">+21,2%</td>
+</tr>
+<tr>
+<td class="left">Canterbury, XZ 9e</td>
+<td class="right">493.080</td>
+<td class="right">−28,4%</td>
+</tr>
+<tr>
+<td class="left">Silesia, BSL5 <code>padrao</code></td>
+<td class="right">35.567.209</td>
+<td class="right"></td>
+</tr>
+<tr>
+<td class="left">Silesia, paq8px v218 -12L, publicado</td>
+<td class="right">27.541.219</td>
+<td class="right">+29,1%</td>
+</tr>
+<tr>
+<td class="left">Silesia, precomp e cmix v21, publicado</td>
+<td class="right">28.261.094</td>
+<td class="right">+25,9%</td>
+</tr>
+<tr>
+<td class="left">Silesia, XZ 9e</td>
+<td class="right">48.456.004</td>
+<td class="right">−26,6%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Todo arquivo medido aqui foi recuperado byte a byte. Na prova cega, o paq8px rodou nas máquinas do GitHub. Todo o resto rodou aqui e lá, e todos os tamanhos bateram. Nosso total do paq8px na Canterbury é o mesmo que os autores publicam.</p></div></details><details class="sec" id="resultados" open><summary><h2>Resultados</h2></summary><div class="prose"><p><strong>A pequena vantagem sobre o paq8px engana.</strong> Ela vem só dos arquivos PNG. Sem eles, o BSL5 fica 13,3% maior.</p>
+<p><strong>Um rival mais justo muda o quadro.</strong> O paq8px só reabre um PNG quando consegue refazê-lo com a biblioteca zlib comum, e aqui ele quase não os diminuiu. Por isso, depois da prova, deixamos o precomp abrir os arquivos primeiro e entregamos o resultado ao paq8px. Ficando com o melhor dos dois em cada arquivo, o PAQ passa à frente no total: o BSL5 fica 9,3% maior nos 66 arquivos medidos. Nos PNG, o BSL5 continua 28,9% menor e vence em todos os 7.</p>
+<p><strong>No JPEG, abrir decide.</strong> Nos 5 arquivos JPEG comuns, que os dois abrem, o paq8px vence sempre, por 3,5% no total. Nos 3 progressivos, que ele guarda quase como estão, o BSL5 fica 20,1% menor.</p>
+<p><strong>Contra as ferramentas especializadas, o BSL5 venceu.</strong> Ficou 11,1% menor que o JPEG XL em 8 arquivos JPEG e 28,5% menor que o FLAC em 3 sons. Essas ferramentas foram feitas para abrir rápido, o que o BSL5 não faz.</p>
+<p><strong>Tempo.</strong> Compactar e restaurar a Canterbury levou 5,6 segundos com o BSL5, 2,4 com o XZ e 766 com o paq8px, na mesma máquina, com duas linhas de execução.</p></div></details><details class="sec" id="limitações" open><summary><h2>Limitações</h2></summary><div class="prose"><p>São no máximo oito arquivos de cada tipo e só três sons, pouco para generalizar. O PyPI guarda programas, não arquivos de uso doméstico. O cmix pede 32 GB de memória e não coube na nossa máquina, então os números dele são os publicados. Os números da Silesia publicados para o paq8px usam um ajuste mais forte que o que rodamos. A combinação de precomp com paq8px não estava no protocolo e não foi medida em png-4, que se abre em um conteúdo muito grande. Um pacote novo pode conter arquivos antigos.</p></div></details><details class="sec" id="questões-abertas" open><summary><h2>Questões abertas</h2></summary><div class="prose"><ul>
+<li>Quanto o BSL5 ganharia com mais palpites por bit, e a que custo de tempo?</li>
+<li>Se o paq8px conseguisse abrir estes PNG como imagens, também venceria ali?</li>
+</ul></div></details><details class="sec" id="referências" open><summary><h2>Referências</h2></summary><div class="prose"><ul>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/corpus/PROTOCOL.pt-BR.md">Protocolo</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/corpus/manifest.json">lista de arquivos</a> e <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/comparison_results.json">tamanho de cada arquivo</a></li>
+<li><a href="https://github.com/hxim/paq8px">paq8px, com as medições dos autores</a></li>
+<li><a href="https://www.byronknoll.com/cmix.html">B. Knoll. cmix, com as medições do autor</a></li>
+<li><a href="https://github.com/schnaader/precomp-cpp">Precomp</a>, <a href="https://github.com/zpaq/zpaq">ZPAQ</a>, <a href="https://github.com/pfalcon/canterbury-corpus">coleção Canterbury</a> e <a href="https://github.com/MiloszKrajewski/SilesiaCorpus">coleção Silesia</a></li>
+</ul></div></details><details class="sec" id="check" open><summary><h2>Rodar a verificação</h2></summary><div class="prose"><p>Este programa recalcula os números citados aqui. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-008/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-008/results.json">resultados salvos</a>.</p><pre><code>python studies/NKR-EXP-008/verify.py</code></pre></div></details></div></div>
+<nav class="near" aria-label="Outros estudos"><a class="prev" href="NKR-EXP-007.html"><span>Anterior</span>BSL5: aprender enquanto lê</a><a class="next" href="NKR-EXP-004.html"><span>Próximo</span>Uma amostra ruim no meio</a></nav></article>
+</main>
+<footer><p>Mantido por Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.pt-BR.md">Como citar</a></p></footer>
+</body>
+</html>

@@ -240,6 +240,66 @@
   }
  },
  {
+  "id": "NKR-PRP-007",
+  "field": "phys",
+  "subfield": "sim",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-26",
+  "title": {
+   "en": "The spring that gains energy by itself",
+   "pt": "A mola que ganha energia sozinha"
+  },
+  "question": {
+   "en": "Why does a simulated spring swing wider and wider?",
+   "pt": "Por que uma mola simulada balança cada vez mais?"
+  },
+  "answer": {
+   "en": "The method adds energy at every step. Using the new speed instead of the old one stops the growth.",
+   "pt": "O método cria energia a cada passo. Usar a velocidade nova, e não a antiga, acaba com o crescimento."
+  }
+ },
+ {
+  "id": "NKR-PRP-008",
+  "field": "info",
+  "subfield": "bounds",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-26",
+  "title": {
+   "en": "No compressor shortens everything",
+   "pt": "Nenhum compressor encurta tudo"
+  },
+  "question": {
+   "en": "Can a perfect compressor shrink any file?",
+   "pt": "Um compressor perfeito consegue encolher qualquer arquivo?"
+  },
+  "answer": {
+   "en": "No. At most 0.4% of the files of a given size can lose even one byte.",
+   "pt": "Não. No máximo 0,4% dos arquivos de um mesmo tamanho podem perder um byte que seja."
+  }
+ },
+ {
+  "id": "NKR-PRP-009",
+  "field": "info",
+  "subfield": "cost",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-26",
+  "title": {
+   "en": "The price of a wrong guess",
+   "pt": "O preço de um palpite errado"
+  },
+  "question": {
+   "en": "How much does it cost to believe the wrong chance?",
+   "pt": "Quanto custa acreditar na chance errada?"
+  },
+  "answer": {
+   "en": "Always something, never a gain. Learning the right chance on the way costs only a few bits.",
+   "pt": "Sempre alguma coisa, nunca um ganho. Aprender a chance certa no caminho custa poucos bits."
+  }
+ },
+ {
   "id": "NKR-EXP-001",
   "field": "comp",
   "subfield": "codec",
@@ -300,6 +360,46 @@
   }
  },
  {
+  "id": "NKR-EXP-007",
+  "field": "comp",
+  "subfield": "codec",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-25",
+  "title": {
+   "en": "BSL5: learning while reading",
+   "pt": "BSL5: aprender enquanto lê"
+  },
+  "question": {
+   "en": "Is predicting every bit better than choosing the best transform?",
+   "pt": "Prever cada bit rende mais que escolher a melhor transformação?"
+  },
+  "answer": {
+   "en": "In size, yes: 22.5% below XZ on 86 files never opened before. In exchange, it extracts tens of times more slowly.",
+   "pt": "No tamanho, sim: 22,5% abaixo do XZ em 86 arquivos nunca abertos antes. Em troca, extrai dezenas de vezes mais devagar."
+  }
+ },
+ {
+  "id": "NKR-EXP-008",
+  "field": "comp",
+  "subfield": "codec",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-27",
+  "title": {
+   "en": "BSL5 against its strongest rivals",
+   "pt": "BSL5 contra os rivais mais fortes"
+  },
+  "question": {
+   "en": "How does BSL5 compare with PAQ, cmix and specialised tools?",
+   "pt": "Como o BSL5 se compara a PAQ, cmix e ferramentas especializadas?"
+  },
+  "answer": {
+   "en": "PAQ makes smaller files in most cases. BSL5 wins on PNG images and progressive JPEG, and is over a hundred times faster.",
+   "pt": "O PAQ faz arquivos menores na maioria dos casos. O BSL5 vence em imagens PNG e JPEG progressivo, e é mais de cem vezes mais rápido."
+  }
+ },
+ {
   "id": "NKR-EXP-004",
   "field": "comp",
   "subfield": "limits",
@@ -335,8 +435,8 @@
    "pt": "Com oito sensores intercalados, quantas posições atrás olhar?"
   },
   "answer": {
-   "en": "Eight. It cut the size by 72.6%, while one position back made it worse.",
-   "pt": "Oito. Isso reduziu o tamanho em 72,6%, e uma posição atrás piorou."
+   "en": "Eight. It cut the size by about 70%, while one position back made it worse.",
+   "pt": "Oito. Isso reduziu o tamanho em cerca de 70%, e uma posição atrás piorou."
   }
  }
 ]

@@ -5,7 +5,7 @@
 
 **Com oito sensores intercalados, quantas posições atrás olhar?**
 
-Oito. Isso reduziu o tamanho em 72,6%, e uma posição atrás piorou.
+Oito. Isso reduziu o tamanho em cerca de 70%, e uma posição atrás piorou.
 
 Medido. Medições próprias de técnicas conhecidas. Registrado em 24 de dezembro de 2026.
 
@@ -13,7 +13,7 @@ Medido. Medições próprias de técnicas conhecidas. Registrado em 24 de dezemb
 <!-- /head -->
 
 ## Resumo
-Oito sensores se revezam escrevendo um byte cada. Para prever o próximo byte, vale olhar o que veio logo antes? Aquele é de outro sensor. A última leitura do mesmo sensor está oito posições atrás. Olhar para lá reduziu o tamanho comprimido em 72,6%. Olhar uma posição atrás ficou pior do que não fazer nada.
+Oito sensores se revezam escrevendo um byte cada. Para prever o próximo byte, vale olhar o que veio logo antes? Aquele é de outro sensor. A última leitura do mesmo sensor está oito posições atrás. Olhar para lá reduziu o tamanho comprimido em 72,6% com a zlib-ng e em 69,7% com a zlib clássica. Olhar uma posição atrás ficou pior do que não fazer nada.
 
 ## Problema
 Quando dados de várias fontes estão intercalados, com qual byte anterior vale a pena comparar, e faz diferença separar as fontes antes?
@@ -24,7 +24,7 @@ Para uma distância d, troque cada byte pela diferença em relação ao byte d p
 Cada sensor simulado varia −1, 0 ou +1 com chances iguais a cada leitura. Isso carrega log₂ 3 ≈ 1,585 bit por byte, então em média nenhum método sem perdas desce muito abaixo de 12.983 bytes nesses arquivos de 65.536 bytes, fora pequenos custos fixos.
 
 ## Evidência
-Mediana do tamanho comprimido em dez arquivos, com zlib no nível 6:
+Mediana do tamanho comprimido em dez arquivos, com zlib-ng 1.3.1 no nível 6:
 
 | Tratamento | Oito sensores | Um sensor | Ruído puro |
 |:--|--:|--:|--:|
@@ -36,7 +36,9 @@ Mediana do tamanho comprimido em dez arquivos, com zlib no nível 6:
 ## Resultados
 Só múltiplos de oito ajudam com oito sensores: 15.684 bytes em 8, 21.823 em 16 e 24.961 em 24. Todas as outras distâncias até 23 ficaram entre 59.982 e 60.712.
 
-**Separar antes ou depois é quase a mesma coisa.** Tire diferenças à distância d e depois separe as d fontes, ou separe primeiro e tire diferenças à distância 1. Os dois resultados podem diferir em no máximo d − 1 bytes, aqueles em que uma nova fonte começa. Em todo o resto, ambos guardam a diferença entre leituras seguidas da mesma fonte. ∎ Nos nossos arquivos a diferença foi de no máximo 7 bytes, e as medianas de tamanho foram iguais.
+**Separar antes ou depois é quase a mesma coisa.** Tire diferenças à distância d e depois separe as d fontes, ou separe primeiro e tire diferenças à distância 1. Os dois resultados podem diferir em no máximo d − 1 bytes, aqueles em que uma nova fonte começa. Em todo o resto, ambos guardam a diferença entre leituras seguidas da mesma fonte. ∎ Nos nossos arquivos a diferença foi de no máximo 7 bytes, e as medianas de tamanho foram iguais, ou distantes 5 bytes com a zlib clássica.
+
+**Os tamanhos dependem da zlib que vem dentro do Python.** Com a zlib clássica 1.3.2, os dados sem tratamento ocupam 52.000 bytes e a diferença 8 atrás ocupa 15.753,5. A melhor distância continua sendo oito. Descobrimos isso ao [repetir o estudo](../../guides/REPRODUCTIONS.pt-BR.md), e [os dois resultados](results.zlib-classic.json) estão salvos.
 
 ## Limitações
 Dados simulados, feitos para que a distância certa exista. Sensores reais podem perder leituras, e um byte perdido desloca o padrão. O formato de imagem PNG usa a mesma ideia desde os anos 1990, comparando cada byte com o de cima. O estudo mede um mecanismo conhecido em outro cenário.

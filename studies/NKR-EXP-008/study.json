@@ -1,0 +1,21 @@
+{
+  "id": "NKR-EXP-008",
+  "order": 18,
+  "field": "comp",
+  "subfield": "codec",
+  "evidence": "measured",
+  "novelty": "own",
+  "date": "2026-12-27",
+  "title": {
+    "en": "BSL5 against its strongest rivals",
+    "pt": "BSL5 contra os rivais mais fortes"
+  },
+  "question": {
+    "en": "How does BSL5 compare with PAQ, cmix and specialised tools?",
+    "pt": "Como o BSL5 se compara a PAQ, cmix e ferramentas especializadas?"
+  },
+  "answer": {
+    "en": "PAQ makes smaller files in most cases. BSL5 wins on PNG images and progressive JPEG, and is over a hundred times faster.",
+    "pt": "O PAQ faz arquivos menores na maioria dos casos. O BSL5 vence em imagens PNG e JPEG progressivo, e é mais de cem vezes mais rápido."
+  }
+}

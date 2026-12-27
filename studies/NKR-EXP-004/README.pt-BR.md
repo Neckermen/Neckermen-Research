@@ -37,7 +37,7 @@ Das 23 posições, só falhou a que cobre a amostra inteira. A 4.096 bytes para 
 A alternativa de blocos pequenos, ligada por padrão, recupera a maior parte da perda, mas ainda termina 56% acima da melhor escolha.
 
 ## Limitações
-Um único bloco sintético, construído para provocar a falha. Ele mostra que a falha existe e não estima com que frequência arquivos reais a provocam. Os tamanhos exatos dependem da versão da biblioteca Zstandard.
+Um único bloco sintético, construído para provocar a falha. Ele mostra que a falha existe e não estima com que frequência arquivos reais a provocam. Os tamanhos exatos dependem da versão da biblioteca Zstandard. Os números acima são da 1.5.5. Com a 1.5.7, o caso que falha ocupa 57.213 bytes em vez de 57.260, e a conclusão é a mesma. Veja as [reproduções](../../guides/REPRODUCTIONS.pt-BR.md).
 
 ## Questões abertas
 - Várias amostras pequenas, espalhadas pelo bloco e com o mesmo tamanho total, evitariam a falha sem custar tempo em arquivos comuns?

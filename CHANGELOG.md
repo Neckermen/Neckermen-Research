@@ -1,5 +1,17 @@
 [Neckermen Research](README.md) / **Archive history** · [Português](CHANGELOG.pt-BR.md)
 
+## 27 December 2026 · BSL5, public blind test and new fields
+
+- **BSL5 joins the archive**, with its code, [report](compression/BSL5_RESEARCH.md) and [study](studies/NKR-EXP-007/README.md). BSL4, which had not been published, comes with it as part of the reader. Older formats did not change.
+- [New study](studies/NKR-EXP-008/README.md) compares BSL5 with PAQ, cmix and specialised tools, on standard corpora and in a [blind test with public files](compression/corpus/PROTOCOL.md). The rule was published before the files were chosen.
+- Two corrections in the BSL5 text: the `rapido` profile stores BSL4 records inside a BSL5 container, and each file carries the first 16 bytes of the SHA-256, not the whole hash.
+- BSL5 now also runs on Linux. One of its tests only worked on Windows and was corrected. The bytes written did not change.
+- [Every checking program was run again](guides/REPRODUCTIONS.md) in other environments. Two studies gave slightly different sizes with other versions of libraries. NKR-EXP-004 and NKR-EXP-005 now say so, and both sets of numbers are saved.
+- Library versions are fixed, with the SHA-256 of each package.
+- Two new fields: [computational physics](studies/NKR-PRP-007/README.md) and information theory, with [NKR-PRP-008](studies/NKR-PRP-008/README.md) and [NKR-PRP-009](studies/NKR-PRP-009/README.md). The results are known and the studies say so.
+- New pages: [method](guides/METHOD.md), [learning by trying](guides/LEARN.md), [progress](guides/PROGRESS.md) and [reproductions](guides/REPRODUCTIONS.md).
+- Pages, links, privacy, studies and compressors are checked automatically at every change.
+
 ## 26 December 2026 · Site security and stability
 
 - Pages now carry a content policy: only this site's own scripts, styles, fonts and images load, and pages cannot send data elsewhere.
@@ -43,6 +55,7 @@ git remote set-url origin https://github.com/Neckermen/Neckermen-Research.git
 
 | Snapshot | Contribution |
 |---|---|
+| [BSL5](compression/BSL5_RESEARCH.md) | A model that learns while it reads, deflate and JPEG inversion, proofs with unseen files |
 | [BSL3](https://github.com/Neckermen/Neckermen-Research/tree/0aa6a7090c2bb538d9db67bb66f57db4f0b0a875) | Multiscale blocks, streaming and synthetic controls |
 | [BSA2 and BSA3](https://github.com/Neckermen/Neckermen-Research/tree/60b28a9edd01f14369c58877e634b9e66cc43e16) | PCM16 prediction and comparison with FLAC |
 | [BSL2](https://github.com/Neckermen/Neckermen-Research/tree/6a3edaed237857fbfbe1c6149a48a320518e0f0a) | Adaptive block transforms and exploratory measurements |

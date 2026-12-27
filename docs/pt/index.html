@@ -13,7 +13,7 @@
 <body>
 <a class="skip" href="#main">Ir para o conteúdo</a>
 <header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
-<nav aria-label="Menu principal"><a href="index.html#archive">Acervo</a><a href="index.html#how">Como ler um registro</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<nav aria-label="Menu principal"><a href="index.html#archive">Acervo</a><a href="method.html">Método</a><a href="learn.html">Aprender</a><a href="progress.html">Andamento</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
 <div class="tools"><a href="../en/index.html" lang="en" hreflang="en">English</a><button type="button" id="theme">Tema</button></div></header>
 <main id="main">
 <section class="hero"><div class="say"><h1>Pesquisa independente em matemática e computação</h1><p>Cada registro diz o que foi provado, o que foi medido e onde o resultado deixa de valer.</p><a class="button" href="#archive">Explore o acervo</a></div>
@@ -409,7 +409,49 @@
 <p>Os dois totais são compatíveis com o que foi observado. Um relato honesto dá a soma do que se conhece junto com a cobertura: “10 unidades, de 2 dos 3 blocos”.</p>
 <p>Se as taxas ficam sempre entre 0 e um máximo m, o total está entre 10 e 10 + m. Esse intervalo usa tudo o que sabemos e não inventa nada.</p></div></details><details class="part"><summary>Limitações</summary><div class="prose"><p>Os números são ilustrativos. Preencher a lacuna com uma média pode ser razoável, mas só se o motivo da ausência não tiver relação com o valor. Um bloco que deixou de informar porque a taxa era incomum quebra essa hipótese.</p></div></details><details class="part"><summary>Referências</summary><div class="prose"><ul>
 <li><a href="https://doi.org/10.1093/biomet/63.3.581">Rubin (1976). Inference and missing data</a></li>
-</ul></div></details></div></div></details></details></div></details><details class="field"><summary><h3>Compressão de dados</h3><span class="n">5 registros</span></summary><div class="subs"><details class="sub" open><summary>Codificadores</summary><details class="study" data-evidence="measured" data-find="nkr-exp-001 bsl2: um arquivo, 24 disfarces reorganizar bytes ajuda um compressor geral? sim contra o zstandard, por 11,85%. não contra o xz nem, em áudio, contra o flac. compressão de dados codificadores medido"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">Reorganizar bytes ajuda um compressor geral?</span><span class="ev">Medido</span></summary><div class="open"><p class="answer">Sim contra o Zstandard, por 11,85%. Não contra o XZ nem, em áudio, contra o FLAC.</p><a class="go" href="NKR-EXP-001.html">Ler o estudo completo</a><span class="id">NKR-EXP-001</span><div class="parts"><details class="part"><summary>Resumo</summary><div class="prose"><p>O BSL2 reorganiza os bytes de um arquivo de 24 maneiras reversíveis, comprime cada versão e fica com a menor. Em oito arquivos reais, superou em 11,85% o compressor geral em que se apoia. Perdeu do XZ por 14,87% e, nas duas gravações de áudio, o FLAC foi muito melhor.</p></div></details><details class="part"><summary>Problema</summary><div class="prose"><p>Os mesmos bytes, vistos por relações aritméticas diferentes, podem revelar padrões que um compressor geral não percebe, com o original sempre recuperado exatamente?</p></div></details><details class="part"><summary>Fundamentação</summary><div class="prose"><p>O arquivo é cortado em blocos de 65.536 bytes. Cada bloco é testado com 24 transformações reversíveis: agrupar bits ou bytes por posição, XOR com a palavra anterior, diferenças entre vizinhos e combinações dessas. Cada versão passa pelo Zstandard no nível 3 e a menor é guardada, ou o bloco original se nada ajudar. Todos os cabeçalhos entram na conta.</p></div></details><details class="part"><summary>Evidência</summary><div class="prose"><p>Tamanho total de oito arquivos reais, que somam 17.282.049 bytes:</p>
+</ul></div></details></div></div></details></details></div></details><details class="field"><summary><h3>Física computacional</h3><span class="n">1 registro</span></summary><div class="subs"><details class="sub" open><summary>Simulação</summary><details class="study" data-evidence="proved" data-find="nkr-prp-007 a mola que ganha energia sozinha por que uma mola simulada balança cada vez mais? o método cria energia a cada passo. usar a velocidade nova, e não a antiga, acaba com o crescimento. física computacional simulação demonstrado"><summary><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><span class="q">Por que uma mola simulada balança cada vez mais?</span><span class="ev">Demonstrado</span></summary><div class="open"><p class="answer">O método cria energia a cada passo. Usar a velocidade nova, e não a antiga, acaba com o crescimento.</p><a class="go" href="NKR-PRP-007.html">Ler o estudo completo</a><span class="id">NKR-PRP-007</span><div class="parts"><details class="part"><summary>Resumo</summary><div class="prose"><p>Uma mola sem atrito deveria balançar para sempre com a mesma energia. A simulação mais direta multiplica a energia por 1 + h² a cada passo de tamanho h, então explode, por menor que seja o passo. Mudar uma palavra da receita resolve: ande com a velocidade que acabou de ser atualizada.</p></div></details><details class="part"><summary>Problema</summary><div class="prose"><p>Como simular um movimento por muito tempo sem que o próprio método crie ou destrua energia?</p></div></details><details class="part"><summary>Fundamentação</summary><div class="prose"><p>Seja q a posição e p a velocidade, em unidades em que massa e rigidez valem 1. A mola obedece a q′ = p e p′ = −q, e q² + p² nunca muda. A menos de um fator dois, essa é a energia.</p>
+<p>O computador avança em passos de tamanho h. O método de Euler usa os valores antigos nas duas linhas: q⁺ = q + hp e p⁺ = p − hq. A versão simplética atualiza primeiro a velocidade e já a usa: p⁺ = p − hq e q⁺ = q + hp⁺.</p></div></details><details class="part"><summary>Demonstração</summary><div class="prose"><p><strong>Euler sempre ganha energia.</strong> Abra os quadrados: (q + hp)² + (p − hq)² = (1 + h²)(q² + p²). Os termos cruzados se cancelam. Depois de n passos, a energia foi multiplicada por (1 + h²)ⁿ, que não tem teto. ∎</p>
+<p><strong>A versão simplética conserva outra quantidade.</strong> Tome I = q² + p² − hqp. Substituir p⁺ e q⁺ e juntar os termos devolve exatamente I. Como |qp| ≤ (q² + p²)/2, para h &lt; 2 a energia fica sempre entre I/(1 + h/2) e I/(1 − h/2). Ela oscila, mas não dispara. ∎</p></div></details><details class="part"><summary>Resultados</summary><div class="prose"><p>Com 63 passos por volta, Euler multiplicou a energia por 510 em dez voltas. A versão simplética ficou entre 0,95 e 1,05 da energia inicial durante cem voltas, com o mesmo custo.</p></div></details><details class="part"><summary>Limitações</summary><div class="prose"><p>A quantidade conservada acima vale para a mola ideal. Em outros sistemas a versão simplética conserva a energia só aproximadamente, e para h ≥ 2 o limite deixa de valer. Conservar a energia não garante a posição certa: o relógio da mola simulada também atrasa ou adianta um pouco.</p></div></details><details class="part"><summary>Questões abertas</summary><div class="prose"><ul>
+<li>O que muda quando o atrito é pequeno, mas existe?</li>
+</ul></div></details><details class="part"><summary>Referências</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1017/S0962492902000144">Hairer, Lubich e Wanner (2003). Geometric numerical integration illustrated by the Störmer–Verlet method</a></li>
+<li><a href="https://arxiv.org/abs/0812.0377">Blanes, Casas e Murua (2008). Splitting and composition methods, com esta mesma comparação</a></li>
+</ul></div></details></div></div></details></details></div></details><details class="field"><summary><h3>Teoria da informação</h3><span class="n">2 registros</span></summary><div class="subs"><details class="sub" open><summary>O que não dá para fazer</summary><details class="study" data-evidence="proved" data-find="nkr-prp-008 nenhum compressor encurta tudo um compressor perfeito consegue encolher qualquer arquivo? não. no máximo 0,4% dos arquivos de um mesmo tamanho podem perder um byte que seja. teoria da informação o que não dá para fazer demonstrado"><summary><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><span class="q">Um compressor perfeito consegue encolher qualquer arquivo?</span><span class="ev">Demonstrado</span></summary><div class="open"><p class="answer">Não. No máximo 0,4% dos arquivos de um mesmo tamanho podem perder um byte que seja.</p><a class="go" href="NKR-PRP-008.html">Ler o estudo completo</a><span class="id">NKR-PRP-008</span><div class="parts"><details class="part"><summary>Resumo</summary><div class="prose"><p>Existem menos arquivos curtos do que longos. Um compressor sem perdas não pode dar a mesma saída a dois arquivos, então, para a maioria, não sobra saída mais curta. Isso vale para todo compressor presente e futuro, incluindo o BSL5.</p></div></details><details class="part"><summary>Problema</summary><div class="prose"><p>Quantos arquivos um compressor sem perdas consegue encolher, e quanto?</p></div></details><details class="part"><summary>Fundamentação</summary><div class="prose"><p>Sem perdas quer dizer que a saída determina a entrada. Por isso, duas entradas diferentes precisam de duas saídas diferentes. A pergunta vira uma contagem: quantas saídas curtas existem?</p></div></details><details class="part"><summary>Demonstração</summary><div class="prose"><p><strong>Em bytes inteiros.</strong> Existem 256ⁿ arquivos de n bytes. As saídas com no máximo n − k bytes são 1 + 256 + … + 256ⁿ⁻ᵏ, menos do que (256/255) · 256ⁿ⁻ᵏ. Logo, menos de (256/255)/256ᵏ dos arquivos podem perder k bytes ou mais. ∎</p>
+<p><strong>Na média.</strong> Distribua primeiro as saídas mais curtas, o melhor que qualquer código pode fazer. Para todos os arquivos de n bits, a saída média tem então n − 2 + (n + 2)/2ⁿ bits. Até o compressor perfeito economiza menos de dois bits por arquivo, em média. ∎</p></div></details><details class="part"><summary>Resultados</summary><div class="prose"><div class="table"><table>
+<thead>
+<tr>
+<th class="left">Bytes economizados</th>
+<th class="right">Maior parcela possível de arquivos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left">1 ou mais</td>
+<td class="right">0,392%</td>
+</tr>
+<tr>
+<td class="left">2 ou mais</td>
+<td class="right">0,00153%</td>
+</tr>
+<tr>
+<td class="left">3 ou mais</td>
+<td class="right">0,00000598%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Testamos zlib, bzip2 e XZ em mil arquivos sorteados de 4.096 bytes. Nenhum diminuiu.</p></div></details><details class="part"><summary>Limitações</summary><div class="prose"><p>A contagem trata todos os arquivos de um tamanho como igualmente prováveis. Os arquivos que as pessoas guardam não são: têm repetição, ordem e sentido. Os compressores vivem dessa diferença. O resultado não diz quão pequeno um arquivo em particular pode ficar.</p></div></details><details class="part"><summary>Questões abertas</summary><div class="prose"><ul>
+<li>Como estimar a parcela de arquivos compressíveis de um tipo específico de dado, antes de escolher o compressor?</li>
+</ul></div></details><details class="part"><summary>Referências</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x">Shannon (1948). A Mathematical Theory of Communication</a></li>
+<li><a href="https://mattmahoney.net/dc/dce.html">Mahoney. Data Compression Explained, sobre o argumento da contagem</a></li>
+</ul></div></details></div></div></details></details><details class="sub" open><summary>O custo de um palpite</summary><details class="study" data-evidence="proved" data-find="nkr-prp-009 o preço de um palpite errado quanto custa acreditar na chance errada? sempre alguma coisa, nunca um ganho. aprender a chance certa no caminho custa poucos bits. teoria da informação o custo de um palpite demonstrado"><summary><svg class="mark proved" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="16" height="16"/></svg><span class="q">Quanto custa acreditar na chance errada?</span><span class="ev">Demonstrado</span></summary><div class="open"><p class="answer">Sempre alguma coisa, nunca um ganho. Aprender a chance certa no caminho custa poucos bits.</p><a class="go" href="NKR-PRP-009.html">Ler o estudo completo</a><span class="id">NKR-PRP-009</span><div class="parts"><details class="part"><summary>Resumo</summary><div class="prose"><p>Guardar um evento ao qual você deu chance q custa −log₂ q bits. O esperado sai barato e a surpresa sai cara. Se as chances em que você acredita diferem das reais, você paga a mais, e esse extra nunca é negativo. Um programa que começa sem saber nada e aprende contando paga muito pouco por isso. É a ideia por trás do BSL5.</p></div></details><details class="part"><summary>Problema</summary><div class="prose"><p>Quanto custa codificar com chances erradas, e quanto custa descobrir as certas durante a leitura?</p></div></details><details class="part"><summary>Fundamentação</summary><div class="prose"><p>Uma moeda dá 1 com chance p. Você acredita que a chance é q. Cada 1 custa −log₂ q bits e cada 0 custa −log₂(1 − q), então o custo médio é C(q) = −p log₂ q − (1 − p) log₂(1 − q). Quando q = p, essa é a entropia H(p), a menor média que um código sem perdas alcança em sequências longas.</p></div></details><details class="part"><summary>Demonstração</summary><div class="prose"><p><strong>Acreditar errado nunca compensa.</strong> O extra C(q) − C(p) é igual a −p log₂(q/p) − (1 − p) log₂((1 − q)/(1 − p)). Como log₂ x ≤ (x − 1)/ln 2, o extra é no mínimo −(q − p + p − q)/ln 2 = 0. Ele só é zero quando q = p. ∎</p></div></details><details class="part"><summary>Resultados</summary><div class="prose"><p>Com p = 0,9, a entropia é 0,469 bit por evento. Acreditar em 50% custa 1 bit, mais que o dobro. Acreditar em 10%, o exato oposto, custa 3,005 bits: pior do que não comprimir.</p>
+<p><strong>Aprender é barato.</strong> Uma regra conhecida estima a chance de um 1 como (uns vistos + ½)/(eventos vistos + 1). Em mil eventos com 900 uns, ela gastou 474,3 bits, contra 469,0 de quem já soubesse a chance. Em toda sequência de até 1.000 eventos, o extra nunca passou de ½ log₂ n + 1 bits.</p></div></details><details class="part"><summary>Limitações</summary><div class="prose"><p>Aqui os eventos são independentes e a chance não muda. Em arquivos reais ela muda, e por isso os compressores práticos esquecem o passado distante e misturam muitos palpites. O limite do aprendizado foi conferido aqui até 1.000 eventos. O enunciado geral vem da referência.</p></div></details><details class="part"><summary>Questões abertas</summary><div class="prose"><ul>
+<li>Com que velocidade um contador deve esquecer quando a chance muda sem aviso?</li>
+</ul></div></details><details class="part"><summary>Referências</summary><div class="prose"><ul>
+<li><a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x">Shannon (1948). A Mathematical Theory of Communication</a></li>
+<li><a href="https://doi.org/10.1109/TIT.1981.1056331">Krichevsky e Trofimov (1981). The performance of universal encoding</a></li>
+<li><a href="NKR-EXP-007.html">BSL5: aprender enquanto lê</a></li>
+</ul></div></details></div></div></details></details></div></details><details class="field"><summary><h3>Compressão de dados</h3><span class="n">7 registros</span></summary><div class="subs"><details class="sub" open><summary>Codificadores</summary><details class="study" data-evidence="measured" data-find="nkr-exp-001 bsl2: um arquivo, 24 disfarces reorganizar bytes ajuda um compressor geral? sim contra o zstandard, por 11,85%. não contra o xz nem, em áudio, contra o flac. compressão de dados codificadores medido"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">Reorganizar bytes ajuda um compressor geral?</span><span class="ev">Medido</span></summary><div class="open"><p class="answer">Sim contra o Zstandard, por 11,85%. Não contra o XZ nem, em áudio, contra o FLAC.</p><a class="go" href="NKR-EXP-001.html">Ler o estudo completo</a><span class="id">NKR-EXP-001</span><div class="parts"><details class="part"><summary>Resumo</summary><div class="prose"><p>O BSL2 reorganiza os bytes de um arquivo de 24 maneiras reversíveis, comprime cada versão e fica com a menor. Em oito arquivos reais, superou em 11,85% o compressor geral em que se apoia. Perdeu do XZ por 14,87% e, nas duas gravações de áudio, o FLAC foi muito melhor.</p></div></details><details class="part"><summary>Problema</summary><div class="prose"><p>Os mesmos bytes, vistos por relações aritméticas diferentes, podem revelar padrões que um compressor geral não percebe, com o original sempre recuperado exatamente?</p></div></details><details class="part"><summary>Fundamentação</summary><div class="prose"><p>O arquivo é cortado em blocos de 65.536 bytes. Cada bloco é testado com 24 transformações reversíveis: agrupar bits ou bytes por posição, XOR com a palavra anterior, diferenças entre vizinhos e combinações dessas. Cada versão passa pelo Zstandard no nível 3 e a menor é guardada, ou o bloco original se nada ajudar. Todos os cabeçalhos entram na conta.</p></div></details><details class="part"><summary>Evidência</summary><div class="prose"><p>Tamanho total de oito arquivos reais, que somam 17.282.049 bytes:</p>
 <div class="table"><table>
 <thead>
 <tr>
@@ -513,6 +555,178 @@
 </ul></div></details><details class="part"><summary>Referências</summary><div class="prose"><ul>
 <li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/BSL3_RESEARCH.pt-BR.md">Relatório completo, com cada arquivo e seu hash</a></li>
 <li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl3.py">Código</a> e <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bench_bsl3.py">teste comparativo</a></li>
+</ul></div></details></div></div></details><details class="study" data-evidence="measured" data-find="nkr-exp-007 bsl5: aprender enquanto lê prever cada bit rende mais que escolher a melhor transformação? no tamanho, sim: 22,5% abaixo do xz em 86 arquivos nunca abertos antes. em troca, extrai dezenas de vezes mais devagar. compressão de dados codificadores medido"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">Prever cada bit rende mais que escolher a melhor transformação?</span><span class="ev">Medido</span></summary><div class="open"><p class="answer">No tamanho, sim: 22,5% abaixo do XZ em 86 arquivos nunca abertos antes. Em troca, extrai dezenas de vezes mais devagar.</p><a class="go" href="NKR-EXP-007.html">Ler o estudo completo</a><span class="id">NKR-EXP-007</span><div class="parts"><details class="part"><summary>Resumo</summary><div class="prose"><p>O BSL2 e o BSL3 escolhem uma transformação por bloco e entregam o resultado a um compressor pronto. O BSL5 prevê cada bit a partir do que já leu e grava só a surpresa. Também abre por dentro ZIP, PNG e JPEG e os refaz idênticos. Em três provas com arquivos nunca abertos durante o desenvolvimento, ficou 22,5%, 54,4% e 42,8% menor que o XZ. O preço é o tempo: o leitor repete todas as contas de quem gravou.</p></div></details><details class="part"><summary>Problema</summary><div class="prose"><p>Um modelo que aprende enquanto lê supera a escolha da melhor transformação para cada bloco? Quanto isso custa em tempo e memória?</p></div></details><details class="part"><summary>Fundamentação</summary><div class="prose"><p>Cada contexto é uma pergunta sobre o passado, como "quais foram os dois últimos bytes?" ou "o que havia no ponto de cima desta imagem?". Cada um dá um palpite sobre o próximo bit. Uma soma com pesos junta os palpites, e os pesos se corrigem a cada bit pelo erro cometido. O leitor faz as mesmas contas e chega aos mesmos pesos, por isso eles não são gravados. A ideia é conhecida como mistura de contextos. Aqui, as listas de contextos foram fixadas com arquivos de desenvolvimento, antes das provas, em sete programas que fazem parte do leitor.</p>
+<p>Um arquivo já comprimido parece ruído. Por isso o BSL5 desfaz a compressão deflate e o código de Huffman dos JPEG, guarda as decisões que não consegue prever e refaz os bytes originais.</p></div></details><details class="part"><summary>Evidência</summary><div class="prose"><p>As regras de escolha dos arquivos e o código foram fixados antes, e cada prova foi aberta uma única vez. Tamanhos em bytes, no perfil <code>padrao</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th class="left">Prova</th>
+<th class="right">Arquivos</th>
+<th class="right">Original</th>
+<th class="right">XZ, nível 9e</th>
+<th class="right">BSL4</th>
+<th class="right">BSL5</th>
+<th class="right">Contra o XZ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left">Arquivos avulsos</td>
+<td class="right">86</td>
+<td class="right">10.542.757</td>
+<td class="right">2.884.556</td>
+<td class="right">2.854.477</td>
+<td class="right"><strong>2.236.278</strong></td>
+<td class="right">−22,5%</td>
+</tr>
+<tr>
+<td class="left">Pastas e pacotes</td>
+<td class="right">28</td>
+<td class="right">29.909.431</td>
+<td class="right">10.488.204</td>
+<td class="right">10.082.411</td>
+<td class="right"><strong>4.784.748</strong></td>
+<td class="right">−54,4%</td>
+</tr>
+<tr>
+<td class="left">Programas e pastas de sons</td>
+<td class="right">20</td>
+<td class="right">8.725.794</td>
+<td class="right">3.835.624</td>
+<td class="right">3.420.198</td>
+<td class="right"><strong>2.195.794</strong></td>
+<td class="right">−42,8%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Todos os arquivos foram recuperados byte a byte.</p></div></details><details class="part"><summary>Resultados</summary><div class="prose"><p>O BSL5 foi o menor em 131 dos 134 arquivos, contra doze configurações de outros métodos e versões. Perdeu por 19 e 3 bytes em dois arquivos já comprimidos em formatos que não abre, e por 13,7% em uma pasta de sons. Essa última perda vinha de um defeito, corrigido depois da prova.</p>
+<p>A primeira linha é a mais parecida com um arquivo qualquer. As outras têm muito ZIP e PNG, que os outros métodos não abrem. Sem abrir fluxos, os pacotes ficam 81,2% maiores, e os arquivos avulsos, 26,6%.</p>
+<p>Em seis arquivos variados, com 8 linhas de execução, o perfil <code>padrao</code> extraiu a 1,6 MB/s e o <code>leve</code> a 3,3 MB/s. O XZ extraiu a 59 MB/s.</p></div></details><details class="part"><summary>Limitações</summary><div class="prose"><p>Os arquivos vêm de programas instalados em uma só máquina, não de uma coleção padrão. A correção feita depois da terceira prova só foi medida nos arquivos que mostraram o defeito. Arquivos grandes pedem de 1,2 a 2 GB de memória. A biblioteca incluída é para Windows de 64 bits. No Linux ela precisa ser compilada, e lá os 38 testes passam. O formato é experimental e o decodificador não passou por auditoria de segurança. Cada arquivo leva só 16 bytes do SHA-256 do original, o bastante para acusar estragos e não para autenticar. O programa de verificação refaz as contas a partir dos tamanhos medidos, sem repetir a compressão, porque os arquivos não são redistribuídos.</p></div></details><details class="part"><summary>Questões abertas</summary><div class="prose"><ul>
+<li>A mesma inversão funciona para Brotli e Zstandard?</li>
+</ul></div></details><details class="part"><summary>Referências</summary><div class="prose"><ul>
+<li><a href="NKR-EXP-008.html">NKR-EXP-008: comparação com PAQ, cmix e ferramentas especializadas</a></li>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/BSL5_RESEARCH.pt-BR.md">Relatório completo, com uso, tabelas e o que não deu certo</a></li>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl5_results.json">Medidas de cada arquivo</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl5.py">código</a> e <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/test_bsl5.py">testes</a></li>
+<li><a href="NKR-PRP-009.html">NKR-PRP-009: por que aprender enquanto lê custa pouco</a></li>
+<li><a href="https://mattmahoney.net/dc/dce.html">M. Mahoney. Data Compression Explained, sobre mistura de contextos</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc1951.html">RFC 1951 (1996). DEFLATE Compressed Data Format</a></li>
+<li><a href="https://arxiv.org/abs/1704.06192">D. R. Horn e outros (2017). Lepton, sobre recompressão de JPEG</a></li>
+</ul></div></details></div></div></details><details class="study" data-evidence="measured" data-find="nkr-exp-008 bsl5 contra os rivais mais fortes como o bsl5 se compara a paq, cmix e ferramentas especializadas? o paq faz arquivos menores na maioria dos casos. o bsl5 vence em imagens png e jpeg progressivo, e é mais de cem vezes mais rápido. compressão de dados codificadores medido"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">Como o BSL5 se compara a PAQ, cmix e ferramentas especializadas?</span><span class="ev">Medido</span></summary><div class="open"><p class="answer">O PAQ faz arquivos menores na maioria dos casos. O BSL5 vence em imagens PNG e JPEG progressivo, e é mais de cem vezes mais rápido.</p><a class="go" href="NKR-EXP-008.html">Ler o estudo completo</a><span class="id">NKR-EXP-008</span><div class="parts"><details class="part"><summary>Resumo</summary><div class="prose"><p>O BSL5 é da mesma família que o PAQ e o cmix, os programas de referência quando o objetivo é o menor arquivo. Comparamos os três em duas coleções padrão, e o BSL5 com o PAQ em 67 arquivos públicos, escolhidos por uma regra publicada antes. O PAQ prevê melhor: fez o arquivo menor em 55 dos 67 casos. O BSL5 venceu onde abre um formato que o PAQ não abre, ou abre melhor: PNG e JPEG progressivo. Também é mais de cem vezes mais rápido.</p></div></details><details class="part"><summary>Problema</summary><div class="prose"><p>O estudo <a href="NKR-EXP-007.html">NKR-EXP-007</a> deixou de fora os parentes mais próximos do BSL5 e usou arquivos privados. Como ele se sai contra eles, em arquivos que qualquer pessoa pode baixar?</p></div></details><details class="part"><summary>Fundamentação</summary><div class="prose"><p>Todos esses programas preveem um bit por vez e misturam muitos palpites. PAQ e cmix usam muito mais palpites por bit, por isso demoram muito mais. As ferramentas especializadas conhecem um só formato: o JPEG XL reempacota imagens JPEG e o FLAC guarda som. Um arquivo já comprimido precisa primeiro ser aberto e depois refeito idêntico, e cada programa consegue abrir coisas diferentes.</p></div></details><details class="part"><summary>Evidência</summary><div class="prose"><p><strong>Prova cega.</strong> O <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/corpus/PROTOCOL.pt-BR.md">protocolo</a> foi publicado primeiro. O identificador daquele commit decidiu depois a ordem dos arquivos. Tamanhos em bytes, 67 arquivos, 15.525.303 no original:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th class="left">Programa</th>
+<th class="right">Bytes</th>
+<th class="right">BSL5 contra ele</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left">BSL5 <code>maximo</code></td>
+<td class="right">5.507.946</td>
+<td class="right"></td>
+</tr>
+<tr>
+<td class="left"><strong>BSL5 <code>padrao</code></strong></td>
+<td class="right"><strong>5.649.513</strong></td>
+<td class="right"></td>
+</tr>
+<tr>
+<td class="left">paq8px v218, -8</td>
+<td class="right">5.746.090</td>
+<td class="right">−1,7%</td>
+</tr>
+<tr>
+<td class="left">precomp e depois XZ</td>
+<td class="right">7.856.480</td>
+<td class="right">−28,1%</td>
+</tr>
+<tr>
+<td class="left">ZPAQ, -m5</td>
+<td class="right">9.326.970</td>
+<td class="right">−39,4%</td>
+</tr>
+<tr>
+<td class="left">XZ, nível 9e</td>
+<td class="right">9.585.204</td>
+<td class="right">−41,1%</td>
+</tr>
+<tr>
+<td class="left">Brotli 11</td>
+<td class="right">9.603.094</td>
+<td class="right">−41,2%</td>
+</tr>
+<tr>
+<td class="left">Zstandard 22</td>
+<td class="right">9.819.308</td>
+<td class="right">−42,5%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Coleções padrão.</strong> As linhas com "publicado" trazem números dos próprios autores. As outras foram medidas aqui.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th class="left">Coleção e programa</th>
+<th class="right">Bytes</th>
+<th class="right">BSL5 contra ele</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left">Canterbury, BSL5 <code>padrao</code></td>
+<td class="right">353.255</td>
+<td class="right"></td>
+</tr>
+<tr>
+<td class="left">Canterbury, paq8px v218 -8</td>
+<td class="right">301.464</td>
+<td class="right">+17,2%</td>
+</tr>
+<tr>
+<td class="left">Canterbury, cmix v21, publicado</td>
+<td class="right">291.395</td>
+<td class="right">+21,2%</td>
+</tr>
+<tr>
+<td class="left">Canterbury, XZ 9e</td>
+<td class="right">493.080</td>
+<td class="right">−28,4%</td>
+</tr>
+<tr>
+<td class="left">Silesia, BSL5 <code>padrao</code></td>
+<td class="right">35.567.209</td>
+<td class="right"></td>
+</tr>
+<tr>
+<td class="left">Silesia, paq8px v218 -12L, publicado</td>
+<td class="right">27.541.219</td>
+<td class="right">+29,1%</td>
+</tr>
+<tr>
+<td class="left">Silesia, precomp e cmix v21, publicado</td>
+<td class="right">28.261.094</td>
+<td class="right">+25,9%</td>
+</tr>
+<tr>
+<td class="left">Silesia, XZ 9e</td>
+<td class="right">48.456.004</td>
+<td class="right">−26,6%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Todo arquivo medido aqui foi recuperado byte a byte. Na prova cega, o paq8px rodou nas máquinas do GitHub. Todo o resto rodou aqui e lá, e todos os tamanhos bateram. Nosso total do paq8px na Canterbury é o mesmo que os autores publicam.</p></div></details><details class="part"><summary>Resultados</summary><div class="prose"><p><strong>A pequena vantagem sobre o paq8px engana.</strong> Ela vem só dos arquivos PNG. Sem eles, o BSL5 fica 13,3% maior.</p>
+<p><strong>Um rival mais justo muda o quadro.</strong> O paq8px só reabre um PNG quando consegue refazê-lo com a biblioteca zlib comum, e aqui ele quase não os diminuiu. Por isso, depois da prova, deixamos o precomp abrir os arquivos primeiro e entregamos o resultado ao paq8px. Ficando com o melhor dos dois em cada arquivo, o PAQ passa à frente no total: o BSL5 fica 9,3% maior nos 66 arquivos medidos. Nos PNG, o BSL5 continua 28,9% menor e vence em todos os 7.</p>
+<p><strong>No JPEG, abrir decide.</strong> Nos 5 arquivos JPEG comuns, que os dois abrem, o paq8px vence sempre, por 3,5% no total. Nos 3 progressivos, que ele guarda quase como estão, o BSL5 fica 20,1% menor.</p>
+<p><strong>Contra as ferramentas especializadas, o BSL5 venceu.</strong> Ficou 11,1% menor que o JPEG XL em 8 arquivos JPEG e 28,5% menor que o FLAC em 3 sons. Essas ferramentas foram feitas para abrir rápido, o que o BSL5 não faz.</p>
+<p><strong>Tempo.</strong> Compactar e restaurar a Canterbury levou 5,6 segundos com o BSL5, 2,4 com o XZ e 766 com o paq8px, na mesma máquina, com duas linhas de execução.</p></div></details><details class="part"><summary>Limitações</summary><div class="prose"><p>São no máximo oito arquivos de cada tipo e só três sons, pouco para generalizar. O PyPI guarda programas, não arquivos de uso doméstico. O cmix pede 32 GB de memória e não coube na nossa máquina, então os números dele são os publicados. Os números da Silesia publicados para o paq8px usam um ajuste mais forte que o que rodamos. A combinação de precomp com paq8px não estava no protocolo e não foi medida em png-4, que se abre em um conteúdo muito grande. Um pacote novo pode conter arquivos antigos.</p></div></details><details class="part"><summary>Questões abertas</summary><div class="prose"><ul>
+<li>Quanto o BSL5 ganharia com mais palpites por bit, e a que custo de tempo?</li>
+<li>Se o paq8px conseguisse abrir estes PNG como imagens, também venceria ali?</li>
+</ul></div></details><details class="part"><summary>Referências</summary><div class="prose"><ul>
+<li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/corpus/PROTOCOL.pt-BR.md">Protocolo</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/corpus/manifest.json">lista de arquivos</a> e <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/comparison_results.json">tamanho de cada arquivo</a></li>
+<li><a href="https://github.com/hxim/paq8px">paq8px, com as medições dos autores</a></li>
+<li><a href="https://www.byronknoll.com/cmix.html">B. Knoll. cmix, com as medições do autor</a></li>
+<li><a href="https://github.com/schnaader/precomp-cpp">Precomp</a>, <a href="https://github.com/zpaq/zpaq">ZPAQ</a>, <a href="https://github.com/pfalcon/canterbury-corpus">coleção Canterbury</a> e <a href="https://github.com/MiloszKrajewski/SilesiaCorpus">coleção Silesia</a></li>
 </ul></div></details></div></div></details></details><details class="sub" open><summary>Escolhas e limites</summary><details class="study" data-evidence="measured" data-find="nkr-exp-004 uma amostra ruim no meio e se a única parte que você olha for a exceção? a transformação errada vence e a saída cresce quase sete vezes. compressão de dados escolhas e limites medido"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">E se a única parte que você olha for a exceção?</span><span class="ev">Medido</span></summary><div class="open"><p class="answer">A transformação errada vence e a saída cresce quase sete vezes.</p><a class="go" href="NKR-EXP-004.html">Ler o estudo completo</a><span class="id">NKR-EXP-004</span><div class="parts"><details class="part"><summary>Resumo</summary><div class="prose"><p>O BSL3 decide como comprimir um bloco de cerca de um milhão de bytes olhando 8.192 bytes no meio dele. Colocamos ruído exatamente ali e deixamos o resto intacto. A escolha deu errado e a saída cresceu de 8.420 para 57.260 bytes, quase sete vezes mais. Deslocando o ruído meia amostra, a escolha volta a ser certa.</p></div></details><details class="part"><summary>Problema</summary><div class="prose"><p>O <a href="NKR-EXP-003.html">NKR-EXP-003</a> avisou que classificar transformações por uma amostra central é um atalho, não uma garantia. Quanto ele pode errar, e quão frágil é?</p></div></details><details class="part"><summary>Fundamentação</summary><div class="prose"><p>O bloco contém a sequência i² + 3i + 1 em inteiros de 64 bits, 1 MiB no total. As segundas diferenças a transformam em uma constante, então uma das transformações a comprime em 100 bytes. Trocamos 8.192 bytes por ruído aleatório em 23 posições diferentes. Em cada uma, comparamos a escolha normal com o teste completo das 30 transformações. O modo opcional de blocos pequenos foi desligado para isolar a escolha.</p></div></details><details class="part"><summary>Evidência</summary><div class="prose"><div class="table"><table>
 <thead>
 <tr>
@@ -540,13 +754,13 @@
 </tbody>
 </table></div>
 <p>Todas as saídas foram decodificadas e coincidiram com o original.</p></div></details><details class="part"><summary>Resultados</summary><div class="prose"><p>Das 23 posições, só falhou a que cobre a amostra inteira. A 4.096 bytes para qualquer lado, metade da amostra continua limpa, e isso bastou para escolher a transformação certa. Neste teste, o atalho só é frágil quando a amostra é totalmente enganosa.</p>
-<p>A alternativa de blocos pequenos, ligada por padrão, recupera a maior parte da perda, mas ainda termina 56% acima da melhor escolha.</p></div></details><details class="part"><summary>Limitações</summary><div class="prose"><p>Um único bloco sintético, construído para provocar a falha. Ele mostra que a falha existe e não estima com que frequência arquivos reais a provocam. Os tamanhos exatos dependem da versão da biblioteca Zstandard.</p></div></details><details class="part"><summary>Questões abertas</summary><div class="prose"><ul>
+<p>A alternativa de blocos pequenos, ligada por padrão, recupera a maior parte da perda, mas ainda termina 56% acima da melhor escolha.</p></div></details><details class="part"><summary>Limitações</summary><div class="prose"><p>Um único bloco sintético, construído para provocar a falha. Ele mostra que a falha existe e não estima com que frequência arquivos reais a provocam. Os tamanhos exatos dependem da versão da biblioteca Zstandard. Os números acima são da 1.5.5. Com a 1.5.7, o caso que falha ocupa 57.213 bytes em vez de 57.260, e a conclusão é a mesma. Veja as <a href="reproductions.html">reproduções</a>.</p></div></details><details class="part"><summary>Questões abertas</summary><div class="prose"><ul>
 <li>Várias amostras pequenas, espalhadas pelo bloco e com o mesmo tamanho total, evitariam a falha sem custar tempo em arquivos comuns?</li>
 </ul></div></details><details class="part"><summary>Referências</summary><div class="prose"><ul>
 <li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl3.py">Código do BSL3</a>, função <code>select</code></li>
 <li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/BSL3_RESEARCH.pt-BR.md">Relatório do BSL3</a></li>
-</ul></div></details></div></div></details><details class="study" data-evidence="measured" data-find="nkr-exp-005 qual vizinho prevê melhor? com oito sensores intercalados, quantas posições atrás olhar? oito. isso reduziu o tamanho em 72,6%, e uma posição atrás piorou. compressão de dados escolhas e limites medido"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">Com oito sensores intercalados, quantas posições atrás olhar?</span><span class="ev">Medido</span></summary><div class="open"><p class="answer">Oito. Isso reduziu o tamanho em 72,6%, e uma posição atrás piorou.</p><a class="go" href="NKR-EXP-005.html">Ler o estudo completo</a><span class="id">NKR-EXP-005</span><div class="parts"><details class="part"><summary>Resumo</summary><div class="prose"><p>Oito sensores se revezam escrevendo um byte cada. Para prever o próximo byte, vale olhar o que veio logo antes? Aquele é de outro sensor. A última leitura do mesmo sensor está oito posições atrás. Olhar para lá reduziu o tamanho comprimido em 72,6%. Olhar uma posição atrás ficou pior do que não fazer nada.</p></div></details><details class="part"><summary>Problema</summary><div class="prose"><p>Quando dados de várias fontes estão intercalados, com qual byte anterior vale a pena comparar, e faz diferença separar as fontes antes?</p></div></details><details class="part"><summary>Fundamentação</summary><div class="prose"><p>Para uma distância d, troque cada byte pela diferença em relação ao byte d posições antes, módulo 256. Os primeiros d bytes ficam como estão. Somar as diferenças de volta, em ordem, recupera o original.</p>
-<p>Cada sensor simulado varia −1, 0 ou +1 com chances iguais a cada leitura. Isso carrega log₂ 3 ≈ 1,585 bit por byte, então em média nenhum método sem perdas desce muito abaixo de 12.983 bytes nesses arquivos de 65.536 bytes, fora pequenos custos fixos.</p></div></details><details class="part"><summary>Evidência</summary><div class="prose"><p>Mediana do tamanho comprimido em dez arquivos, com zlib no nível 6:</p>
+</ul></div></details></div></div></details><details class="study" data-evidence="measured" data-find="nkr-exp-005 qual vizinho prevê melhor? com oito sensores intercalados, quantas posições atrás olhar? oito. isso reduziu o tamanho em cerca de 70%, e uma posição atrás piorou. compressão de dados escolhas e limites medido"><summary><svg class="mark measured" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M2 12h4v6H2zM8 7h4v11H8zM14 2h4v16h-4z"/></svg><span class="q">Com oito sensores intercalados, quantas posições atrás olhar?</span><span class="ev">Medido</span></summary><div class="open"><p class="answer">Oito. Isso reduziu o tamanho em cerca de 70%, e uma posição atrás piorou.</p><a class="go" href="NKR-EXP-005.html">Ler o estudo completo</a><span class="id">NKR-EXP-005</span><div class="parts"><details class="part"><summary>Resumo</summary><div class="prose"><p>Oito sensores se revezam escrevendo um byte cada. Para prever o próximo byte, vale olhar o que veio logo antes? Aquele é de outro sensor. A última leitura do mesmo sensor está oito posições atrás. Olhar para lá reduziu o tamanho comprimido em 72,6% com a zlib-ng e em 69,7% com a zlib clássica. Olhar uma posição atrás ficou pior do que não fazer nada.</p></div></details><details class="part"><summary>Problema</summary><div class="prose"><p>Quando dados de várias fontes estão intercalados, com qual byte anterior vale a pena comparar, e faz diferença separar as fontes antes?</p></div></details><details class="part"><summary>Fundamentação</summary><div class="prose"><p>Para uma distância d, troque cada byte pela diferença em relação ao byte d posições antes, módulo 256. Os primeiros d bytes ficam como estão. Somar as diferenças de volta, em ordem, recupera o original.</p>
+<p>Cada sensor simulado varia −1, 0 ou +1 com chances iguais a cada leitura. Isso carrega log₂ 3 ≈ 1,585 bit por byte, então em média nenhum método sem perdas desce muito abaixo de 12.983 bytes nesses arquivos de 65.536 bytes, fora pequenos custos fixos.</p></div></details><details class="part"><summary>Evidência</summary><div class="prose"><p>Mediana do tamanho comprimido em dez arquivos, com zlib-ng 1.3.1 no nível 6:</p>
 <div class="table"><table>
 <thead>
 <tr>
@@ -583,7 +797,8 @@
 </tr>
 </tbody>
 </table></div></div></details><details class="part"><summary>Resultados</summary><div class="prose"><p>Só múltiplos de oito ajudam com oito sensores: 15.684 bytes em 8, 21.823 em 16 e 24.961 em 24. Todas as outras distâncias até 23 ficaram entre 59.982 e 60.712.</p>
-<p><strong>Separar antes ou depois é quase a mesma coisa.</strong> Tire diferenças à distância d e depois separe as d fontes, ou separe primeiro e tire diferenças à distância 1. Os dois resultados podem diferir em no máximo d − 1 bytes, aqueles em que uma nova fonte começa. Em todo o resto, ambos guardam a diferença entre leituras seguidas da mesma fonte. ∎ Nos nossos arquivos a diferença foi de no máximo 7 bytes, e as medianas de tamanho foram iguais.</p></div></details><details class="part"><summary>Limitações</summary><div class="prose"><p>Dados simulados, feitos para que a distância certa exista. Sensores reais podem perder leituras, e um byte perdido desloca o padrão. O formato de imagem PNG usa a mesma ideia desde os anos 1990, comparando cada byte com o de cima. O estudo mede um mecanismo conhecido em outro cenário.</p></div></details><details class="part"><summary>Questões abertas</summary><div class="prose"><ul>
+<p><strong>Separar antes ou depois é quase a mesma coisa.</strong> Tire diferenças à distância d e depois separe as d fontes, ou separe primeiro e tire diferenças à distância 1. Os dois resultados podem diferir em no máximo d − 1 bytes, aqueles em que uma nova fonte começa. Em todo o resto, ambos guardam a diferença entre leituras seguidas da mesma fonte. ∎ Nos nossos arquivos a diferença foi de no máximo 7 bytes, e as medianas de tamanho foram iguais, ou distantes 5 bytes com a zlib clássica.</p>
+<p><strong>Os tamanhos dependem da zlib que vem dentro do Python.</strong> Com a zlib clássica 1.3.2, os dados sem tratamento ocupam 52.000 bytes e a diferença 8 atrás ocupa 15.753,5. A melhor distância continua sendo oito. Descobrimos isso ao <a href="reproductions.html">repetir o estudo</a>, e <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-005/results.zlib-classic.json">os dois resultados</a> estão salvos.</p></div></details><details class="part"><summary>Limitações</summary><div class="prose"><p>Dados simulados, feitos para que a distância certa exista. Sensores reais podem perder leituras, e um byte perdido desloca o padrão. O formato de imagem PNG usa a mesma ideia desde os anos 1990, comparando cada byte com o de cima. O estudo mede um mecanismo conhecido em outro cenário.</p></div></details><details class="part"><summary>Questões abertas</summary><div class="prose"><ul>
 <li>Qual é a forma mais barata e confiável de achar a distância quando ninguém informa o número de fontes?</li>
 </ul></div></details><details class="part"><summary>Referências</summary><div class="prose"><ul>
 <li><a href="https://www.w3.org/TR/PNG-Filters.html">PNG specification. Filter algorithms</a></li>

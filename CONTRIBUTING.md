@@ -30,7 +30,7 @@ Choose the evidence honestly: `proved`, `refuted`, `measured`, `open` or `exampl
 Then build and check:
 
 ```bash
-python -m pip install markdown
+python -m pip install --require-hashes -r tools/requirements.txt
 python tools/build.py
 python tools/check.py
 ```

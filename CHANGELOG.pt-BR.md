@@ -1,5 +1,17 @@
 [Início](README.pt-BR.md) · [English](CHANGELOG.md)
 
+## 27 de dezembro de 2026 · BSL5, prova cega pública e áreas novas
+
+- **O BSL5 entra no acervo**, com código, [relatório](compression/BSL5_RESEARCH.pt-BR.md) e [estudo](studies/NKR-EXP-007/README.pt-BR.md). O BSL4, que não tinha sido publicado, vem junto como parte do leitor. Os formatos antigos não mudaram.
+- Um [estudo novo](studies/NKR-EXP-008/README.pt-BR.md) compara o BSL5 com PAQ, cmix e ferramentas especializadas, em coleções padrão e em uma [prova cega com arquivos públicos](compression/corpus/PROTOCOL.pt-BR.md). A regra foi publicada antes de os arquivos serem escolhidos.
+- Duas correções no texto do BSL5: o perfil `rapido` guarda registros BSL4 dentro de um contêiner BSL5, e cada arquivo leva os primeiros 16 bytes do SHA-256, não o hash inteiro.
+- O BSL5 agora também roda no Linux. Um dos testes só funcionava no Windows e foi corrigido. Os bytes gravados não mudaram.
+- [Todos os programas de verificação rodaram de novo](guides/REPRODUCTIONS.pt-BR.md) em outros ambientes. Dois estudos deram tamanhos um pouco diferentes com outras versões de bibliotecas. O NKR-EXP-004 e o NKR-EXP-005 agora dizem isso, e os dois conjuntos de números estão salvos.
+- As versões das bibliotecas estão fixadas, com o SHA-256 de cada pacote.
+- Duas áreas novas: [física computacional](studies/NKR-PRP-007/README.pt-BR.md) e teoria da informação, com o [NKR-PRP-008](studies/NKR-PRP-008/README.pt-BR.md) e o [NKR-PRP-009](studies/NKR-PRP-009/README.pt-BR.md). Os resultados são conhecidos, e os estudos dizem isso.
+- Páginas novas: [método](guides/METHOD.pt-BR.md), [aprenda mexendo](guides/LEARN.pt-BR.md), [andamento](guides/PROGRESS.pt-BR.md) e [reproduções](guides/REPRODUCTIONS.pt-BR.md).
+- Páginas, links, privacidade, estudos e compressores são conferidos automaticamente a cada mudança.
+
 ## 26 de dezembro de 2026 · Segurança e estabilidade do site
 
 - As páginas agora têm uma política de conteúdo: só carregam programas, estilos, fontes e imagens do próprio site, e não conseguem enviar dados para fora.
@@ -36,6 +48,7 @@ git remote set-url origin https://github.com/Neckermen/Neckermen-Research.git
 
 | Versão | Contribuição |
 |---|---|
+| [BSL5](compression/BSL5_RESEARCH.pt-BR.md) | Modelo que aprende enquanto lê, inversão de deflate e JPEG, provas com arquivos inéditos |
 | [BSL3](compression/BSL3_RESEARCH.pt-BR.md) | Blocos em múltiplas escalas, processamento em fluxo e controles sintéticos |
 | [BSA2 e BSA3](compression/AUDIO_RESEARCH.pt-BR.md) | Previsão PCM16 e comparação com FLAC |
 | [BSL2](compression/BSL2_RESEARCH.pt-BR.md) | Transformações adaptativas de blocos e medições exploratórias |

@@ -30,7 +30,7 @@ Escolha a evidência com honestidade: `proved` (demonstrado), `refuted` (refutad
 Depois, gere e confira:
 
 ```bash
-python -m pip install markdown
+python -m pip install --require-hashes -r tools/requirements.txt
 python tools/build.py
 python tools/check.py
 ```

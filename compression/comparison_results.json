@@ -1,0 +1,2887 @@
+{
+ "date": "2026-12-26",
+ "note": "Encoded sizes in bytes. Every output measured here was decoded and compared with the input. precomp + paq8px was added after the blind test was opened, only for the files that precomp opens. png-4 was left out because it opens into 20 MB.",
+ "environment": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "system": "Linux, Intel Xeon 2.30 GHz, 2 threads, 15 GB of memory"
+ },
+ "tools": {
+  "paq8px": "v218, commit 397df34",
+  "zpaq": "7.15, commit 9ab539f",
+  "precomp": "0.4.8 development, commit a11b077",
+  "libjxl": "0.13.0",
+  "FLAC": "1.4.3",
+  "XZ": "Python lzma, preset 9 extreme",
+  "brotli": "1.2.1",
+  "zstandard": "1.6.0"
+ },
+ "sources": {
+  "canterbury": "https://github.com/pfalcon/canterbury-corpus, commit c380ef9",
+  "silesia": "https://github.com/MiloszKrajewski/SilesiaCorpus, commit 3f3fa2c",
+  "blind": "compression/corpus/manifest.json"
+ },
+ "published_by_the_authors": {
+  "canterbury": {
+   "paq8px v218 -8": 301464,
+   "paq8px v218 -12L": 299793,
+   "cmix v21, no dictionary": 307705,
+   "cmix v21, dictionary": 291395
+  },
+  "silesia": {
+   "paq8px v218 -12L": 27541219,
+   "precomp + cmix v21, dictionary": 28261094
+  },
+  "where": [
+   "https://github.com/hxim/paq8px/blob/397df34/README.md",
+   "https://www.byronknoll.com/cmix.html"
+  ]
+ },
+ "sets": {
+  "blind": [
+   {
+    "name": "program-1",
+    "type": "program",
+    "bytes": 91856,
+    "sha256": "98f1a537d6be0b99f2b6534d18655f55c953860a3393a4449623b9aeea9c97d2",
+    "encoded": {
+     "BSL5 padrao": 13434,
+     "BSL5 maximo": 13208,
+     "BSL4": 16389,
+     "XZ 9e": 16396,
+     "Zstandard 22": 18322,
+     "Brotli 11": 16913,
+     "BZip2 9": 21120,
+     "paq8px -8": 11523,
+     "zpaq -m5": 16466,
+     "precomp + XZ 9e": 16420
+    }
+   },
+   {
+    "name": "program-2",
+    "type": "program",
+    "bytes": 327144,
+    "sha256": "7e39b52b41d7845ecbae9e91045dad31bc736ac67bcfa19cffd1322cf8dafd3d",
+    "encoded": {
+     "BSL5 padrao": 82501,
+     "BSL5 maximo": 80769,
+     "BSL4": 115089,
+     "XZ 9e": 127456,
+     "Zstandard 22": 137377,
+     "Brotli 11": 128935,
+     "BZip2 9": 148660,
+     "paq8px -8": 71865,
+     "zpaq -m5": 113544,
+     "precomp + XZ 9e": 127448
+    }
+   },
+   {
+    "name": "program-3",
+    "type": "program",
+    "bytes": 229680,
+    "sha256": "c8010e354433df32bf44465b753dffb047daab1ba002095ae38ae91fd96a9a3c",
+    "encoded": {
+     "BSL5 padrao": 39878,
+     "BSL5 maximo": 38427,
+     "BSL4": 49241,
+     "XZ 9e": 49352,
+     "Zstandard 22": 56360,
+     "Brotli 11": 51482,
+     "BZip2 9": 66373,
+     "paq8px -8": 34205,
+     "zpaq -m5": 47201,
+     "precomp + XZ 9e": 49296
+    }
+   },
+   {
+    "name": "program-4",
+    "type": "program",
+    "bytes": 1432767,
+    "sha256": "14e3fa2966cc026c4f40a22c3490cd5710328102d4b33b4c7e6b0c87af27712a",
+    "encoded": {
+     "BSL5 padrao": 342680,
+     "BSL5 maximo": 333998,
+     "BSL4": 463370,
+     "XZ 9e": 489284,
+     "Zstandard 22": 525468,
+     "Brotli 11": 499062,
+     "BZip2 9": 559964,
+     "paq8px -8": 287506,
+     "zpaq -m5": 431696,
+     "precomp + XZ 9e": 489956
+    }
+   },
+   {
+    "name": "program-5",
+    "type": "program",
+    "bytes": 387512,
+    "sha256": "d1ed8ede1faf71c7ec1da0083b5f5ef5b5d7d763c1ceeb12764916dca28b93c2",
+    "encoded": {
+     "BSL5 padrao": 56350,
+     "BSL5 maximo": 54589,
+     "BSL4": 77181,
+     "XZ 9e": 79836,
+     "Zstandard 22": 88813,
+     "Brotli 11": 81216,
+     "BZip2 9": 104479,
+     "paq8px -8": 48403,
+     "zpaq -m5": 74089,
+     "precomp + XZ 9e": 80020
+    }
+   },
+   {
+    "name": "program-6",
+    "type": "program",
+    "bytes": 21032,
+    "sha256": "eb87d890fd91ba40618c7f73e4a619aaefe6546252ed8ce4943bd66ab704722f",
+    "encoded": {
+     "BSL5 padrao": 3651,
+     "BSL5 maximo": 3584,
+     "BSL4": 4857,
+     "XZ 9e": 4888,
+     "Zstandard 22": 5154,
+     "Brotli 11": 4917,
+     "BZip2 9": 5776,
+     "paq8px -8": 3398,
+     "zpaq -m5": 5609,
+     "precomp + XZ 9e": 4908
+    }
+   },
+   {
+    "name": "program-7",
+    "type": "program",
+    "bytes": 1044600,
+    "sha256": "567b97bb7f958cab5a6e850a1f7efd4cd3bd70fbeb4156a62dfd1608184b761f",
+    "encoded": {
+     "BSL5 padrao": 222849,
+     "BSL5 maximo": 218810,
+     "BSL4": 300429,
+     "XZ 9e": 321200,
+     "Zstandard 22": 342403,
+     "Brotli 11": 325467,
+     "BZip2 9": 389608,
+     "paq8px -8": 190235,
+     "zpaq -m5": 282610,
+     "precomp + XZ 9e": 320860
+    }
+   },
+   {
+    "name": "program-8",
+    "type": "program",
+    "bytes": 310832,
+    "sha256": "3048a9bd58c333809acc98da1732eeb985acbacf26c5c2d2e446bcfda26c5276",
+    "encoded": {
+     "BSL5 padrao": 64138,
+     "BSL5 maximo": 62056,
+     "BSL4": 81541,
+     "XZ 9e": 82672,
+     "Zstandard 22": 89336,
+     "Brotli 11": 85287,
+     "BZip2 9": 105416,
+     "paq8px -8": 51291,
+     "zpaq -m5": 80586,
+     "precomp + XZ 9e": 82720
+    }
+   },
+   {
+    "name": "code-1",
+    "type": "code",
+    "bytes": 30712,
+    "sha256": "cb66ac153f478281806c69444b6d81773ed0b5d0e1a206a053e17f5f8516deb8",
+    "encoded": {
+     "BSL5 padrao": 7384,
+     "BSL5 maximo": 7276,
+     "BSL4": 9496,
+     "XZ 9e": 9628,
+     "Zstandard 22": 10032,
+     "Brotli 11": 8784,
+     "BZip2 9": 9447,
+     "paq8px -8": 6774,
+     "zpaq -m5": 8870,
+     "precomp + XZ 9e": 9644
+    }
+   },
+   {
+    "name": "code-2",
+    "type": "code",
+    "bytes": 17541,
+    "sha256": "a34c69c079d5240e20ea32829af2cbe88125e191dcd672dbf8beff66f36a5a08",
+    "encoded": {
+     "BSL5 padrao": 3111,
+     "BSL5 maximo": 3056,
+     "BSL4": 4274,
+     "XZ 9e": 4268,
+     "Zstandard 22": 4227,
+     "Brotli 11": 3714,
+     "BZip2 9": 4307,
+     "paq8px -8": 2703,
+     "zpaq -m5": 4568,
+     "precomp + XZ 9e": 4280
+    }
+   },
+   {
+    "name": "code-3",
+    "type": "code",
+    "bytes": 16586,
+    "sha256": "f41dd5b902854479c573e52872d072c8d726b8aa8875aa78635d56fdd2d92aa4",
+    "encoded": {
+     "BSL5 padrao": 3987,
+     "BSL5 maximo": 3941,
+     "BSL4": 5162,
+     "XZ 9e": 5188,
+     "Zstandard 22": 5164,
+     "Brotli 11": 4527,
+     "BZip2 9": 5113,
+     "paq8px -8": 3650,
+     "zpaq -m5": 5322,
+     "precomp + XZ 9e": 5208
+    }
+   },
+   {
+    "name": "code-4",
+    "type": "code",
+    "bytes": 49739,
+    "sha256": "ec901b5944791ba0fb6dcead34bbfafa4321cf71d7df9f2f0dcc4d3ac454a89f",
+    "encoded": {
+     "BSL5 padrao": 4478,
+     "BSL5 maximo": 4412,
+     "BSL4": 6665,
+     "XZ 9e": 6844,
+     "Zstandard 22": 6897,
+     "Brotli 11": 6189,
+     "BZip2 9": 6616,
+     "paq8px -8": 3537,
+     "zpaq -m5": 6061,
+     "precomp + XZ 9e": 6860
+    }
+   },
+   {
+    "name": "code-5",
+    "type": "code",
+    "bytes": 54444,
+    "sha256": "92ab4587de421632149b5a3d9217277a4604229d161f2f014550cdd4ca7430ed",
+    "encoded": {
+     "BSL5 padrao": 6311,
+     "BSL5 maximo": 6224,
+     "BSL4": 8918,
+     "XZ 9e": 9056,
+     "Zstandard 22": 9453,
+     "Brotli 11": 8494,
+     "BZip2 9": 8869,
+     "paq8px -8": 5605,
+     "zpaq -m5": 8165,
+     "precomp + XZ 9e": 9072
+    }
+   },
+   {
+    "name": "code-6",
+    "type": "code",
+    "bytes": 25970,
+    "sha256": "b463d91ce670094e3af6d5f56b065d81ee8510f4bcd24c2e49b16fd0f8a08403",
+    "encoded": {
+     "BSL5 padrao": 5193,
+     "BSL5 maximo": 5154,
+     "BSL4": 6842,
+     "XZ 9e": 7044,
+     "Zstandard 22": 6999,
+     "Brotli 11": 6392,
+     "BZip2 9": 6793,
+     "paq8px -8": 4744,
+     "zpaq -m5": 6726,
+     "precomp + XZ 9e": 7060
+    }
+   },
+   {
+    "name": "code-7",
+    "type": "code",
+    "bytes": 27618,
+    "sha256": "bf02e68636382c4741a85de7ef46099142d9f1a424f05467fee5346c4207ce20",
+    "encoded": {
+     "BSL5 padrao": 6278,
+     "BSL5 maximo": 6224,
+     "BSL4": 7973,
+     "XZ 9e": 7936,
+     "Zstandard 22": 7969,
+     "Brotli 11": 7570,
+     "BZip2 9": 8242,
+     "paq8px -8": 5754,
+     "zpaq -m5": 7768,
+     "precomp + XZ 9e": 7956
+    }
+   },
+   {
+    "name": "code-8",
+    "type": "code",
+    "bytes": 21550,
+    "sha256": "9e9342c2446a9c2743086065cd937fad8bd7c3231e190fefea17c34292c89ae6",
+    "encoded": {
+     "BSL5 padrao": 3770,
+     "BSL5 maximo": 3745,
+     "BSL4": 5072,
+     "XZ 9e": 5208,
+     "Zstandard 22": 5130,
+     "Brotli 11": 4710,
+     "BZip2 9": 5023,
+     "paq8px -8": 3445,
+     "zpaq -m5": 5175,
+     "precomp + XZ 9e": 5224
+    }
+   },
+   {
+    "name": "text-1",
+    "type": "text",
+    "bytes": 220389,
+    "sha256": "119e433cf891d915ae32e357aa24e6fe83f07cdcc63b01122fd2da7d16673ffa",
+    "encoded": {
+     "BSL5 padrao": 39793,
+     "BSL5 maximo": 39114,
+     "BSL4": 53170,
+     "XZ 9e": 55676,
+     "Zstandard 22": 56533,
+     "Brotli 11": 53629,
+     "BZip2 9": 53121,
+     "paq8px -8": 33596,
+     "zpaq -m5": 44356,
+     "precomp + XZ 9e": 55708
+    }
+   },
+   {
+    "name": "text-2",
+    "type": "text",
+    "bytes": 23832,
+    "sha256": "bc5faca802cfcbe46d9a4463b6a80debf25e6828a4b629ba2608fd553fc44c1d",
+    "encoded": {
+     "BSL5 padrao": 3294,
+     "BSL5 maximo": 3266,
+     "BSL4": 4359,
+     "XZ 9e": 4376,
+     "Zstandard 22": 4310,
+     "Brotli 11": 3444,
+     "BZip2 9": 5085,
+     "paq8px -8": 3054,
+     "zpaq -m5": 4639,
+     "precomp + XZ 9e": 4392
+    }
+   },
+   {
+    "name": "text-3",
+    "type": "text",
+    "bytes": 18785,
+    "sha256": "09b64f525f0d64774eceab3575983429bcb65c511e1ea72ba9f7eabbcfc07d5a",
+    "encoded": {
+     "BSL5 padrao": 5517,
+     "BSL5 maximo": 5494,
+     "BSL4": 6852,
+     "XZ 9e": 7096,
+     "Zstandard 22": 7056,
+     "Brotli 11": 6271,
+     "BZip2 9": 6803,
+     "paq8px -8": 5108,
+     "zpaq -m5": 6874,
+     "precomp + XZ 9e": 7112
+    }
+   },
+   {
+    "name": "text-4",
+    "type": "text",
+    "bytes": 20395,
+    "sha256": "9bf2025dc4d0b7004abeae877ae1783a5b92ed5873fe2466d727c0bf032b0ca0",
+    "encoded": {
+     "BSL5 padrao": 3490,
+     "BSL5 maximo": 3468,
+     "BSL4": 4823,
+     "XZ 9e": 4836,
+     "Zstandard 22": 4774,
+     "Brotli 11": 4267,
+     "BZip2 9": 4826,
+     "paq8px -8": 3169,
+     "zpaq -m5": 4846,
+     "precomp + XZ 9e": 4848
+    }
+   },
+   {
+    "name": "text-5",
+    "type": "text",
+    "bytes": 16758,
+    "sha256": "97933e571f92c0b21e09a59fe67d7ce9a77d3eac5efe5f341756d5f93d191775",
+    "encoded": {
+     "BSL5 padrao": 3863,
+     "BSL5 maximo": 3810,
+     "BSL4": 4923,
+     "XZ 9e": 5188,
+     "Zstandard 22": 5140,
+     "Brotli 11": 4256,
+     "BZip2 9": 4874,
+     "paq8px -8": 3575,
+     "zpaq -m5": 5069,
+     "precomp + XZ 9e": 5208
+    }
+   },
+   {
+    "name": "text-6",
+    "type": "text",
+    "bytes": 901551,
+    "sha256": "b78ee86627a701113a6997fcf0f5719393722978340b5735833d6629bf3d3e17",
+    "encoded": {
+     "BSL5 padrao": 69644,
+     "BSL5 maximo": 68852,
+     "BSL4": 95029,
+     "XZ 9e": 104052,
+     "Zstandard 22": 105215,
+     "Brotli 11": 100938,
+     "BZip2 9": 94980,
+     "paq8px -8": 59635,
+     "zpaq -m5": 76789,
+     "precomp + XZ 9e": 104016
+    }
+   },
+   {
+    "name": "text-7",
+    "type": "text",
+    "bytes": 35068,
+    "sha256": "03022e5949e7fbb9389edb00df2988ddef1352a484a6d04421bdc6468b02c796",
+    "encoded": {
+     "BSL5 padrao": 7210,
+     "BSL5 maximo": 7075,
+     "BSL4": 9717,
+     "XZ 9e": 9668,
+     "Zstandard 22": 9885,
+     "Brotli 11": 8864,
+     "BZip2 9": 9946,
+     "paq8px -8": 6446,
+     "zpaq -m5": 8870,
+     "precomp + XZ 9e": 9692
+    }
+   },
+   {
+    "name": "text-8",
+    "type": "text",
+    "bytes": 88437,
+    "sha256": "d822b848d3accb65b3df7f5a20f07c8db8ab55dc4e687e7ec198ffebc6cb8803",
+    "encoded": {
+     "BSL5 padrao": 1703,
+     "BSL5 maximo": 1695,
+     "BSL4": 2612,
+     "XZ 9e": 2596,
+     "Zstandard 22": 2563,
+     "Brotli 11": 2129,
+     "BZip2 9": 3407,
+     "paq8px -8": 1575,
+     "zpaq -m5": 3007,
+     "precomp + XZ 9e": 2612
+    }
+   },
+   {
+    "name": "data-1",
+    "type": "data",
+    "bytes": 67779,
+    "sha256": "64aa6c47c231756c910e4d4c2ff0039d7e91569fef890ce45986667de19acb3c",
+    "encoded": {
+     "BSL5 padrao": 2671,
+     "BSL5 maximo": 2611,
+     "BSL4": 4509,
+     "XZ 9e": 4656,
+     "Zstandard 22": 4451,
+     "Brotli 11": 4248,
+     "BZip2 9": 4779,
+     "paq8px -8": 2199,
+     "zpaq -m5": 4497,
+     "precomp + XZ 9e": 4672
+    }
+   },
+   {
+    "name": "data-2",
+    "type": "data",
+    "bytes": 120150,
+    "sha256": "86333c57408f824b761a38822ada73aaf67f87f0ee3a06b2b10fff8d24438bb0",
+    "encoded": {
+     "BSL5 padrao": 9776,
+     "BSL5 maximo": 9610,
+     "BSL4": 13482,
+     "XZ 9e": 14168,
+     "Zstandard 22": 14584,
+     "Brotli 11": 13001,
+     "BZip2 9": 13433,
+     "paq8px -8": 8718,
+     "zpaq -m5": 12388,
+     "precomp + XZ 9e": 14176
+    }
+   },
+   {
+    "name": "data-3",
+    "type": "data",
+    "bytes": 57196,
+    "sha256": "717cd88f6c82935991d5c71c578f9b729182634636fc38c7fcf3bf8513b257f3",
+    "encoded": {
+     "BSL5 padrao": 2325,
+     "BSL5 maximo": 2300,
+     "BSL4": 3729,
+     "XZ 9e": 3680,
+     "Zstandard 22": 3734,
+     "Brotli 11": 3371,
+     "BZip2 9": 3963,
+     "paq8px -8": 2130,
+     "zpaq -m5": 3778,
+     "precomp + XZ 9e": 3696
+    }
+   },
+   {
+    "name": "data-4",
+    "type": "data",
+    "bytes": 68639,
+    "sha256": "36b091cc0b96121b70b6c606b77198c5908dd9b2a91cfa1db286f6638dc5ae34",
+    "encoded": {
+     "BSL5 padrao": 6007,
+     "BSL5 maximo": 5902,
+     "BSL4": 8403,
+     "XZ 9e": 8592,
+     "Zstandard 22": 8746,
+     "Brotli 11": 7734,
+     "BZip2 9": 8354,
+     "paq8px -8": 5396,
+     "zpaq -m5": 8090,
+     "precomp + XZ 9e": 8616
+    }
+   },
+   {
+    "name": "data-5",
+    "type": "data",
+    "bytes": 44007,
+    "sha256": "97c5697b1076111c0d25d485cb2749a182d70c98fb051a3b9a7d3bbb49519d06",
+    "encoded": {
+     "BSL5 padrao": 6528,
+     "BSL5 maximo": 6341,
+     "BSL4": 8857,
+     "XZ 9e": 8808,
+     "Zstandard 22": 9656,
+     "Brotli 11": 8386,
+     "BZip2 9": 9538,
+     "paq8px -8": 5741,
+     "zpaq -m5": 8396,
+     "precomp + XZ 9e": 8824
+    }
+   },
+   {
+    "name": "data-6",
+    "type": "data",
+    "bytes": 186534,
+    "sha256": "0393ac408a2e40e2a0e83342709c8dc3766279c2065b569d9b19d6fe84c6b784",
+    "encoded": {
+     "BSL5 padrao": 12491,
+     "BSL5 maximo": 11938,
+     "BSL4": 21869,
+     "XZ 9e": 21900,
+     "Zstandard 22": 24685,
+     "Brotli 11": 22815,
+     "BZip2 9": 26274,
+     "paq8px -8": 10222,
+     "zpaq -m5": 17448,
+     "precomp + XZ 9e": 21920
+    }
+   },
+   {
+    "name": "data-7",
+    "type": "data",
+    "bytes": 68533,
+    "sha256": "bd3f319210bb7d63d7c047a73f885d958d5044ab22649ab2acb9f3cf59088381",
+    "encoded": {
+     "BSL5 padrao": 7924,
+     "BSL5 maximo": 7417,
+     "BSL4": 14965,
+     "XZ 9e": 15012,
+     "Zstandard 22": 15538,
+     "Brotli 11": 14693,
+     "BZip2 9": 17451,
+     "paq8px -8": 5654,
+     "zpaq -m5": 10735,
+     "precomp + XZ 9e": 14976
+    }
+   },
+   {
+    "name": "data-8",
+    "type": "data",
+    "bytes": 36030,
+    "sha256": "3e3cc190ef4c392a2cfad5f72237331dfa40fa5b5c384b2fb3f8068a0876ecd7",
+    "encoded": {
+     "BSL5 padrao": 5290,
+     "BSL5 maximo": 5251,
+     "BSL4": 7312,
+     "XZ 9e": 7384,
+     "Zstandard 22": 7572,
+     "Brotli 11": 6389,
+     "BZip2 9": 7263,
+     "paq8px -8": 4795,
+     "zpaq -m5": 7149,
+     "precomp + XZ 9e": 7400
+    }
+   },
+   {
+    "name": "png-1",
+    "type": "png",
+    "bytes": 32496,
+    "sha256": "c42914cfbfca64cb927dcd4da1be1fb640b4c5898453cc80d23794496e06231d",
+    "encoded": {
+     "BSL5 padrao": 20116,
+     "BSL5 maximo": 19140,
+     "BSL4": 32545,
+     "XZ 9e": 32556,
+     "Zstandard 22": 32506,
+     "Brotli 11": 32500,
+     "BZip2 9": 32953,
+     "paq8px -8": 32411,
+     "zpaq -m5": 33436,
+     "precomp + XZ 9e": 28532,
+     "precomp + paq8px -8": 22081
+    }
+   },
+   {
+    "name": "png-2",
+    "type": "png",
+    "bytes": 40869,
+    "sha256": "f72d1bccb59c533d02212edad8e3b7f053252d51d7473577b9969fb9cd4006a1",
+    "encoded": {
+     "BSL5 padrao": 22998,
+     "BSL5 maximo": 22361,
+     "BSL4": 40918,
+     "XZ 9e": 40932,
+     "Zstandard 22": 40879,
+     "Brotli 11": 40873,
+     "BZip2 9": 41370,
+     "paq8px -8": 40812,
+     "zpaq -m5": 41832,
+     "precomp + XZ 9e": 37740,
+     "precomp + paq8px -8": 29985
+    }
+   },
+   {
+    "name": "png-3",
+    "type": "png",
+    "bytes": 58413,
+    "sha256": "5bb4776d228a0e66428f1244985934a415d58575e17cf18cd6022256ebff7aee",
+    "encoded": {
+     "BSL5 padrao": 18140,
+     "BSL5 maximo": 17219,
+     "BSL4": 57867,
+     "XZ 9e": 58416,
+     "Zstandard 22": 57818,
+     "Brotli 11": 57752,
+     "BZip2 9": 58557,
+     "paq8px -8": 57554,
+     "zpaq -m5": 58750,
+     "precomp + XZ 9e": 36988,
+     "precomp + paq8px -8": 26826
+    }
+   },
+   {
+    "name": "png-4",
+    "type": "png",
+    "bytes": 89616,
+    "sha256": "a96e22db17f851fe8bb41eea326ce509dbb4a885ae89d1fb8d1a674b3a3eab40",
+    "encoded": {
+     "BSL5 padrao": 22957,
+     "BSL5 maximo": 19230,
+     "BSL4": 70317,
+     "XZ 9e": 70344,
+     "Zstandard 22": 71571,
+     "Brotli 11": 70637,
+     "BZip2 9": 71572,
+     "paq8px -8": 58060,
+     "zpaq -m5": 66344,
+     "precomp + XZ 9e": 65860
+    }
+   },
+   {
+    "name": "png-5",
+    "type": "png",
+    "bytes": 193639,
+    "sha256": "180d6717093b6eb3cfa7a2c7211270339d17f6065cf7aa263f50942d03a70469",
+    "encoded": {
+     "BSL5 padrao": 58727,
+     "BSL5 maximo": 56865,
+     "BSL4": 180350,
+     "XZ 9e": 181108,
+     "Zstandard 22": 180301,
+     "Brotli 11": 185545,
+     "BZip2 9": 181500,
+     "paq8px -8": 167546,
+     "zpaq -m5": 177677,
+     "precomp + XZ 9e": 133528,
+     "precomp + paq8px -8": 98410
+    }
+   },
+   {
+    "name": "png-6",
+    "type": "png",
+    "bytes": 671297,
+    "sha256": "14c84b712bd8d752d328ed542c26c960efef3d196ea8b45596a00afe4463dddb",
+    "encoded": {
+     "BSL5 padrao": 212315,
+     "BSL5 maximo": 203636,
+     "BSL4": 666919,
+     "XZ 9e": 668140,
+     "Zstandard 22": 667199,
+     "Brotli 11": 665659,
+     "BZip2 9": 669674,
+     "paq8px -8": 661099,
+     "zpaq -m5": 665607,
+     "precomp + XZ 9e": 400040,
+     "precomp + paq8px -8": 295160
+    }
+   },
+   {
+    "name": "png-7",
+    "type": "png",
+    "bytes": 42261,
+    "sha256": "e7a6dc04f31d492d28adaca5147d6b9fa3988c067a1a8320a0c49e82e332d287",
+    "encoded": {
+     "BSL5 padrao": 23131,
+     "BSL5 maximo": 21413,
+     "BSL4": 42097,
+     "XZ 9e": 42324,
+     "Zstandard 22": 42048,
+     "Brotli 11": 42265,
+     "BZip2 9": 42591,
+     "paq8px -8": 41932,
+     "zpaq -m5": 42986,
+     "precomp + XZ 9e": 36680,
+     "precomp + paq8px -8": 25849
+    }
+   },
+   {
+    "name": "png-8",
+    "type": "png",
+    "bytes": 63791,
+    "sha256": "06eb8db51093b0288d3c343e5d60a07400a7e1091726615e2089361ae41920d6",
+    "encoded": {
+     "BSL5 padrao": 17571,
+     "BSL5 maximo": 17143,
+     "BSL4": 54033,
+     "XZ 9e": 54004,
+     "Zstandard 22": 54070,
+     "Brotli 11": 55177,
+     "BZip2 9": 55306,
+     "paq8px -8": 50185,
+     "zpaq -m5": 54162,
+     "precomp + XZ 9e": 41652,
+     "precomp + paq8px -8": 26632
+    }
+   },
+   {
+    "name": "jpeg-1",
+    "type": "jpeg",
+    "bytes": 22231,
+    "sha256": "2b5356ae1cf940c7e08d97c330c21572d5b06f04f2252b0f1cb0da50c6dc9f5f",
+    "encoded": {
+     "BSL5 padrao": 7887,
+     "BSL5 maximo": 7877,
+     "BSL4": 13256,
+     "XZ 9e": 13292,
+     "Zstandard 22": 13203,
+     "Brotli 11": 13214,
+     "BZip2 9": 13740,
+     "paq8px -8": 6936,
+     "zpaq -m5": 13748,
+     "precomp + XZ 9e": 10224,
+     "JPEG XL": 11393
+    },
+    "kind": "baseline"
+   },
+   {
+    "name": "jpeg-2",
+    "type": "jpeg",
+    "bytes": 33959,
+    "sha256": "84655e5c164af3ce697bafcd19f3225e7ee7539a0dd0bba0b13600e0406dd0e5",
+    "encoded": {
+     "BSL5 padrao": 16917,
+     "BSL5 maximo": 16911,
+     "BSL4": 28337,
+     "XZ 9e": 28292,
+     "Zstandard 22": 28356,
+     "Brotli 11": 28154,
+     "BZip2 9": 29845,
+     "paq8px -8": 27224,
+     "zpaq -m5": 29058,
+     "precomp + XZ 9e": 25516,
+     "JPEG XL": 23504
+    },
+    "kind": "progressive"
+   },
+   {
+    "name": "jpeg-3",
+    "type": "jpeg",
+    "bytes": 137880,
+    "sha256": "45843d5eabf2a5873e96a6c41186cd9b3c08811873e5ff83f671ab3ab8f6199c",
+    "encoded": {
+     "BSL5 padrao": 110956,
+     "BSL5 maximo": 110941,
+     "BSL4": 135186,
+     "XZ 9e": 135408,
+     "Zstandard 22": 135146,
+     "Brotli 11": 134557,
+     "BZip2 9": 136181,
+     "paq8px -8": 110376,
+     "zpaq -m5": 135001,
+     "precomp + XZ 9e": 116996,
+     "JPEG XL": 118494
+    },
+    "kind": "baseline"
+   },
+   {
+    "name": "jpeg-4",
+    "type": "jpeg",
+    "bytes": 100612,
+    "sha256": "5baf1360cba8e61655a5b3fe7afc07e8dbb8c5616fd9b73ca49cd2283a0b4de4",
+    "encoded": {
+     "BSL5 padrao": 82518,
+     "BSL5 maximo": 82516,
+     "BSL4": 100390,
+     "XZ 9e": 100592,
+     "Zstandard 22": 100372,
+     "Brotli 11": 100617,
+     "BZip2 9": 100999,
+     "paq8px -8": 98952,
+     "zpaq -m5": 100341,
+     "precomp + XZ 9e": 86452,
+     "JPEG XL": 87909
+    },
+    "kind": "progressive"
+   },
+   {
+    "name": "jpeg-5",
+    "type": "jpeg",
+    "bytes": 226105,
+    "sha256": "a687e171b35590be4b3eb2c3b23978dc8736fda468dd714f866180e2168cf7a4",
+    "encoded": {
+     "BSL5 padrao": 180779,
+     "BSL5 maximo": 180779,
+     "BSL4": 226154,
+     "XZ 9e": 226176,
+     "Zstandard 22": 226120,
+     "Brotli 11": 226110,
+     "BZip2 9": 226882,
+     "paq8px -8": 224325,
+     "zpaq -m5": 225780,
+     "precomp + XZ 9e": 199644,
+     "JPEG XL": 204065
+    },
+    "kind": "progressive"
+   },
+   {
+    "name": "jpeg-6",
+    "type": "jpeg",
+    "bytes": 75139,
+    "sha256": "dc940eec89212da37dd9e44fb4225cef1f656670d57d5809d08613d7e4bd1c66",
+    "encoded": {
+     "BSL5 padrao": 59077,
+     "BSL5 maximo": 59078,
+     "BSL4": 75188,
+     "XZ 9e": 75204,
+     "Zstandard 22": 75151,
+     "Brotli 11": 75144,
+     "BZip2 9": 75474,
+     "paq8px -8": 58284,
+     "zpaq -m5": 75691,
+     "precomp + XZ 9e": 64352,
+     "JPEG XL": 66806
+    },
+    "kind": "baseline"
+   },
+   {
+    "name": "jpeg-7",
+    "type": "jpeg",
+    "bytes": 137419,
+    "sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+    "encoded": {
+     "BSL5 padrao": 104617,
+     "BSL5 maximo": 104617,
+     "BSL4": 137468,
+     "XZ 9e": 137488,
+     "Zstandard 22": 137434,
+     "Brotli 11": 137424,
+     "BZip2 9": 137696,
+     "paq8px -8": 102926,
+     "zpaq -m5": 137511,
+     "precomp + XZ 9e": 115556,
+     "JPEG XL": 120644
+    },
+    "kind": "baseline"
+   },
+   {
+    "name": "jpeg-8",
+    "type": "jpeg",
+    "bytes": 198209,
+    "sha256": "22bb1311a5e1f1c1d5c6bcfd4a9faf9322398c492ec9f7d5ec61df2cb11b9c49",
+    "encoded": {
+     "BSL5 padrao": 138214,
+     "BSL5 maximo": 138215,
+     "BSL4": 187478,
+     "XZ 9e": 189456,
+     "Zstandard 22": 188885,
+     "Brotli 11": 187930,
+     "BZip2 9": 187429,
+     "paq8px -8": 127819,
+     "zpaq -m5": 185962,
+     "precomp + XZ 9e": 152204,
+     "JPEG XL": 155658
+    },
+    "kind": "baseline"
+   },
+   {
+    "name": "sound-1",
+    "type": "sound",
+    "bytes": 16802,
+    "sha256": "36b9105daf35cc20f20cc90b3336584f3ea5754be4d8b371e0959215b156c019",
+    "encoded": {
+     "BSL5 padrao": 1128,
+     "BSL5 maximo": 1123,
+     "BSL4": 1617,
+     "XZ 9e": 2872,
+     "Zstandard 22": 2881,
+     "Brotli 11": 2703,
+     "BZip2 9": 3438,
+     "paq8px -8": 1031,
+     "zpaq -m5": 3360,
+     "precomp + XZ 9e": 2892,
+     "FLAC -8ep": 9763
+    }
+   },
+   {
+    "name": "sound-2",
+    "type": "sound",
+    "bytes": 50040,
+    "sha256": "07de0a732d40b38c353c4396228c02ea2ece64d897e63a2617c38fbc629e226c",
+    "encoded": {
+     "BSL5 padrao": 21276,
+     "BSL5 maximo": 21248,
+     "BSL4": 27585,
+     "XZ 9e": 40768,
+     "Zstandard 22": 43393,
+     "Brotli 11": 37111,
+     "BZip2 9": 40908,
+     "paq8px -8": 20645,
+     "zpaq -m5": 34681,
+     "precomp + XZ 9e": 40368,
+     "FLAC -8ep": 30492
+    }
+   },
+   {
+    "name": "sound-3",
+    "type": "sound",
+    "bytes": 345678,
+    "sha256": "216fe9342310506df14e5edac10abf1105cf18ebd1d46cb529ac77f3a4c5ffd8",
+    "encoded": {
+     "BSL5 padrao": 70482,
+     "BSL5 maximo": 70365,
+     "BSL4": 88095,
+     "XZ 9e": 108328,
+     "Zstandard 22": 127012,
+     "Brotli 11": 111831,
+     "BZip2 9": 101026,
+     "paq8px -8": 64785,
+     "zpaq -m5": 86421,
+     "precomp + XZ 9e": 108480,
+     "FLAC -8ep": 89689
+    }
+   },
+   {
+    "name": "font-1",
+    "type": "font",
+    "bytes": 42752,
+    "sha256": "51eb010589f54a8fe2f4788f63ce6bd693f22eeda940c8673421c9a82d139378",
+    "encoded": {
+     "BSL5 padrao": 42776,
+     "BSL5 maximo": 42776,
+     "BSL4": 42801,
+     "XZ 9e": 42812,
+     "Zstandard 22": 42762,
+     "Brotli 11": 42756,
+     "BZip2 9": 43276,
+     "paq8px -8": 42737,
+     "zpaq -m5": 43740,
+     "precomp + XZ 9e": 42832
+    }
+   },
+   {
+    "name": "font-2",
+    "type": "font",
+    "bytes": 114740,
+    "sha256": "ff58a6b0a01dbce082458f6e5a58719df4e80e0c2b50f744bb5871e21eca6878",
+    "encoded": {
+     "BSL5 padrao": 114764,
+     "BSL5 maximo": 114764,
+     "BSL4": 114789,
+     "XZ 9e": 114804,
+     "Zstandard 22": 114752,
+     "Brotli 11": 114745,
+     "BZip2 9": 115582,
+     "paq8px -8": 114698,
+     "zpaq -m5": 115707,
+     "precomp + XZ 9e": 114824
+    }
+   },
+   {
+    "name": "font-3",
+    "type": "font",
+    "bytes": 1432068,
+    "sha256": "2ea09ebc9167b1e1a66f31390dc917f2d4004ecfca72d51b28010e4ad6becd95",
+    "encoded": {
+     "BSL5 padrao": 628838,
+     "BSL5 maximo": 610704,
+     "BSL4": 759174,
+     "XZ 9e": 736808,
+     "Zstandard 22": 837040,
+     "Brotli 11": 760293,
+     "BZip2 9": 965219,
+     "paq8px -8": 521683,
+     "zpaq -m5": 708128,
+     "precomp + XZ 9e": 737592
+    }
+   },
+   {
+    "name": "font-4",
+    "type": "font",
+    "bytes": 340556,
+    "sha256": "f6fd7ba7d5e08eb5b3b901a83532848dd84a89b171e502c71bf619a75bb3cde8",
+    "encoded": {
+     "BSL5 padrao": 94687,
+     "BSL5 maximo": 91013,
+     "BSL4": 119749,
+     "XZ 9e": 119768,
+     "Zstandard 22": 138030,
+     "Brotli 11": 126910,
+     "BZip2 9": 168227,
+     "paq8px -8": 79957,
+     "zpaq -m5": 108830,
+     "precomp + XZ 9e": 120200
+    }
+   },
+   {
+    "name": "font-5",
+    "type": "font",
+    "bytes": 133412,
+    "sha256": "38a51723e11bcaad90397ea0900d0c2bd4bb6a4bfec73975abae359d667374b3",
+    "encoded": {
+     "BSL5 padrao": 56922,
+     "BSL5 maximo": 55476,
+     "BSL4": 62905,
+     "XZ 9e": 62872,
+     "Zstandard 22": 68402,
+     "Brotli 11": 65286,
+     "BZip2 9": 75365,
+     "paq8px -8": 50881,
+     "zpaq -m5": 61165,
+     "precomp + XZ 9e": 62912
+    }
+   },
+   {
+    "name": "font-6",
+    "type": "font",
+    "bytes": 36620,
+    "sha256": "7f9d191d999336d3b9790afa72e1358e50a13b06d4f289341e92a311967a80f9",
+    "encoded": {
+     "BSL5 padrao": 36644,
+     "BSL5 maximo": 36644,
+     "BSL4": 36669,
+     "XZ 9e": 36680,
+     "Zstandard 22": 36630,
+     "Brotli 11": 36624,
+     "BZip2 9": 37105,
+     "paq8px -8": 36604,
+     "zpaq -m5": 37645,
+     "precomp + XZ 9e": 36700
+    }
+   },
+   {
+    "name": "font-7",
+    "type": "font",
+    "bytes": 23128,
+    "sha256": "684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc",
+    "encoded": {
+     "BSL5 padrao": 23149,
+     "BSL5 maximo": 23142,
+     "BSL4": 23177,
+     "XZ 9e": 23188,
+     "Zstandard 22": 23138,
+     "Brotli 11": 23129,
+     "BZip2 9": 23579,
+     "paq8px -8": 23107,
+     "zpaq -m5": 24114,
+     "precomp + XZ 9e": 23208
+    }
+   },
+   {
+    "name": "font-8",
+    "type": "font",
+    "bytes": 19180,
+    "sha256": "05befabe4813f41238ce6ea4f5ecd6b758591e9ef2f303a9932bff68ba66dc66",
+    "encoded": {
+     "BSL5 padrao": 19186,
+     "BSL5 maximo": 19183,
+     "BSL4": 19229,
+     "XZ 9e": 19240,
+     "Zstandard 22": 19190,
+     "Brotli 11": 19179,
+     "BZip2 9": 19636,
+     "paq8px -8": 19149,
+     "zpaq -m5": 20187,
+     "precomp + XZ 9e": 19260
+    }
+   },
+   {
+    "name": "package-1",
+    "type": "package",
+    "bytes": 68526,
+    "sha256": "d45e358fc13a4a2e7a5ab8c0f8d9be82444ed309bce1dbd18bed2990890b6544",
+    "encoded": {
+     "BSL5 padrao": 34634,
+     "BSL5 maximo": 34162,
+     "BSL4": 65883,
+     "XZ 9e": 66596,
+     "Zstandard 22": 65834,
+     "Brotli 11": 65599,
+     "BZip2 9": 66852,
+     "paq8px -8": 31106,
+     "zpaq -m5": 66730,
+     "precomp + XZ 9e": 47560,
+     "precomp + paq8px -8": 31459
+    }
+   },
+   {
+    "name": "package-2",
+    "type": "package",
+    "bytes": 104744,
+    "sha256": "04e7e47d005d7b3b39f64ebcb5c1df3aa48cffa8a52012f04e421b9753cc5c07",
+    "encoded": {
+     "BSL5 padrao": 52099,
+     "BSL5 maximo": 51370,
+     "BSL4": 99880,
+     "XZ 9e": 100960,
+     "Zstandard 22": 99833,
+     "Brotli 11": 99431,
+     "BZip2 9": 101140,
+     "paq8px -8": 44206,
+     "zpaq -m5": 100663,
+     "precomp + XZ 9e": 73516,
+     "precomp + paq8px -8": 44778
+    }
+   },
+   {
+    "name": "package-3",
+    "type": "package",
+    "bytes": 1025377,
+    "sha256": "8b0cfc11ee906d4db0204cb4b9ce3ff9b679e736fe44a99a908bdee2c131a330",
+    "encoded": {
+     "BSL5 padrao": 455151,
+     "BSL5 maximo": 447035,
+     "BSL4": 993414,
+     "XZ 9e": 1000256,
+     "Zstandard 22": 993352,
+     "Brotli 11": 990045,
+     "BZip2 9": 1000844,
+     "paq8px -8": 387296,
+     "zpaq -m5": 992496,
+     "precomp + XZ 9e": 651192,
+     "precomp + paq8px -8": 379917
+    }
+   },
+   {
+    "name": "package-4",
+    "type": "package",
+    "bytes": 19562,
+    "sha256": "c838b9af6828dc43f078382c512c1f8f33e5519e37bd183fd38dd6a08f763379",
+    "encoded": {
+     "BSL5 padrao": 10962,
+     "BSL5 maximo": 10853,
+     "BSL4": 18763,
+     "XZ 9e": 18956,
+     "Zstandard 22": 18714,
+     "Brotli 11": 18654,
+     "BZip2 9": 19367,
+     "paq8px -8": 9542,
+     "zpaq -m5": 19717,
+     "precomp + XZ 9e": 15376,
+     "precomp + paq8px -8": 9620
+    }
+   },
+   {
+    "name": "package-5",
+    "type": "package",
+    "bytes": 236364,
+    "sha256": "1257cffbea1977485ce0dbefcfdb0154443d2264fcb81d786c43b2db150f660d",
+    "encoded": {
+     "BSL5 padrao": 120480,
+     "BSL5 maximo": 118497,
+     "BSL4": 235126,
+     "XZ 9e": 235716,
+     "Zstandard 22": 235077,
+     "Brotli 11": 236369,
+     "BZip2 9": 236692,
+     "paq8px -8": 99782,
+     "zpaq -m5": 235820,
+     "precomp + XZ 9e": 180812,
+     "precomp + paq8px -8": 100221
+    }
+   },
+   {
+    "name": "package-6",
+    "type": "package",
+    "bytes": 2014674,
+    "sha256": "6cb98ebccfc88f66d9e32251144e31033d471b141eee77e8328a257b5a1cb4a8",
+    "encoded": {
+     "BSL5 padrao": 1067497,
+     "BSL5 maximo": 1023668,
+     "BSL4": 1990686,
+     "XZ 9e": 1990736,
+     "Zstandard 22": 1993533,
+     "Brotli 11": 1986753,
+     "BZip2 9": 2018956,
+     "paq8px -8": 910980,
+     "zpaq -m5": 1984659,
+     "precomp + XZ 9e": 1558228,
+     "precomp + paq8px -8": 914041
+    }
+   },
+   {
+    "name": "package-7",
+    "type": "package",
+    "bytes": 1294212,
+    "sha256": "9afb9682bc8caaf909ee88f85d28c91fcc625ea92b708481bc7907cba3f3ed3e",
+    "encoded": {
+     "BSL5 padrao": 637663,
+     "BSL5 maximo": 617766,
+     "BSL4": 1287485,
+     "XZ 9e": 1287868,
+     "Zstandard 22": 1287072,
+     "Brotli 11": 1286019,
+     "BZip2 9": 1297189,
+     "paq8px -8": 507809,
+     "zpaq -m5": 1288568,
+     "precomp + XZ 9e": 947692,
+     "precomp + paq8px -8": 508337
+    }
+   },
+   {
+    "name": "package-8",
+    "type": "package",
+    "bytes": 19266,
+    "sha256": "f15e705783d12b545f97095e616e7abc44317cd001354a5d8804adbe706ff404",
+    "encoded": {
+     "BSL5 padrao": 10736,
+     "BSL5 maximo": 10599,
+     "BSL4": 18107,
+     "XZ 9e": 18300,
+     "Zstandard 22": 18058,
+     "Brotli 11": 18005,
+     "BZip2 9": 18732,
+     "paq8px -8": 18000,
+     "zpaq -m5": 19066,
+     "precomp + XZ 9e": 16072,
+     "precomp + paq8px -8": 9872
+    }
+   }
+  ],
+  "canterbury": [
+   {
+    "name": "alice29.txt",
+    "type": "canterbury",
+    "bytes": 152089,
+    "sha256": "7467306ee0feed4971260f3c87421154a05be571d944e9cb021a5713700c38f0",
+    "encoded": {
+     "BSL5 padrao": 36872,
+     "BSL5 maximo": 35842,
+     "BSL4": 43251,
+     "XZ 9e": 48528,
+     "Zstandard 22": 49211,
+     "Brotli 11": 46487,
+     "BZip2 9": 43202,
+     "paq8px -8": 32750,
+     "zpaq -m5": 37591,
+     "precomp + XZ 9e": 48544
+    },
+    "round_trip_s": {
+     "BSL5 padrao": 0.31,
+     "XZ 9e": 0.06,
+     "paq8px -8": 40.48
+    }
+   },
+   {
+    "name": "asyoulik.txt",
+    "type": "canterbury",
+    "bytes": 125179,
+    "sha256": "eaa3526fe53859f34ecdf255712f9ecf0b2c903451d4755b2edaa2e2599cb0fc",
+    "encoded": {
+     "BSL5 padrao": 34005,
+     "BSL5 maximo": 33511,
+     "BSL4": 39618,
+     "XZ 9e": 44592,
+     "Zstandard 22": 45137,
+     "Brotli 11": 42712,
+     "BZip2 9": 39569,
+     "paq8px -8": 31450,
+     "zpaq -m5": 35369,
+     "precomp + XZ 9e": 44632
+    },
+    "round_trip_s": {
+     "BSL5 padrao": 0.23,
+     "XZ 9e": 0.07,
+     "paq8px -8": 30.85
+    }
+   },
+   {
+    "name": "cp.html",
+    "type": "canterbury",
+    "bytes": 24603,
+    "sha256": "e0cd21cef5b6c4069461e949be100080c3ce887de6f1dd8626c480528efaaf61",
+    "encoded": {
+     "BSL5 padrao": 5841,
+     "BSL5 maximo": 5779,
+     "BSL4": 7673,
+     "XZ 9e": 7652,
+     "Zstandard 22": 7713,
+     "Brotli 11": 6894,
+     "BZip2 9": 7624,
+     "paq8px -8": 5386,
+     "zpaq -m5": 7418,
+     "precomp + XZ 9e": 7668
+    },
+    "round_trip_s": {
+     "BSL5 padrao": 0.04,
+     "XZ 9e": 0.04,
+     "paq8px -8": 6.4
+    }
+   },
+   {
+    "name": "fields.c",
+    "type": "canterbury",
+    "bytes": 11150,
+    "sha256": "85d73e354cc50cec76cb5a50537cf8dc035f8cbb8480f9e1cbe2f7d6c23393c7",
+    "encoded": {
+     "BSL5 padrao": 2206,
+     "BSL5 maximo": 2186,
+     "BSL4": 3064,
+     "XZ 9e": 3032,
+     "Zstandard 22": 3015,
+     "Brotli 11": 2717,
+     "BZip2 9": 3039,
+     "paq8px -8": 2011,
+     "zpaq -m5": 3469,
+     "precomp + XZ 9e": 3048
+    },
+    "round_trip_s": {
+     "BSL5 padrao": 0.02,
+     "XZ 9e": 0.03,
+     "paq8px -8": 3.52
+    }
+   },
+   {
+    "name": "grammar.lsp",
+    "type": "canterbury",
+    "bytes": 3721,
+    "sha256": "1b0805dfc0ae706b35aac2bb4e15f02485efd24dda5dbd29de7b2f84d1a88c15",
+    "encoded": {
+     "BSL5 padrao": 916,
+     "BSL5 maximo": 905,
+     "BSL4": 1259,
+     "XZ 9e": 1292,
+     "Zstandard 22": 1211,
+     "Brotli 11": 1124,
+     "BZip2 9": 1283,
+     "paq8px -8": 850,
+     "zpaq -m5": 2069,
+     "precomp + XZ 9e": 1312
+    },
+    "round_trip_s": {
+     "BSL5 padrao": 0.01,
+     "XZ 9e": 0.03,
+     "paq8px -8": 1.63
+    }
+   },
+   {
+    "name": "kennedy.xls",
+    "type": "canterbury",
+    "bytes": 1029744,
+    "sha256": "9af47239ca29dfe20e633f80bbbb9a4cc9783d0803d7b2b5626f42e4c3790420",
+    "encoded": {
+     "BSL5 padrao": 23145,
+     "BSL5 maximo": 12357,
+     "BSL4": 27752,
+     "XZ 9e": 51868,
+     "Zstandard 22": 64814,
+     "Brotli 11": 61498,
+     "BZip2 9": 130280,
+     "paq8px -8": 8033,
+     "zpaq -m5": 16813,
+     "precomp + XZ 9e": 51980
+    },
+    "round_trip_s": {
+     "BSL5 padrao": 2.01,
+     "XZ 9e": 1.34,
+     "paq8px -8": 388.94
+    }
+   },
+   {
+    "name": "lcet10.txt",
+    "type": "canterbury",
+    "bytes": 426754,
+    "sha256": "5314ba1dbb03f471df88bec6cd120a938ef60d0fd3511c5c1dce61bf7463245f",
+    "encoded": {
+     "BSL5 padrao": 88021,
+     "BSL5 maximo": 86688,
+     "BSL4": 107755,
+     "XZ 9e": 119488,
+     "Zstandard 22": 121336,
+     "Brotli 11": 113416,
+     "BZip2 9": 107706,
+     "paq8px -8": 78880,
+     "zpaq -m5": 90013,
+     "precomp + XZ 9e": 119100
+    },
+    "round_trip_s": {
+     "BSL5 padrao": 0.82,
+     "XZ 9e": 0.2,
+     "paq8px -8": 120.1
+    }
+   },
+   {
+    "name": "plrabn12.txt",
+    "type": "canterbury",
+    "bytes": 481861,
+    "sha256": "07e2e0b461af78c7c647cb53dab39de560198e16f799b4516eccf0fbd69f764c",
+    "encoded": {
+     "BSL5 padrao": 126533,
+     "BSL5 maximo": 125320,
+     "BSL4": 145626,
+     "XZ 9e": 165456,
+     "Zstandard 22": 167438,
+     "Brotli 11": 163267,
+     "BZip2 9": 145577,
+     "paq8px -8": 117267,
+     "zpaq -m5": 127568,
+     "precomp + XZ 9e": 165432
+    },
+    "round_trip_s": {
+     "BSL5 padrao": 1.09,
+     "XZ 9e": 0.24,
+     "paq8px -8": 132.42
+    }
+   },
+   {
+    "name": "ptt5",
+    "type": "canterbury",
+    "bytes": 513216,
+    "sha256": "0ec3a75089bb52342813496b17e51377bc9eba3cb519a444d67025354841d650",
+    "encoded": {
+     "BSL5 padrao": 26342,
+     "BSL5 maximo": 25732,
+     "BSL4": 39909,
+     "XZ 9e": 39860,
+     "Zstandard 22": 43537,
+     "Brotli 11": 40939,
+     "BZip2 9": 49759,
+     "paq8px -8": 16907,
+     "zpaq -m5": 28561,
+     "precomp + XZ 9e": 39844
+    },
+    "round_trip_s": {
+     "BSL5 padrao": 0.88,
+     "XZ 9e": 0.32,
+     "paq8px -8": 27.48
+    }
+   },
+   {
+    "name": "sum",
+    "type": "canterbury",
+    "bytes": 38240,
+    "sha256": "ee5733cd76ecc2f9d8ff156adc3c02a7a851051dcf43a2d56ff4ee4ff606bdb3",
+    "encoded": {
+     "BSL5 padrao": 7985,
+     "BSL5 maximo": 7496,
+     "BSL4": 9501,
+     "XZ 9e": 9500,
+     "Zstandard 22": 11101,
+     "Brotli 11": 10144,
+     "BZip2 9": 12909,
+     "paq8px -8": 6633,
+     "zpaq -m5": 10324,
+     "precomp + XZ 9e": 9524
+    },
+    "round_trip_s": {
+     "BSL5 padrao": 0.15,
+     "XZ 9e": 0.04,
+     "paq8px -8": 12.51
+    }
+   },
+   {
+    "name": "xargs.1",
+    "type": "canterbury",
+    "bytes": 4227,
+    "sha256": "c58aeb5d2d1e12751d47e7412b45784405fc30a5671b03d480fa05776e183619",
+    "encoded": {
+     "BSL5 padrao": 1389,
+     "BSL5 maximo": 1370,
+     "BSL4": 1773,
+     "XZ 9e": 1812,
+     "Zstandard 22": 1724,
+     "Brotli 11": 1464,
+     "BZip2 9": 1762,
+     "paq8px -8": 1297,
+     "zpaq -m5": 2523,
+     "precomp + XZ 9e": 1828
+    },
+    "round_trip_s": {
+     "BSL5 padrao": 0.01,
+     "XZ 9e": 0.03,
+     "paq8px -8": 1.67
+    }
+   }
+  ],
+  "silesia": [
+   {
+    "name": "dickens",
+    "type": "silesia",
+    "bytes": 10192446,
+    "sha256": "b24c37886142e11d0ee687db6ab06f936207aa7f2ea1fd1d9a36763c7a507e6a",
+    "encoded": {
+     "BSL5 padrao": 2240817,
+     "XZ 9e": 2831212
+    }
+   },
+   {
+    "name": "mozilla",
+    "type": "silesia",
+    "bytes": 51220480,
+    "sha256": "657fc3764b0c75ac9de9623125705831ebbfbe08fed248df73bc2dc66e2a963b",
+    "encoded": {
+     "BSL5 padrao": 9562686,
+     "XZ 9e": 13376240
+    }
+   },
+   {
+    "name": "mr",
+    "type": "silesia",
+    "bytes": 9970564,
+    "sha256": "68637ed52e3e4860174ed2dc0840ac77d5f1a60abbcb13770d5754e3774d53e6",
+    "encoded": {
+     "BSL5 padrao": 1668811,
+     "XZ 9e": 2751892
+    }
+   },
+   {
+    "name": "nci",
+    "type": "silesia",
+    "bytes": 33553445,
+    "sha256": "fc63a31770947b8c2062d3b19ca94c00485a232bb91b502021948fee983e1635",
+    "encoded": {
+     "BSL5 padrao": 1048708,
+     "XZ 9e": 1449272
+    }
+   },
+   {
+    "name": "ooffice",
+    "type": "silesia",
+    "bytes": 6152192,
+    "sha256": "e7ee013880d34dd5208283d0d3d91b07f442e067454276095ded14f322a656eb",
+    "encoded": {
+     "BSL5 padrao": 1555072,
+     "XZ 9e": 2427224
+    }
+   },
+   {
+    "name": "osdb",
+    "type": "silesia",
+    "bytes": 10085684,
+    "sha256": "60f027179302ca3ad87c58ac90b6be72ec23588aaa7a3b7fe8ecc0f11def3fa3",
+    "encoded": {
+     "BSL5 padrao": 2202278,
+     "XZ 9e": 2844556
+    }
+   },
+   {
+    "name": "reymont",
+    "type": "silesia",
+    "bytes": 6627202,
+    "sha256": "0eac0114a3dfe6e2ee1f345a0f79d653cb26c3bc9f0ed79238af4933422b7578",
+    "encoded": {
+     "BSL5 padrao": 943790,
+     "XZ 9e": 1315592
+    }
+   },
+   {
+    "name": "samba",
+    "type": "silesia",
+    "bytes": 21606400,
+    "sha256": "93ba07bc44d8267789c1d911992f40b089ffa2140b4a160fac11ccae9a40e7b2",
+    "encoded": {
+     "BSL5 padrao": 2707330,
+     "XZ 9e": 3739524
+    }
+   },
+   {
+    "name": "sao",
+    "type": "silesia",
+    "bytes": 7251944,
+    "sha256": "c2d0ea2cc59d4c21b7fe43a71499342a00cbe530a1d5548770e91ecd6214adcc",
+    "encoded": {
+     "BSL5 padrao": 3761637,
+     "XZ 9e": 4425664
+    }
+   },
+   {
+    "name": "webster",
+    "type": "silesia",
+    "bytes": 41458703,
+    "sha256": "6a68f69b26daf09f9dd84f7470368553194a0b294fcfa80f1604efb11143a383",
+    "encoded": {
+     "BSL5 padrao": 6027653,
+     "XZ 9e": 8368672
+    }
+   },
+   {
+    "name": "x-ray",
+    "type": "silesia",
+    "bytes": 8474240,
+    "sha256": "7de9fce1405dc44ae5e6813ed21cd5751e761bd4265655a005d39b9685d1c9ad",
+    "encoded": {
+     "BSL5 padrao": 3553234,
+     "XZ 9e": 4491264
+    }
+   },
+   {
+    "name": "xml",
+    "type": "silesia",
+    "bytes": 5345280,
+    "sha256": "0e82e54e695c1938e4193448022543845b33020c8be6bf3bf3ead2224903e08c",
+    "encoded": {
+     "BSL5 padrao": 295193,
+     "XZ 9e": 434892
+    }
+   }
+  ],
+  "linux": [
+   {
+    "name": "00",
+    "type": "program",
+    "bytes": 18640,
+    "sha256": "3debe76e92940af853820604d7e4a58ec55617eeca65d6c85953d06984c0d7be",
+    "encoded": {
+     "BSL5 leve": 3362,
+     "BSL5 padrao": 3252,
+     "BSL4": 4273,
+     "BSL3": 4959,
+     "BSL2": 4959,
+     "XZ 9e": 4292,
+     "Zstandard 22": 4408,
+     "Brotli 11": 4350,
+     "BZip2 9": 4859
+    }
+   },
+   {
+    "name": "01",
+    "type": "program",
+    "bytes": 1379640,
+    "sha256": "a46812250b5f29069c64b9a17caa187e4a2dd8e52582f6b748f204d449bd00b6",
+    "encoded": {
+     "BSL5 leve": 294707,
+     "BSL5 padrao": 275600,
+     "BSL4": 422086,
+     "BSL3": 587936,
+     "BSL2": 601685,
+     "XZ 9e": 457240,
+     "Zstandard 22": 485218,
+     "Brotli 11": 460048,
+     "BZip2 9": 528790
+    }
+   },
+   {
+    "name": "02",
+    "type": "program",
+    "bytes": 67656,
+    "sha256": "8349080aa25bd4d99c8f80b7e9e4ba1fe49a581e0890fdeb146916b66d9245ec",
+    "encoded": {
+     "BSL5 leve": 15891,
+     "BSL5 padrao": 15054,
+     "BSL4": 20829,
+     "BSL3": 27645,
+     "BSL2": 27655,
+     "XZ 9e": 22008,
+     "Zstandard 22": 23405,
+     "Brotli 11": 21998,
+     "BZip2 9": 24918
+    }
+   },
+   {
+    "name": "03",
+    "type": "program",
+    "bytes": 127952,
+    "sha256": "9088185008c7d15cdfb91f54bd3022b0dfb6dd3c2d7d3d56953617d0f4c4c355",
+    "encoded": {
+     "BSL5 leve": 30438,
+     "BSL5 padrao": 28982,
+     "BSL4": 42125,
+     "BSL3": 55652,
+     "BSL2": 56536,
+     "XZ 9e": 44804,
+     "Zstandard 22": 47589,
+     "Brotli 11": 44900,
+     "BZip2 9": 51023
+    }
+   },
+   {
+    "name": "04",
+    "type": "program",
+    "bytes": 350464,
+    "sha256": "23920c32c0c034e350b9e89808074ad0ad76e0b5e0d4b15000834fa803111dfc",
+    "encoded": {
+     "BSL5 leve": 53623,
+     "BSL5 padrao": 49682,
+     "BSL4": 73629,
+     "BSL3": 112143,
+     "BSL2": 119643,
+     "XZ 9e": 87288,
+     "Zstandard 22": 93922,
+     "Brotli 11": 87525,
+     "BZip2 9": 113558
+    }
+   },
+   {
+    "name": "05",
+    "type": "program",
+    "bytes": 80752,
+    "sha256": "d4f614505890b2c16db864ebcfc400f1a01d5734f63805665facb4cdb394d3e3",
+    "encoded": {
+     "BSL5 leve": 46065,
+     "BSL5 padrao": 41120,
+     "BSL4": 62184,
+     "BSL3": 62985,
+     "BSL2": 63004,
+     "XZ 9e": 62520,
+     "Zstandard 22": 62129,
+     "Brotli 11": 61806,
+     "BZip2 9": 64047
+    }
+   },
+   {
+    "name": "06",
+    "type": "program",
+    "bytes": 231288,
+    "sha256": "1e83118cc9582afcad2711fbb7f40f56668adccb386d988cb6d9ad5c2d001049",
+    "encoded": {
+     "BSL5 leve": 55759,
+     "BSL5 padrao": 52995,
+     "BSL4": 73793,
+     "BSL3": 96672,
+     "BSL2": 97920,
+     "XZ 9e": 78184,
+     "Zstandard 22": 82963,
+     "Brotli 11": 78673,
+     "BZip2 9": 88544
+    }
+   },
+   {
+    "name": "07",
+    "type": "program",
+    "bytes": 151792,
+    "sha256": "8672966654af0931c41c6909ef4eb47d1d487313e3ea80a4fa3aa6c887591b8e",
+    "encoded": {
+     "BSL5 leve": 34749,
+     "BSL5 padrao": 32935,
+     "BSL4": 45357,
+     "BSL3": 61204,
+     "BSL2": 62575,
+     "XZ 9e": 49420,
+     "Zstandard 22": 52616,
+     "Brotli 11": 49522,
+     "BZip2 9": 58181
+    }
+   },
+   {
+    "name": "08",
+    "type": "program",
+    "bytes": 68064,
+    "sha256": "e7ce0d18eb8dd47edd102d5d08da6032257db0f2c1fbbb56125eb7c5e03db10a",
+    "encoded": {
+     "BSL5 leve": 16748,
+     "BSL5 padrao": 15934,
+     "BSL4": 21861,
+     "BSL3": 28522,
+     "BSL2": 28509,
+     "XZ 9e": 22808,
+     "Zstandard 22": 24735,
+     "Brotli 11": 23091,
+     "BZip2 9": 26408
+    }
+   },
+   {
+    "name": "09",
+    "type": "program",
+    "bytes": 18808,
+    "sha256": "95ee884c16eb344601bbfb27191da5838e3c6be75c64c3568311c74e04350f37",
+    "encoded": {
+     "BSL5 leve": 4589,
+     "BSL5 padrao": 4402,
+     "BSL4": 5917,
+     "BSL3": 7151,
+     "BSL2": 7151,
+     "XZ 9e": 6100,
+     "Zstandard 22": 6467,
+     "Brotli 11": 6235,
+     "BZip2 9": 7576
+    }
+   },
+   {
+    "name": "10",
+    "type": "program",
+    "bytes": 35224,
+    "sha256": "3aa88d3adfc325a42aa2aa14046c7866dca65759a060e9083ab161db7f30f9b6",
+    "encoded": {
+     "BSL5 leve": 8241,
+     "BSL5 padrao": 7900,
+     "BSL4": 10509,
+     "BSL3": 13387,
+     "BSL2": 13387,
+     "XZ 9e": 11120,
+     "Zstandard 22": 11797,
+     "Brotli 11": 11089,
+     "BZip2 9": 12879
+    }
+   },
+   {
+    "name": "11",
+    "type": "program",
+    "bytes": 109824,
+    "sha256": "caf8e2ce829c1a6bd74439b9005d456ead7565dbcf0b58d5bce56f4e271a835a",
+    "encoded": {
+     "BSL5 leve": 23567,
+     "BSL5 padrao": 22198,
+     "BSL4": 30665,
+     "BSL3": 41804,
+     "BSL2": 43904,
+     "XZ 9e": 33036,
+     "Zstandard 22": 35084,
+     "Brotli 11": 32957,
+     "BZip2 9": 39662
+    }
+   },
+   {
+    "name": "12",
+    "type": "code",
+    "bytes": 20436,
+    "sha256": "0d673984ff62d55d1fb4534d8136b7325e5264efeeb0b911cc94a4922681e080",
+    "encoded": {
+     "BSL5 leve": 3302,
+     "BSL5 padrao": 3163,
+     "BSL4": 4469,
+     "BSL3": 5124,
+     "BSL2": 5124,
+     "XZ 9e": 4420,
+     "Zstandard 22": 4518,
+     "Brotli 11": 4017,
+     "BZip2 9": 4572
+    }
+   },
+   {
+    "name": "13",
+    "type": "code",
+    "bytes": 69644,
+    "sha256": "e9b54e1a4c81b95ccac5996dbf409b7b39abf157720cadaac4d5c8fd206936df",
+    "encoded": {
+     "BSL5 leve": 15428,
+     "BSL5 padrao": 14904,
+     "BSL4": 19444,
+     "BSL3": 22640,
+     "BSL2": 22915,
+     "XZ 9e": 19548,
+     "Zstandard 22": 20127,
+     "Brotli 11": 18050,
+     "BZip2 9": 19395
+    }
+   },
+   {
+    "name": "14",
+    "type": "code",
+    "bytes": 16603,
+    "sha256": "9daacf96a8942c8bb47655b2481f665a7e98fb5b2333f0da8b001180241e54a0",
+    "encoded": {
+     "BSL5 leve": 3195,
+     "BSL5 padrao": 3085,
+     "BSL4": 4044,
+     "BSL3": 4537,
+     "BSL2": 4537,
+     "XZ 9e": 3996,
+     "Zstandard 22": 3996,
+     "Brotli 11": 3575,
+     "BZip2 9": 4162
+    }
+   },
+   {
+    "name": "15",
+    "type": "code",
+    "bytes": 122106,
+    "sha256": "5bd2500a92ef42bc3499485762c3841aab6bf6275d8d429613941e38b77ecf60",
+    "encoded": {
+     "BSL5 leve": 17064,
+     "BSL5 padrao": 16163,
+     "BSL4": 23058,
+     "BSL3": 29328,
+     "BSL2": 30009,
+     "XZ 9e": 23648,
+     "Zstandard 22": 24354,
+     "Brotli 11": 22439,
+     "BZip2 9": 23009
+    }
+   },
+   {
+    "name": "16",
+    "type": "code",
+    "bytes": 24824,
+    "sha256": "d92e5fbbfb1646d5f82559979533a12d7c67c31195f0e216304873896f4a1785",
+    "encoded": {
+     "BSL5 leve": 3152,
+     "BSL5 padrao": 2999,
+     "BSL4": 4292,
+     "BSL3": 5250,
+     "BSL2": 5250,
+     "XZ 9e": 4288,
+     "Zstandard 22": 4243,
+     "Brotli 11": 3884,
+     "BZip2 9": 4247
+    }
+   },
+   {
+    "name": "17",
+    "type": "code",
+    "bytes": 72986,
+    "sha256": "97ad7af1f4c46440b815e68c4bc88baa8ddbe1832f5253d366fabd37c892574f",
+    "encoded": {
+     "BSL5 leve": 9917,
+     "BSL5 padrao": 9353,
+     "BSL4": 13180,
+     "BSL3": 15921,
+     "BSL2": 16678,
+     "XZ 9e": 13200,
+     "Zstandard 22": 13367,
+     "Brotli 11": 12419,
+     "BZip2 9": 13131
+    }
+   },
+   {
+    "name": "18",
+    "type": "code",
+    "bytes": 21871,
+    "sha256": "8590a7d39eb3e2f2c774b9ccbffc56982c53f6252eabcb5a8e9533e683254958",
+    "encoded": {
+     "BSL5 leve": 2828,
+     "BSL5 padrao": 2700,
+     "BSL4": 4024,
+     "BSL3": 4761,
+     "BSL2": 4761,
+     "XZ 9e": 4000,
+     "Zstandard 22": 3976,
+     "Brotli 11": 3626,
+     "BZip2 9": 3981
+    }
+   },
+   {
+    "name": "19",
+    "type": "code",
+    "bytes": 17731,
+    "sha256": "e341039e4c2972f5bceaa35af3af7dd0e5c5e36c5d1daa2c499a2206c1239335",
+    "encoded": {
+     "BSL5 leve": 3329,
+     "BSL5 padrao": 3197,
+     "BSL4": 4302,
+     "BSL3": 4967,
+     "BSL2": 4967,
+     "XZ 9e": 4324,
+     "Zstandard 22": 4253,
+     "Brotli 11": 3878,
+     "BZip2 9": 4314
+    }
+   },
+   {
+    "name": "20",
+    "type": "code",
+    "bytes": 39786,
+    "sha256": "7935bfc95eb2b5093f2fab274a7edd0112bc8b7c1d71a671b6056892d057df17",
+    "encoded": {
+     "BSL5 leve": 5549,
+     "BSL5 padrao": 5238,
+     "BSL4": 7417,
+     "BSL3": 8954,
+     "BSL2": 8954,
+     "XZ 9e": 7372,
+     "Zstandard 22": 7446,
+     "Brotli 11": 6764,
+     "BZip2 9": 7580
+    }
+   },
+   {
+    "name": "21",
+    "type": "code",
+    "bytes": 83384,
+    "sha256": "9e1a8bdbb4e96b95a3ba70505da5869632443c4519b7badddd05964053e70bac",
+    "encoded": {
+     "BSL5 leve": 9050,
+     "BSL5 padrao": 8494,
+     "BSL4": 11961,
+     "BSL3": 15153,
+     "BSL2": 15711,
+     "XZ 9e": 11912,
+     "Zstandard 22": 12212,
+     "Brotli 11": 11146,
+     "BZip2 9": 12683
+    }
+   },
+   {
+    "name": "22",
+    "type": "code",
+    "bytes": 34833,
+    "sha256": "41ea14bb3f889657c66ad731afc6cdaa5a676b18cd9895c8c19433e956fbdba3",
+    "encoded": {
+     "BSL5 leve": 4533,
+     "BSL5 padrao": 4274,
+     "BSL4": 5955,
+     "BSL3": 7331,
+     "BSL2": 7331,
+     "XZ 9e": 6040,
+     "Zstandard 22": 5939,
+     "Brotli 11": 5559,
+     "BZip2 9": 5906
+    }
+   },
+   {
+    "name": "23",
+    "type": "code",
+    "bytes": 61074,
+    "sha256": "ca99e187b867f8bfa693ab16e0272b755d82e65c8ccdc33a153063db51ae7ec1",
+    "encoded": {
+     "BSL5 leve": 10795,
+     "BSL5 padrao": 10367,
+     "BSL4": 13513,
+     "BSL3": 16601,
+     "BSL2": 16601,
+     "XZ 9e": 14276,
+     "Zstandard 22": 14334,
+     "Brotli 11": 13159,
+     "BZip2 9": 13464
+    }
+   },
+   {
+    "name": "24",
+    "type": "text",
+    "bytes": 191158,
+    "sha256": "ea54900fe991a93bb1363dc14c27e7f8938fbacfabc86dadf6c5977996506772",
+    "encoded": {
+     "BSL5 leve": 12299,
+     "BSL5 padrao": 11535,
+     "BSL4": 16717,
+     "BSL3": 21269,
+     "BSL2": 39545,
+     "XZ 9e": 16668,
+     "Zstandard 22": 17089,
+     "Brotli 11": 15548,
+     "BZip2 9": 19632
+    }
+   },
+   {
+    "name": "25",
+    "type": "text",
+    "bytes": 22745,
+    "sha256": "b9bf09c8420de7098a2147c0468d2db28e6dba55e870ec6a7d9d7453c8dc1e41",
+    "encoded": {
+     "BSL5 leve": 3900,
+     "BSL5 padrao": 3765,
+     "BSL4": 5021,
+     "BSL3": 5497,
+     "BSL2": 5497,
+     "XZ 9e": 4984,
+     "Zstandard 22": 5064,
+     "Brotli 11": 4618,
+     "BZip2 9": 6268
+    }
+   },
+   {
+    "name": "26",
+    "type": "text",
+    "bytes": 58996,
+    "sha256": "c3e9f291a9bb851d1a806a7bd58057d579d41e1b4678aa6aa7c66c6498142d12",
+    "encoded": {
+     "BSL5 leve": 13664,
+     "BSL5 padrao": 13085,
+     "BSL4": 17534,
+     "BSL3": 23315,
+     "BSL2": 23315,
+     "XZ 9e": 20232,
+     "Zstandard 22": 21098,
+     "Brotli 11": 20194,
+     "BZip2 9": 17485
+    }
+   },
+   {
+    "name": "27",
+    "type": "text",
+    "bytes": 315785,
+    "sha256": "dd7942f6a2e93bc3305da220e61a7931cc536fd10ee5fa063809055c6c1c2ffb",
+    "encoded": {
+     "BSL5 leve": 31771,
+     "BSL5 padrao": 29491,
+     "BSL4": 41637,
+     "BSL3": 58351,
+     "BSL2": 65345,
+     "XZ 9e": 44172,
+     "Zstandard 22": 44770,
+     "Brotli 11": 41293,
+     "BZip2 9": 41588
+    }
+   },
+   {
+    "name": "28",
+    "type": "text",
+    "bytes": 17829,
+    "sha256": "d93c0d3a7a77ef83c3af14e46032bb1d02ae3a512b22ab94159a8ca226fcf708",
+    "encoded": {
+     "BSL5 leve": 5381,
+     "BSL5 padrao": 4401,
+     "BSL4": 6377,
+     "BSL3": 8062,
+     "BSL2": 8062,
+     "XZ 9e": 6392,
+     "Zstandard 22": 7051,
+     "Brotli 11": 6338,
+     "BZip2 9": 7529
+    }
+   },
+   {
+    "name": "29",
+    "type": "text",
+    "bytes": 74540,
+    "sha256": "a3a12219939527026b34d7aac15cb53fc513d2f6cadc03af5bbbde67227516d2",
+    "encoded": {
+     "BSL5 leve": 18624,
+     "BSL5 padrao": 18015,
+     "BSL4": 22691,
+     "BSL3": 26961,
+     "BSL2": 27636,
+     "XZ 9e": 23816,
+     "Zstandard 22": 24029,
+     "Brotli 11": 22133,
+     "BZip2 9": 22642
+    }
+   },
+   {
+    "name": "30",
+    "type": "text",
+    "bytes": 17709,
+    "sha256": "cb7abe4028938bd05046b540947320a70b995486d0c7bbb0b0c0766c3f3af8a0",
+    "encoded": {
+     "BSL5 leve": 5038,
+     "BSL5 padrao": 4918,
+     "BSL4": 6183,
+     "BSL3": 6991,
+     "BSL2": 6991,
+     "XZ 9e": 6400,
+     "Zstandard 22": 6412,
+     "Brotli 11": 5545,
+     "BZip2 9": 6134
+    }
+   },
+   {
+    "name": "31",
+    "type": "text",
+    "bytes": 33558,
+    "sha256": "9f95161e1438d3f06db7e5a81514b4e59b7ddb221f1f2eac63a804a2c225177f",
+    "encoded": {
+     "BSL5 leve": 5905,
+     "BSL5 padrao": 5476,
+     "BSL4": 7509,
+     "BSL3": 8893,
+     "BSL2": 8893,
+     "XZ 9e": 7492,
+     "Zstandard 22": 7859,
+     "Brotli 11": 6544,
+     "BZip2 9": 7642
+    }
+   },
+   {
+    "name": "32",
+    "type": "text",
+    "bytes": 27807,
+    "sha256": "10ee79b75759afbf8cfa2b8e5a2eff946c487143e935fc31b2433aa68be84596",
+    "encoded": {
+     "BSL5 leve": 1245,
+     "BSL5 padrao": 1143,
+     "BSL4": 2581,
+     "BSL3": 3190,
+     "BSL2": 3190,
+     "XZ 9e": 2780,
+     "Zstandard 22": 2650,
+     "Brotli 11": 2393,
+     "BZip2 9": 2532
+    }
+   },
+   {
+    "name": "33",
+    "type": "text",
+    "bytes": 35730,
+    "sha256": "fb35a1676f21fb767c75abcfe313465d39d38742e66d88cfdf301ab15fafcefb",
+    "encoded": {
+     "BSL5 leve": 4747,
+     "BSL5 padrao": 4454,
+     "BSL4": 6244,
+     "BSL3": 7830,
+     "BSL2": 7830,
+     "XZ 9e": 6384,
+     "Zstandard 22": 6376,
+     "Brotli 11": 5498,
+     "BZip2 9": 6195
+    }
+   },
+   {
+    "name": "34",
+    "type": "text",
+    "bytes": 179944,
+    "sha256": "4105f8babefd08e84483a5da76a782fadb16e1dffae6e92cfc0bd1a21f731500",
+    "encoded": {
+     "BSL5 leve": 3370,
+     "BSL5 padrao": 2856,
+     "BSL4": 5653,
+     "BSL3": 9376,
+     "BSL2": 9471,
+     "XZ 9e": 5604,
+     "Zstandard 22": 6497,
+     "Brotli 11": 5819,
+     "BZip2 9": 7405
+    }
+   },
+   {
+    "name": "35",
+    "type": "text",
+    "bytes": 168500,
+    "sha256": "ce6226c7b91cca12b7a159b245762c214b502e1352ef89950eb93a01f811df0a",
+    "encoded": {
+     "BSL5 leve": 46140,
+     "BSL5 padrao": 43932,
+     "BSL4": 49604,
+     "BSL3": 61465,
+     "BSL2": 61416,
+     "XZ 9e": 53680,
+     "Zstandard 22": 53335,
+     "Brotli 11": 51691,
+     "BZip2 9": 49555
+    }
+   },
+   {
+    "name": "36",
+    "type": "image",
+    "bytes": 18198,
+    "sha256": "68003b5dbe5c47c0309a193f57aeefad0186559e176a60b76a0636470ece9f5b",
+    "encoded": {
+     "BSL5 leve": 12532,
+     "BSL5 padrao": 12437,
+     "BSL4": 17747,
+     "BSL3": 17841,
+     "BSL2": 17841,
+     "XZ 9e": 17876,
+     "Zstandard 22": 17709,
+     "Brotli 11": 17682,
+     "BZip2 9": 18176
+    }
+   },
+   {
+    "name": "37",
+    "type": "image",
+    "bytes": 44237,
+    "sha256": "ccaff268b957a0b71f7db7d714a1a60e7ccdf7e9eb126d3fc3c9eff68cceb135",
+    "encoded": {
+     "BSL5 leve": 23877,
+     "BSL5 padrao": 23092,
+     "BSL4": 44104,
+     "BSL3": 44286,
+     "BSL2": 44286,
+     "XZ 9e": 44300,
+     "Zstandard 22": 44055,
+     "Brotli 11": 44101,
+     "BZip2 9": 44597
+    }
+   },
+   {
+    "name": "38",
+    "type": "image",
+    "bytes": 190401,
+    "sha256": "c713e0d818021cc460e1433c76ca420898ebaec8453952a048f1e9c4921cae96",
+    "encoded": {
+     "BSL5 leve": 101059,
+     "BSL5 padrao": 90297,
+     "BSL4": 187337,
+     "BSL3": 190450,
+     "BSL2": 190460,
+     "XZ 9e": 187296,
+     "Zstandard 22": 188235,
+     "Brotli 11": 186404,
+     "BZip2 9": 188708
+    }
+   },
+   {
+    "name": "39",
+    "type": "image",
+    "bytes": 47679,
+    "sha256": "341a6f0a61557662b02734a9b6e56ec33a915b2c41886b97509dedf2a43b47a3",
+    "encoded": {
+     "BSL5 leve": 38049,
+     "BSL5 padrao": 36832,
+     "BSL4": 47728,
+     "BSL3": 47728,
+     "BSL2": 47728,
+     "XZ 9e": 47740,
+     "Zstandard 22": 47689,
+     "Brotli 11": 47683,
+     "BZip2 9": 48230
+    }
+   },
+   {
+    "name": "40",
+    "type": "image",
+    "bytes": 644701,
+    "sha256": "db18e9c4157617403c3537a6ba355dfeafe9a7eabb6b9b94cb33f6525dd49179",
+    "encoded": {
+     "BSL5 leve": 504497,
+     "BSL5 padrao": 487975,
+     "BSL4": 644725,
+     "BSL3": 644750,
+     "BSL2": 644795,
+     "XZ 9e": 644676,
+     "Zstandard 22": 644725,
+     "Brotli 11": 644706,
+     "BZip2 9": 645270
+    }
+   },
+   {
+    "name": "41",
+    "type": "image",
+    "bytes": 16565,
+    "sha256": "6ba994f05c5cf18e22d9b6bef9898fbdec6ad4d4d77f5187d0609cb42d72d01e",
+    "encoded": {
+     "BSL5 leve": 8924,
+     "BSL5 padrao": 7738,
+     "BSL4": 16077,
+     "BSL3": 16150,
+     "BSL2": 16138,
+     "XZ 9e": 16184,
+     "Zstandard 22": 16028,
+     "Brotli 11": 16037,
+     "BZip2 9": 16450
+    }
+   },
+   {
+    "name": "42",
+    "type": "image",
+    "bytes": 44957,
+    "sha256": "41a2ec6eb77b264126fd10871660150c824232be612120c3e19ccf9fabd1ff20",
+    "encoded": {
+     "BSL5 leve": 13363,
+     "BSL5 padrao": 13356,
+     "BSL4": 18935,
+     "BSL3": 19134,
+     "BSL2": 19134,
+     "XZ 9e": 19020,
+     "Zstandard 22": 18876,
+     "Brotli 11": 18819,
+     "BZip2 9": 23287
+    }
+   },
+   {
+    "name": "43",
+    "type": "image",
+    "bytes": 74183,
+    "sha256": "8d23a7fb81f7cc877cd09f330357fc7f595651306e84e17252f6e0a1b3f61515",
+    "encoded": {
+     "BSL5 leve": 44620,
+     "BSL5 padrao": 42366,
+     "BSL4": 74232,
+     "BSL3": 74232,
+     "BSL2": 74237,
+     "XZ 9e": 74248,
+     "Zstandard 22": 74195,
+     "Brotli 11": 74188,
+     "BZip2 9": 74813
+    }
+   },
+   {
+    "name": "44",
+    "type": "image",
+    "bytes": 350990,
+    "sha256": "3c785e09c5e534eca79a45e7682feb961db1f10086fa76de432921138ed9d4f8",
+    "encoded": {
+     "BSL5 leve": 175794,
+     "BSL5 padrao": 156753,
+     "BSL4": 347293,
+     "BSL3": 351039,
+     "BSL2": 351064,
+     "XZ 9e": 347440,
+     "Zstandard 22": 348638,
+     "Brotli 11": 350995,
+     "BZip2 9": 350392
+    }
+   },
+   {
+    "name": "45",
+    "type": "image",
+    "bytes": 59979,
+    "sha256": "1e9a2b287a4babd06f2a54ab962d53590a00338956e05ddd34d368a4749ab4e0",
+    "encoded": {
+     "BSL5 leve": 33530,
+     "BSL5 padrao": 30384,
+     "BSL4": 60028,
+     "BSL3": 60028,
+     "BSL2": 60028,
+     "XZ 9e": 60040,
+     "Zstandard 22": 59989,
+     "Brotli 11": 59983,
+     "BZip2 9": 60569
+    }
+   },
+   {
+    "name": "46",
+    "type": "image",
+    "bytes": 292349,
+    "sha256": "00426a687dd531429a929a13412c8a452d47698f688c89b8b4d15c988eefb0be",
+    "encoded": {
+     "BSL5 leve": 171224,
+     "BSL5 padrao": 171206,
+     "BSL4": 268929,
+     "BSL3": 274646,
+     "BSL2": 274609,
+     "XZ 9e": 268896,
+     "Zstandard 22": 269115,
+     "Brotli 11": 266011,
+     "BZip2 9": 269057
+    }
+   },
+   {
+    "name": "47",
+    "type": "image",
+    "bytes": 192073,
+    "sha256": "c9ea2210c884700dc0f05266170c056c1dbae2181f68a74c5b8d63ac042c9263",
+    "encoded": {
+     "BSL5 leve": 105594,
+     "BSL5 padrao": 101377,
+     "BSL4": 192122,
+     "BSL3": 192122,
+     "BSL2": 192132,
+     "XZ 9e": 192144,
+     "Zstandard 22": 192088,
+     "Brotli 11": 192078,
+     "BZip2 9": 192481
+    }
+   },
+   {
+    "name": "48",
+    "type": "package",
+    "bytes": 335500,
+    "sha256": "24c60a941b767aee8b38fa703bd8b5ece69a5c290f6b59aee8843c12c410f750",
+    "encoded": {
+     "BSL5 leve": 107027,
+     "BSL5 padrao": 95994,
+     "BSL4": 272629,
+     "BSL3": 274660,
+     "BSL2": 278706,
+     "XZ 9e": 274564,
+     "Zstandard 22": 272512,
+     "Brotli 11": 271180,
+     "BZip2 9": 276809
+    }
+   },
+   {
+    "name": "49",
+    "type": "package",
+    "bytes": 30585,
+    "sha256": "766f4ac26ee5f2bd9bce2aba38c141af7893ff0b95b7d3fa502099b17d04bb4f",
+    "encoded": {
+     "BSL5 leve": 3933,
+     "BSL5 padrao": 2914,
+     "BSL4": 26105,
+     "BSL3": 28666,
+     "BSL2": 28666,
+     "XZ 9e": 26124,
+     "Zstandard 22": 26570,
+     "Brotli 11": 26442,
+     "BZip2 9": 27568
+    }
+   },
+   {
+    "name": "50",
+    "type": "package",
+    "bytes": 41524,
+    "sha256": "87bfc6b1b17418e650b98b882589f3616b394417f145c76f874cb48239caf455",
+    "encoded": {
+     "BSL5 leve": 12201,
+     "BSL5 padrao": 11127,
+     "BSL4": 36348,
+     "BSL3": 36518,
+     "BSL2": 36518,
+     "XZ 9e": 36660,
+     "Zstandard 22": 36301,
+     "Brotli 11": 36155,
+     "BZip2 9": 37210
+    }
+   },
+   {
+    "name": "51",
+    "type": "package",
+    "bytes": 56668,
+    "sha256": "c939c6b0778d09bf4e9092ad3dbc2e25484ed846b5c2bb5203aa712800a6941a",
+    "encoded": {
+     "BSL5 leve": 5230,
+     "BSL5 padrao": 3071,
+     "BSL4": 31525,
+     "BSL3": 39419,
+     "BSL2": 39419,
+     "XZ 9e": 31544,
+     "Zstandard 22": 33453,
+     "Brotli 11": 33305,
+     "BZip2 9": 39388
+    }
+   },
+   {
+    "name": "52",
+    "type": "package",
+    "bytes": 1059551,
+    "sha256": "a1a381d1ff1674119b8602bde2dc1bc05a7bc5cd130cc985a2639765ba0216ce",
+    "encoded": {
+     "BSL5 leve": 332799,
+     "BSL5 padrao": 295416,
+     "BSL4": 916658,
+     "BSL3": 926317,
+     "BSL2": 937927,
+     "XZ 9e": 921168,
+     "Zstandard 22": 915670,
+     "Brotli 11": 910449,
+     "BZip2 9": 930831
+    }
+   },
+   {
+    "name": "53",
+    "type": "package",
+    "bytes": 18821,
+    "sha256": "415bd56e98573c288e1f5c9e211122ec355212011d4a2844c7f8bf865847bcd0",
+    "encoded": {
+     "BSL5 leve": 6815,
+     "BSL5 padrao": 6306,
+     "BSL4": 14929,
+     "BSL3": 15063,
+     "BSL2": 15063,
+     "XZ 9e": 15044,
+     "Zstandard 22": 14879,
+     "Brotli 11": 14733,
+     "BZip2 9": 15682
+    }
+   },
+   {
+    "name": "54",
+    "type": "package",
+    "bytes": 41125,
+    "sha256": "d3ef575e3e4979678dc01bf1dcce51021493b4d11fb7f1be8ad982877c16a1c0",
+    "encoded": {
+     "BSL5 leve": 18064,
+     "BSL5 padrao": 16502,
+     "BSL4": 36025,
+     "BSL3": 36328,
+     "BSL2": 36328,
+     "XZ 9e": 36268,
+     "Zstandard 22": 35974,
+     "Brotli 11": 35812,
+     "BZip2 9": 37165
+    }
+   },
+   {
+    "name": "55",
+    "type": "package",
+    "bytes": 28440,
+    "sha256": "bbddcd62140628a967f0cf795ff8516b430867c0e82bc789912c14166295707a",
+    "encoded": {
+     "BSL5 leve": 14474,
+     "BSL5 padrao": 13415,
+     "BSL4": 24931,
+     "BSL3": 25134,
+     "BSL2": 25134,
+     "XZ 9e": 25148,
+     "Zstandard 22": 24882,
+     "Brotli 11": 24771,
+     "BZip2 9": 25711
+    }
+   },
+   {
+    "name": "56",
+    "type": "package",
+    "bytes": 196344,
+    "sha256": "f87deb2b14d068f99cba18217d80af85481c029c731ad8704458e9add9ca20f8",
+    "encoded": {
+     "BSL5 leve": 60339,
+     "BSL5 padrao": 54735,
+     "BSL4": 174293,
+     "BSL3": 175129,
+     "BSL2": 177057,
+     "XZ 9e": 175684,
+     "Zstandard 22": 174195,
+     "Brotli 11": 173540,
+     "BZip2 9": 176673
+    }
+   },
+   {
+    "name": "57",
+    "type": "package",
+    "bytes": 327176,
+    "sha256": "4b4e2baf960df426f02a189bd9afb412843e9be60a3c5109685d742eac1eb9f4",
+    "encoded": {
+     "BSL5 leve": 103958,
+     "BSL5 padrao": 92723,
+     "BSL4": 278803,
+     "BSL3": 280255,
+     "BSL2": 284526,
+     "XZ 9e": 280756,
+     "Zstandard 22": 278752,
+     "Brotli 11": 277333,
+     "BZip2 9": 282446
+    }
+   },
+   {
+    "name": "58",
+    "type": "package",
+    "bytes": 28980,
+    "sha256": "42abcc09c02134b1c12548d2b3e2daee7c501f1ec87e389ae4738bd80a5f90e3",
+    "encoded": {
+     "BSL5 leve": 2908,
+     "BSL5 padrao": 1904,
+     "BSL4": 18833,
+     "BSL3": 22034,
+     "BSL2": 22034,
+     "XZ 9e": 18880,
+     "Zstandard 22": 19530,
+     "Brotli 11": 19609,
+     "BZip2 9": 21813
+    }
+   },
+   {
+    "name": "59",
+    "type": "package",
+    "bytes": 27839,
+    "sha256": "b941cbdb3347ca3fd1ca5115f83a9d6c47440cb675b8c07f37d6d81a9dd9d953",
+    "encoded": {
+     "BSL5 leve": 2027,
+     "BSL5 padrao": 1214,
+     "BSL4": 15857,
+     "BSL3": 19914,
+     "BSL2": 19914,
+     "XZ 9e": 15868,
+     "Zstandard 22": 17071,
+     "Brotli 11": 16751,
+     "BZip2 9": 19054
+    }
+   },
+   {
+    "name": "60",
+    "type": "font",
+    "bytes": 69491,
+    "sha256": "0cd9e2d44239624fc0fe5c289c6224e9ed9d50a5f6fec84b9f273a2bee9d799d",
+    "encoded": {
+     "BSL5 leve": 64118,
+     "BSL5 padrao": 64039,
+     "BSL4": 64853,
+     "BSL3": 65507,
+     "BSL2": 65475,
+     "XZ 9e": 65476,
+     "Zstandard 22": 64790,
+     "Brotli 11": 64518,
+     "BZip2 9": 66021
+    }
+   },
+   {
+    "name": "61",
+    "type": "font",
+    "bytes": 34562,
+    "sha256": "1441b481eaf197d1095f0ca221f79b31714c948685d851abc831d4b250cecdfc",
+    "encoded": {
+     "BSL5 leve": 31072,
+     "BSL5 padrao": 31016,
+     "BSL4": 31711,
+     "BSL3": 31948,
+     "BSL2": 31948,
+     "XZ 9e": 31748,
+     "Zstandard 22": 31662,
+     "Brotli 11": 31214,
+     "BZip2 9": 32423
+    }
+   },
+   {
+    "name": "62",
+    "type": "font",
+    "bytes": 376892,
+    "sha256": "379010e87421a883f7bbfa7936d23dfe0257a54ce850819b74556e9f2c615a8a",
+    "encoded": {
+     "BSL5 leve": 155363,
+     "BSL5 padrao": 145549,
+     "BSL4": 170441,
+     "BSL3": 208789,
+     "BSL2": 214085,
+     "XZ 9e": 170624,
+     "Zstandard 22": 185821,
+     "Brotli 11": 175177,
+     "BZip2 9": 204326
+    }
+   },
+   {
+    "name": "63",
+    "type": "font",
+    "bytes": 143162,
+    "sha256": "ca11887f41fa626fb3b662fdbd2db080706aecde2be53d40a20c941d5c5c35f2",
+    "encoded": {
+     "BSL5 leve": 138397,
+     "BSL5 padrao": 137861,
+     "BSL4": 138543,
+     "BSL3": 139182,
+     "BSL2": 139150,
+     "XZ 9e": 139320,
+     "Zstandard 22": 138435,
+     "Brotli 11": 138185,
+     "BZip2 9": 140156
+    }
+   },
+   {
+    "name": "64",
+    "type": "font",
+    "bytes": 38048,
+    "sha256": "39b7525f8ad1faac389c6c0045bfc70c7b601860650c0b46c736fefc77350ae3",
+    "encoded": {
+     "BSL5 leve": 19303,
+     "BSL5 padrao": 18033,
+     "BSL4": 21413,
+     "BSL3": 26493,
+     "BSL2": 26493,
+     "XZ 9e": 21432,
+     "Zstandard 22": 23682,
+     "Brotli 11": 20289,
+     "BZip2 9": 25762
+    }
+   },
+   {
+    "name": "65",
+    "type": "font",
+    "bytes": 75216,
+    "sha256": "a5d190306687256a087fa6ac9e981298033d991d3078229014594c06f613f630",
+    "encoded": {
+     "BSL5 leve": 69844,
+     "BSL5 padrao": 69760,
+     "BSL4": 70570,
+     "BSL3": 71252,
+     "BSL2": 71203,
+     "XZ 9e": 71280,
+     "Zstandard 22": 70510,
+     "Brotli 11": 70217,
+     "BZip2 9": 71809
+    }
+   },
+   {
+    "name": "66",
+    "type": "font",
+    "bytes": 62231,
+    "sha256": "c8f537163b4da92b5f708df253aec147b648a7003deb0053c8a8d0949f85d466",
+    "encoded": {
+     "BSL5 leve": 60722,
+     "BSL5 padrao": 60689,
+     "BSL4": 60944,
+     "BSL3": 61263,
+     "BSL2": 61101,
+     "XZ 9e": 61588,
+     "Zstandard 22": 60895,
+     "Brotli 11": 60532,
+     "BZip2 9": 61724
+    }
+   },
+   {
+    "name": "67",
+    "type": "font",
+    "bytes": 76542,
+    "sha256": "54e0786bded27cd2b6720beb2c1983e5cd91b07882f1d942b8e4ae3d9f51ac78",
+    "encoded": {
+     "BSL5 leve": 71200,
+     "BSL5 padrao": 71119,
+     "BSL4": 71920,
+     "BSL3": 72572,
+     "BSL2": 72523,
+     "XZ 9e": 72664,
+     "Zstandard 22": 71816,
+     "Brotli 11": 71554,
+     "BZip2 9": 73167
+    }
+   },
+   {
+    "name": "68",
+    "type": "font",
+    "bytes": 44656,
+    "sha256": "21d029fda4757908be702f42811199eac11ce5886c0acfddd574df4545b1e7a9",
+    "encoded": {
+     "BSL5 leve": 43155,
+     "BSL5 padrao": 43127,
+     "BSL4": 43353,
+     "BSL3": 43602,
+     "BSL2": 43602,
+     "XZ 9e": 43792,
+     "Zstandard 22": 43301,
+     "Brotli 11": 43012,
+     "BZip2 9": 44099
+    }
+   },
+   {
+    "name": "69",
+    "type": "font",
+    "bytes": 135746,
+    "sha256": "ff7f5d4f82e1ebf391ef4fce7030af27c9a9e7b13dc6e9a3f7eefdee8c362eef",
+    "encoded": {
+     "BSL5 leve": 131143,
+     "BSL5 padrao": 131050,
+     "BSL4": 131691,
+     "BSL3": 132249,
+     "BSL2": 132281,
+     "XZ 9e": 132352,
+     "Zstandard 22": 131642,
+     "Brotli 11": 131188,
+     "BZip2 9": 133281
+    }
+   },
+   {
+    "name": "70",
+    "type": "font",
+    "bytes": 175040,
+    "sha256": "6cfcb333d22b7c3c623bdfd40174f14c85c3d6731ca6166c1edc80140eae8527",
+    "encoded": {
+     "BSL5 leve": 69994,
+     "BSL5 padrao": 67102,
+     "BSL4": 75337,
+     "BSL3": 89322,
+     "BSL2": 93962,
+     "XZ 9e": 75372,
+     "Zstandard 22": 80379,
+     "Brotli 11": 77154,
+     "BZip2 9": 90386
+    }
+   },
+   {
+    "name": "71",
+    "type": "font",
+    "bytes": 67803,
+    "sha256": "417b5adc9b0eef03b7fb39a1acce5fd6db07ab3a2edf3c37ca902e345cd94c85",
+    "encoded": {
+     "BSL5 leve": 62447,
+     "BSL5 padrao": 62367,
+     "BSL4": 63165,
+     "BSL3": 63811,
+     "BSL2": 63782,
+     "XZ 9e": 63812,
+     "Zstandard 22": 63113,
+     "Brotli 11": 62809,
+     "BZip2 9": 64338
+    }
+   }
+  ]
+ }
+}

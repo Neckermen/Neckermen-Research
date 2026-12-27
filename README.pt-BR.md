@@ -6,6 +6,8 @@ Pesquisa independente em matemática e computação. Cada registro diz o que foi
 
 **[Abrir o site interativo](https://neckermen.github.io/Neckermen-Research/docs/pt/index.html)**
 
+[Método](guides/METHOD.pt-BR.md) · [Aprender](guides/LEARN.pt-BR.md) · [Andamento](guides/PROGRESS.pt-BR.md) · [Reproduções](guides/REPRODUCTIONS.pt-BR.md)
+
 ## Explore o acervo
 
 <details>
@@ -321,12 +323,102 @@ Exemplo. Resultado conhecido, deduzido de novo ou explicado aqui.
 </details>
 
 <details>
-<summary><strong>Compressão de dados</strong> (5)</summary>
+<summary><strong>Física computacional</strong> (1)</summary>
 <br>
 
 <blockquote>
 <details>
-<summary>Codificadores (3)</summary>
+<summary>Simulação (1)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>Por que uma mola simulada balança cada vez mais?</summary>
+<br>
+
+**A mola que ganha energia sozinha**
+
+O método cria energia a cada passo. Usar a velocidade nova, e não a antiga, acaba com o crescimento.
+
+Demonstrado. Resultado conhecido, deduzido de novo ou explicado aqui.
+
+[Ler o estudo completo, NKR-PRP-007](studies/NKR-PRP-007/README.pt-BR.md)
+
+[Problema](studies/NKR-PRP-007/README.pt-BR.md#problema), [fundamentação](studies/NKR-PRP-007/README.pt-BR.md#fundamentação), [demonstração](studies/NKR-PRP-007/README.pt-BR.md#demonstração), [resultados](studies/NKR-PRP-007/README.pt-BR.md#resultados), [limitações](studies/NKR-PRP-007/README.pt-BR.md#limitações), [questões abertas](studies/NKR-PRP-007/README.pt-BR.md#questões-abertas), [referências](studies/NKR-PRP-007/README.pt-BR.md#referências)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+</details>
+
+<details>
+<summary><strong>Teoria da informação</strong> (2)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>O que não dá para fazer (1)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>Um compressor perfeito consegue encolher qualquer arquivo?</summary>
+<br>
+
+**Nenhum compressor encurta tudo**
+
+Não. No máximo 0,4% dos arquivos de um mesmo tamanho podem perder um byte que seja.
+
+Demonstrado. Resultado conhecido, deduzido de novo ou explicado aqui.
+
+[Ler o estudo completo, NKR-PRP-008](studies/NKR-PRP-008/README.pt-BR.md)
+
+[Problema](studies/NKR-PRP-008/README.pt-BR.md#problema), [fundamentação](studies/NKR-PRP-008/README.pt-BR.md#fundamentação), [demonstração](studies/NKR-PRP-008/README.pt-BR.md#demonstração), [resultados](studies/NKR-PRP-008/README.pt-BR.md#resultados), [limitações](studies/NKR-PRP-008/README.pt-BR.md#limitações), [questões abertas](studies/NKR-PRP-008/README.pt-BR.md#questões-abertas), [referências](studies/NKR-PRP-008/README.pt-BR.md#referências)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>O custo de um palpite (1)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>Quanto custa acreditar na chance errada?</summary>
+<br>
+
+**O preço de um palpite errado**
+
+Sempre alguma coisa, nunca um ganho. Aprender a chance certa no caminho custa poucos bits.
+
+Demonstrado. Resultado conhecido, deduzido de novo ou explicado aqui.
+
+[Ler o estudo completo, NKR-PRP-009](studies/NKR-PRP-009/README.pt-BR.md)
+
+[Problema](studies/NKR-PRP-009/README.pt-BR.md#problema), [fundamentação](studies/NKR-PRP-009/README.pt-BR.md#fundamentação), [demonstração](studies/NKR-PRP-009/README.pt-BR.md#demonstração), [resultados](studies/NKR-PRP-009/README.pt-BR.md#resultados), [limitações](studies/NKR-PRP-009/README.pt-BR.md#limitações), [questões abertas](studies/NKR-PRP-009/README.pt-BR.md#questões-abertas), [referências](studies/NKR-PRP-009/README.pt-BR.md#referências)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+</details>
+
+<details>
+<summary><strong>Compressão de dados</strong> (7)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>Codificadores (5)</summary>
 <br>
 
 <blockquote>
@@ -383,6 +475,42 @@ Medido. Medições próprias de técnicas conhecidas.
 </details>
 </blockquote>
 
+<blockquote>
+<details>
+<summary>Prever cada bit rende mais que escolher a melhor transformação?</summary>
+<br>
+
+**BSL5: aprender enquanto lê**
+
+No tamanho, sim: 22,5% abaixo do XZ em 86 arquivos nunca abertos antes. Em troca, extrai dezenas de vezes mais devagar.
+
+Medido. Medições próprias de técnicas conhecidas.
+
+[Ler o estudo completo, NKR-EXP-007](studies/NKR-EXP-007/README.pt-BR.md)
+
+[Problema](studies/NKR-EXP-007/README.pt-BR.md#problema), [fundamentação](studies/NKR-EXP-007/README.pt-BR.md#fundamentação), [evidência](studies/NKR-EXP-007/README.pt-BR.md#evidência), [resultados](studies/NKR-EXP-007/README.pt-BR.md#resultados), [limitações](studies/NKR-EXP-007/README.pt-BR.md#limitações), [questões abertas](studies/NKR-EXP-007/README.pt-BR.md#questões-abertas), [referências](studies/NKR-EXP-007/README.pt-BR.md#referências)
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>Como o BSL5 se compara a PAQ, cmix e ferramentas especializadas?</summary>
+<br>
+
+**BSL5 contra os rivais mais fortes**
+
+O PAQ faz arquivos menores na maioria dos casos. O BSL5 vence em imagens PNG e JPEG progressivo, e é mais de cem vezes mais rápido.
+
+Medido. Medições próprias de técnicas conhecidas.
+
+[Ler o estudo completo, NKR-EXP-008](studies/NKR-EXP-008/README.pt-BR.md)
+
+[Problema](studies/NKR-EXP-008/README.pt-BR.md#problema), [fundamentação](studies/NKR-EXP-008/README.pt-BR.md#fundamentação), [evidência](studies/NKR-EXP-008/README.pt-BR.md#evidência), [resultados](studies/NKR-EXP-008/README.pt-BR.md#resultados), [limitações](studies/NKR-EXP-008/README.pt-BR.md#limitações), [questões abertas](studies/NKR-EXP-008/README.pt-BR.md#questões-abertas), [referências](studies/NKR-EXP-008/README.pt-BR.md#referências)
+
+</details>
+</blockquote>
+
 </details>
 </blockquote>
 
@@ -416,7 +544,7 @@ Medido. Medições próprias de técnicas conhecidas.
 
 **Qual vizinho prevê melhor?**
 
-Oito. Isso reduziu o tamanho em 72,6%, e uma posição atrás piorou.
+Oito. Isso reduziu o tamanho em cerca de 70%, e uma posição atrás piorou.
 
 Medido. Medições próprias de técnicas conhecidas.
 

@@ -37,7 +37,7 @@ Of the 23 positions, only the one covering the whole sample failed. At 4,096 byt
 The small-block fallback, on by default, recovers most of the loss, though it still ends 56% above the best choice.
 
 ## Limits
-One synthetic block, built to provoke the failure. It shows that the failure exists and does not estimate how often real files trigger it. Exact sizes depend on the version of the Zstandard library.
+One synthetic block, built to provoke the failure. It shows that the failure exists and does not estimate how often real files trigger it. Exact sizes depend on the version of the Zstandard library. The numbers above are from 1.5.5. With 1.5.7 the failed case takes 57,213 bytes instead of 57,260, and the conclusion is the same. See the [reproductions](../../guides/REPRODUCTIONS.md).
 
 ## Open questions
 - Would several small samples, spread over the block and with the same total size, avoid the failure without costing time on ordinary files?

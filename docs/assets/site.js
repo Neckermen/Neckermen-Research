@@ -140,9 +140,68 @@
     var draw = function () {
       var n = Math.round(Math.pow(10, +$("#n", box).value)), u = 100 * (1 - Math.pow(.05, 1 / n));
       $("output", box).textContent = num(n);
-      $(".big", box).textContent = L("The failure rate could still be as high as ", "A taxa de falha ainda pode chegar a ") + num(u, u < 1 ? 3 : 1) + "%.";
+      $(".big", box).textContent = L("The failure rate could still be as high as ", "A taxa de falha ainda pode chegar a ") + num(u, u < 1 ? 3 : 2) + "%.";
     };
     box.addEventListener("input", draw); draw();
+  };
+
+  W.spring = function (box) {
+    var TURNS = 4;
+    box.innerHTML = "<h3>" + L("One spring, two recipes", "Uma mola, duas receitas") + "</h3>" + slider(L("Steps per turn", "Passos por volta"), "s", 12, 200, 1, 40) + '<div class="pair"><div><p>' + L("Old speed", "Velocidade antiga") + '</p><div class="live"></div><p class="big"></p></div><div><p>' + L("New speed", "Velocidade nova") + '</p><div class="live"></div><p class="big"></p></div></div><p class="log">' + L("Energy after " + TURNS + " turns, starting from 1. Each picture shows position and speed. The dashed circle is the true motion.", "Energia depois de " + TURNS + " voltas, começando em 1. Cada desenho mostra posição e velocidade. O círculo tracejado é o movimento real.") + "</p>";
+    var draw = function () {
+      var n = +$("#s", box).value, h = 2 * Math.PI / n, live = $$(".live", box), big = $$(".big", box);
+      $("output", box).textContent = num(n);
+      [0, 1].forEach(function (kind) {
+        var q = 1, p = 0, d = "M100 60";
+        for (var i = 0; i < n * TURNS; i++) {
+          var a = p - h * q; q += h * (kind ? a : p); p = a;
+          if (Math.abs(q) < 9 && Math.abs(p) < 9) d += "L" + (60 + 40 * q).toFixed(1) + " " + (60 - 40 * p).toFixed(1);
+        }
+        live[kind].innerHTML = '<svg viewBox="0 0 120 120" aria-hidden="true"><path d="' + d + '" fill="none" stroke="var(--' + (kind ? "main" : "alt") + ')" stroke-width="1"/><circle cx="60" cy="60" r="40" fill="none" stroke="var(--ink)" stroke-width="1" stroke-dasharray="3 3"/></svg>';
+        var e = q * q + p * p; big[kind].textContent = num(e, e < 100 ? 2 : 0);
+      });
+    };
+    box.addEventListener("input", draw); draw();
+  };
+
+  W.coin = function (box) {
+    box.innerHTML = "<h3>" + L("Bet on the next event", "Aposte no próximo evento") + "</h3>" + slider(L("Real chance", "Chance real"), "p", .01, .99, .01, .9) + slider(L("Chance you believe", "Chance em que você acredita"), "q", .01, .99, .01, .5) + '<div class="live"></div><p class="big" aria-live="polite"></p><p class="log"></p>';
+    var lg = function (x) { return Math.log(x) / Math.LN2; };
+    var draw = function () {
+      var p = +$("#p", box).value, q = +$("#q", box).value, h = -p * lg(p) - (1 - p) * lg(1 - p), c = -p * lg(q) - (1 - p) * lg(1 - q), k = 600 / Math.max(3, c), o = $$("output", box);
+      o[0].textContent = num(100 * p) + "%"; o[1].textContent = num(100 * q) + "%";
+      $(".live", box).innerHTML = '<svg viewBox="0 0 600 34" aria-hidden="true"><rect width="' + (h * k).toFixed(1) + '" height="24" fill="var(--main)"/><rect x="' + (h * k).toFixed(1) + '" width="' + ((c - h) * k).toFixed(1) + '" height="24" fill="var(--alt)"/><path d="M' + k.toFixed(1) + ' 0V34" stroke="var(--ink)" stroke-width="2"/></svg>';
+      $(".big", box).textContent = num(c, 3) + L(" bits per event", " bits por evento");
+      $(".log", box).textContent = L("Unavoidable: ", "Inevitável: ") + num(h, 3) + L(". Paid for the wrong belief: ", ". Pago pela crença errada: ") + num(Math.max(0, c - h), 3) + L(". The vertical line marks 1 bit, the cost without compression.", ". A linha vertical marca 1 bit, o custo sem comprimir.");
+    };
+    box.addEventListener("input", draw); draw();
+  };
+
+  W.guess = function (box) {
+    box.innerHTML = "<h3>" + L("Can the program guess your next key?", "O programa adivinha sua próxima tecla?") + '</h3><div class="act"><button data-k="0">A</button><button data-k="1">B</button><button data-k="r">' + L("Repeat AAB ten times", "Repetir AAB dez vezes") + '</button><button data-k="x">' + L("Start over", "Recomeçar") + '</button></div><p class="big" aria-live="polite"></p><p class="log"></p>';
+    var seen, bits, cnt;
+    // Each length of recent past keeps its own counts. The guesses are added with weights that follow the mistakes.
+    var reset = function () { seen = []; bits = 0; cnt = [{}, {}, {}, {}]; w = [.3, .3, .3, .3]; }, w;
+    var votes = function () { return cnt.map(function (c, i) { var k = seen.slice(seen.length - i).join(""); if (i > seen.length) return 0; var n = c[i ? k : ""] || [.4, .4]; return Math.log(n[1] / n[0]); }); };
+    var chance = function (x) { var s = 0; x.forEach(function (v, i) { s += v * w[i]; }); return Math.min(.99, Math.max(.01, 1 / (1 + Math.exp(-s)))); };
+    var add = function (y) {
+      var x = votes(), p = chance(x);
+      bits -= Math.log(y ? p : 1 - p) / Math.LN2;
+      x.forEach(function (v, i) { w[i] += .15 * (y - p) * v; });
+      cnt.forEach(function (c, i) { if (i > seen.length) return; var k = i ? seen.slice(seen.length - i).join("") : ""; (c[k] = c[k] || [.4, .4])[y]++; });
+      seen.push(y);
+    };
+    var draw = function () {
+      var p = seen.length ? chance(votes()) : .5;
+      $(".big", box).textContent = L("Chance of B next: ", "Chance de vir B: ") + num(100 * p) + "%";
+      $(".log", box).textContent = seen.length ? seen.slice(-40).map(function (y) { return y ? "B" : "A"; }).join("") + ". " + num(seen.length) + L(" keys stored in ", " teclas guardadas em ") + num(bits, 1) + L(" bits.", " bits.") : L("Press A and B. Try a pattern, then try to be random.", "Toque em A e B. Tente um padrão e depois tente ser aleatório.");
+    };
+    box.addEventListener("click", function (e) {
+      var k = e.target.dataset.k; if (k === undefined) return;
+      if (k === "x") reset(); else if (k === "r") for (var i = 0; i < 30; i++) add(i % 3 === 2 ? 1 : 0); else add(+k);
+      draw();
+    });
+    reset(); draw();
   };
 
   $$("[data-widget]").forEach(function (b) { W[b.dataset.widget](b); });

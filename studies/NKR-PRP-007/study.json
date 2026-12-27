@@ -1,0 +1,21 @@
+{
+  "id": "NKR-PRP-007",
+  "order": 19,
+  "field": "phys",
+  "subfield": "sim",
+  "evidence": "proved",
+  "novelty": "known",
+  "date": "2026-12-26",
+  "title": {
+    "en": "The spring that gains energy by itself",
+    "pt": "A mola que ganha energia sozinha"
+  },
+  "question": {
+    "en": "Why does a simulated spring swing wider and wider?",
+    "pt": "Por que uma mola simulada balança cada vez mais?"
+  },
+  "answer": {
+    "en": "The method adds energy at every step. Using the new speed instead of the old one stops the growth.",
+    "pt": "O método cria energia a cada passo. Usar a velocidade nova, e não a antiga, acaba com o crescimento."
+  }
+}

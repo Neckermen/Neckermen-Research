@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-YuRQ4nuJ0uF0ixaggZuwo3yVDxI5myY9Vvw+RHwMG8k='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reproductions | Neckermen Research Lab</title><meta name="description" content="Every program that recalculates the numbers of a study was run again in separate environments. Here is what matched and what did not.">
+<meta property="og:title" content="Reproductions | Neckermen Research Lab"><meta property="og:description" content="Every program that recalculates the numbers of a study was run again in separate environments. Here is what matched and what did not."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/docs/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/docs/pt/reproductions.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/docs/en/reproductions.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav aria-label="Main menu"><a href="index.html#archive">Archive</a><a href="method.html">Method</a><a href="learn.html">Learn</a><a href="progress.html">Progress</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../pt/reproductions.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html">Neckermen Research Lab</a> / Reproductions</p><h1>Reproductions</h1><div class="lead"><p>Every program that recalculates the numbers of a study was run again in separate environments. Here is what matched and what did not.</p></div></header>
+<div class="cols"><nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#results">Results</a></li><li><a href="#the-divergences">The divergences</a></li><li><a href="#what-these-runs-show">What these runs show</a></li><li><a href="#run-it-yourself">Run it yourself</a></li></ol></nav><div class="text"><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><!-- table -->
+<div class="table"><table>
+<thead>
+<tr>
+<th class="left">Environment</th>
+<th class="left">Python</th>
+<th class="left">NumPy</th>
+<th class="left">zlib</th>
+<th class="right">Programs</th>
+<th class="right">Same numbers</th>
+<th class="left">Divergent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left">Linux, clean environment</td>
+<td class="left">3.12.3</td>
+<td class="left">1.26.4</td>
+<td class="left">1.3.1.zlib-ng</td>
+<td class="right">14</td>
+<td class="right">14</td>
+<td class="left">0</td>
+</tr>
+<tr>
+<td class="left">Linux, clean environment</td>
+<td class="left">3.12.3</td>
+<td class="left">2.5.3</td>
+<td class="left">1.3.1.zlib-ng</td>
+<td class="right">14</td>
+<td class="right">14</td>
+<td class="left">0</td>
+</tr>
+<tr>
+<td class="left">Linux, clean environment</td>
+<td class="left">3.13.18</td>
+<td class="left">2.5.3</td>
+<td class="left">1.3.1.zlib-ng</td>
+<td class="right">14</td>
+<td class="right">14</td>
+<td class="left">0</td>
+</tr>
+<tr>
+<td class="left">Linux, clean environment</td>
+<td class="left">3.14.6</td>
+<td class="left">2.5.5</td>
+<td class="left">1.3.2</td>
+<td class="right">14</td>
+<td class="right">13</td>
+<td class="left">EXP-005: same as the other saved version</td>
+</tr>
+<tr>
+<td class="left">GitHub, Ubuntu</td>
+<td class="left">3.12.16</td>
+<td class="left">2.5.3</td>
+<td class="left">1.3</td>
+<td class="right">19</td>
+<td class="right">18</td>
+<td class="left">EXP-005: same as the other saved version</td>
+</tr>
+<tr>
+<td class="left">GitHub, macOS</td>
+<td class="left">3.13.17</td>
+<td class="left">2.5.3</td>
+<td class="left">1.2.12</td>
+<td class="right">19</td>
+<td class="right">17</td>
+<td class="left">EXP-004: same as the other saved version, EXP-005: same as the other saved version</td>
+</tr>
+<tr>
+<td class="left">GitHub, Ubuntu</td>
+<td class="left">3.14.10</td>
+<td class="left">2.5.3</td>
+<td class="left">1.3</td>
+<td class="right">19</td>
+<td class="right">18</td>
+<td class="left">EXP-005: same as the other saved version</td>
+</tr>
+</tbody>
+</table></div>
+<!-- /table -->
+
+<p>The first four rows cover the fourteen programs published up to 25 December 2026. The rows from GitHub cover all nineteen of today, on 27 December. The row with Python 3.13 uses the same versions as the original results, so it only shows that the program is repeatable.</p></div></details><details class="sec" id="the-divergences" open><summary><h2>The divergences</h2></summary><div class="prose"><p><strong><a href="NKR-EXP-005.html">NKR-EXP-005</a> gives other sizes with another zlib.</strong> Some Python builds carry the classic zlib and others carry zlib-ng. Both write valid files, but they search for repetitions in different ways, so the sizes change:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th class="left">Case with eight sensors, in bytes</th>
+<th class="right">zlib-ng 1.3.1</th>
+<th class="right">zlib 1.3.2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left">Untouched</td>
+<td class="right">57,230.5</td>
+<td class="right">52,000</td>
+</tr>
+<tr>
+<td class="left">Difference, 8 back</td>
+<td class="right">15,684</td>
+<td class="right">15,753.5</td>
+</tr>
+<tr>
+<td class="left">Reduction</td>
+<td class="right">72.6%</td>
+<td class="right">69.7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The conclusion is the same in both: only multiples of eight help, and eight is the best. The study now quotes both numbers, and both results are saved. This library comes inside Python and cannot be fixed by a requirements file.</p>
+<p><strong><a href="NKR-EXP-004.html">NKR-EXP-004</a> changes a little with another Zstandard.</strong> GitHub's macOS machine gave a different size, and we traced it to the library. With version 1.5.5 the failed case takes 57,260 bytes. With 1.5.7 it takes 57,213, or 0.08% less. The same single position fails in both.</p></div></details><details class="sec" id="what-these-runs-show" open><summary><h2>What these runs show</h2></summary><div class="prose"><p>They were made by the same team that maintains the archive, in clean environments and, in the automatic checks, on GitHub's machines. They confirm that the numbers do not depend on one computer. They do not replace a review by someone else.</p></div></details><details class="sec" id="run-it-yourself" open><summary><h2>Run it yourself</h2></summary><div class="prose"><pre><code class="language-bash">python -m pip install --require-hashes -r compression/requirements.txt
+python tools/reproduce.py
+</code></pre>
+<p>The comparison ignores only the names of the versions. NKR-EXP-004 also needs the libzstd library, which comes from the system. Tell us what you got in a <a href="https://github.com/Neckermen/Neckermen-Research/issues/new/choose">replication report</a>.</p></div></details></div></div></article>
+</main>
+<footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
+</body>
+</html>

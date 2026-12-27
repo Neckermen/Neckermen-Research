@@ -1,0 +1,201 @@
+{
+ "runs": [
+  {
+   "where": {
+    "en": "Linux, clean environment",
+    "pt": "Linux, ambiente limpo"
+   },
+   "python": "3.12.3",
+   "numpy": "1.26.4",
+   "zlib": "1.3.1.zlib-ng",
+   "system": "Linux",
+   "studies": {
+    "NKR-CEX-001": "same",
+    "NKR-CEX-002": "same",
+    "NKR-EXP-004": "same",
+    "NKR-EXP-005": "same",
+    "NKR-EXP-006": "same",
+    "NKR-HYP-001": "same",
+    "NKR-NTE-001": "same",
+    "NKR-NTE-002": "same",
+    "NKR-PRP-001": "same",
+    "NKR-PRP-002": "same",
+    "NKR-PRP-003": "same",
+    "NKR-PRP-004": "same",
+    "NKR-PRP-005": "same",
+    "NKR-PRP-006": "same"
+   }
+  },
+  {
+   "where": {
+    "en": "Linux, clean environment",
+    "pt": "Linux, ambiente limpo"
+   },
+   "python": "3.12.3",
+   "numpy": "2.5.3",
+   "zlib": "1.3.1.zlib-ng",
+   "system": "Linux",
+   "studies": {
+    "NKR-CEX-001": "same",
+    "NKR-CEX-002": "same",
+    "NKR-EXP-004": "same",
+    "NKR-EXP-005": "same",
+    "NKR-EXP-006": "same",
+    "NKR-HYP-001": "same",
+    "NKR-NTE-001": "same",
+    "NKR-NTE-002": "same",
+    "NKR-PRP-001": "same",
+    "NKR-PRP-002": "same",
+    "NKR-PRP-003": "same",
+    "NKR-PRP-004": "same",
+    "NKR-PRP-005": "same",
+    "NKR-PRP-006": "same"
+   }
+  },
+  {
+   "where": {
+    "en": "Linux, clean environment",
+    "pt": "Linux, ambiente limpo"
+   },
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "zlib": "1.3.1.zlib-ng",
+   "system": "Linux",
+   "studies": {
+    "NKR-CEX-001": "same",
+    "NKR-CEX-002": "same",
+    "NKR-EXP-004": "same",
+    "NKR-EXP-005": "same",
+    "NKR-EXP-006": "same",
+    "NKR-HYP-001": "same",
+    "NKR-NTE-001": "same",
+    "NKR-NTE-002": "same",
+    "NKR-PRP-001": "same",
+    "NKR-PRP-002": "same",
+    "NKR-PRP-003": "same",
+    "NKR-PRP-004": "same",
+    "NKR-PRP-005": "same",
+    "NKR-PRP-006": "same"
+   }
+  },
+  {
+   "where": {
+    "en": "Linux, clean environment",
+    "pt": "Linux, ambiente limpo"
+   },
+   "python": "3.14.6",
+   "numpy": "2.5.5",
+   "zlib": "1.3.2",
+   "system": "Linux",
+   "studies": {
+    "NKR-CEX-001": "same",
+    "NKR-CEX-002": "same",
+    "NKR-EXP-004": "same",
+    "NKR-EXP-005": "alternative",
+    "NKR-EXP-006": "same",
+    "NKR-HYP-001": "same",
+    "NKR-NTE-001": "same",
+    "NKR-NTE-002": "same",
+    "NKR-PRP-001": "same",
+    "NKR-PRP-002": "same",
+    "NKR-PRP-003": "same",
+    "NKR-PRP-004": "same",
+    "NKR-PRP-005": "same",
+    "NKR-PRP-006": "same"
+   }
+  },
+  {
+   "where": {
+    "en": "GitHub, Ubuntu",
+    "pt": "GitHub, Ubuntu"
+   },
+   "python": "3.12.16",
+   "numpy": "2.5.3",
+   "zlib": "1.3",
+   "system": "Linux",
+   "studies": {
+    "NKR-CEX-001": "same",
+    "NKR-CEX-002": "same",
+    "NKR-EXP-004": "same",
+    "NKR-EXP-005": "alternative",
+    "NKR-EXP-006": "same",
+    "NKR-EXP-007": "same",
+    "NKR-EXP-008": "same",
+    "NKR-HYP-001": "same",
+    "NKR-NTE-001": "same",
+    "NKR-NTE-002": "same",
+    "NKR-PRP-001": "same",
+    "NKR-PRP-002": "same",
+    "NKR-PRP-003": "same",
+    "NKR-PRP-004": "same",
+    "NKR-PRP-005": "same",
+    "NKR-PRP-006": "same",
+    "NKR-PRP-007": "same",
+    "NKR-PRP-008": "same",
+    "NKR-PRP-009": "same"
+   }
+  },
+  {
+   "where": {
+    "en": "GitHub, macOS",
+    "pt": "GitHub, macOS"
+   },
+   "python": "3.13.17",
+   "numpy": "2.5.3",
+   "zlib": "1.2.12",
+   "system": "Darwin",
+   "studies": {
+    "NKR-CEX-001": "same",
+    "NKR-CEX-002": "same",
+    "NKR-EXP-004": "alternative",
+    "NKR-EXP-005": "alternative",
+    "NKR-EXP-006": "same",
+    "NKR-EXP-007": "same",
+    "NKR-EXP-008": "same",
+    "NKR-HYP-001": "same",
+    "NKR-NTE-001": "same",
+    "NKR-NTE-002": "same",
+    "NKR-PRP-001": "same",
+    "NKR-PRP-002": "same",
+    "NKR-PRP-003": "same",
+    "NKR-PRP-004": "same",
+    "NKR-PRP-005": "same",
+    "NKR-PRP-006": "same",
+    "NKR-PRP-007": "same",
+    "NKR-PRP-008": "same",
+    "NKR-PRP-009": "same"
+   }
+  },
+  {
+   "where": {
+    "en": "GitHub, Ubuntu",
+    "pt": "GitHub, Ubuntu"
+   },
+   "python": "3.14.10",
+   "numpy": "2.5.3",
+   "zlib": "1.3",
+   "system": "Linux",
+   "studies": {
+    "NKR-CEX-001": "same",
+    "NKR-CEX-002": "same",
+    "NKR-EXP-004": "same",
+    "NKR-EXP-005": "alternative",
+    "NKR-EXP-006": "same",
+    "NKR-EXP-007": "same",
+    "NKR-EXP-008": "same",
+    "NKR-HYP-001": "same",
+    "NKR-NTE-001": "same",
+    "NKR-NTE-002": "same",
+    "NKR-PRP-001": "same",
+    "NKR-PRP-002": "same",
+    "NKR-PRP-003": "same",
+    "NKR-PRP-004": "same",
+    "NKR-PRP-005": "same",
+    "NKR-PRP-006": "same",
+    "NKR-PRP-007": "same",
+    "NKR-PRP-008": "same",
+    "NKR-PRP-009": "same"
+   }
+  }
+ ]
+}

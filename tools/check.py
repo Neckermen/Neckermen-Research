@@ -11,6 +11,13 @@ for d in sorted((ROOT / "studies").glob("NKR-*")):
         errors.append(f"{d.name}: languages differ in structure {count(en)} {count(pt)}")
     if json.loads((d / "study.json").read_text(encoding="utf-8"))["id"] != d.name:
         errors.append(f"{d.name}: id")
+for en in sorted([*(ROOT / "guides").glob("*.md"), *(ROOT / "compression").glob("BSL5*.md"), *(ROOT / "compression/corpus").glob("*.md")]):
+    if not en.name.endswith(".pt-BR.md"):
+        pt = en.with_name(en.name[:-3] + ".pt-BR.md")
+        if not pt.exists():
+            errors.append(f"{en.name}: no Portuguese version")
+        elif count(en.read_text(encoding="utf-8")) != count(pt.read_text(encoding="utf-8")):
+            errors.append(f"{en.name}: languages differ in structure")
 seen = 0
 for f in [p for p in ROOT.rglob("*") if p.suffix in (".md", ".html") and ".git" not in p.parts and ".venv" not in p.parts]:
     t = f.read_text(encoding="utf-8")

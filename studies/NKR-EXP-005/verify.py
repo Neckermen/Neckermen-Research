@@ -50,6 +50,9 @@ for x in eight:
 assert most <= 8
 one = [walk(1, s) for s in seeds]
 noise = [random.Random(s).randbytes(N) for s in seeds]
+# The conclusions must hold with any zlib, even where the sizes differ.
+best = min(by_distance, key=by_distance.get)
+assert best == 8 and all((by_distance[d] < 0.6 * by_distance[1]) == (d % 8 == 0) for d in by_distance)
 row = lambda data: {"untouched": median(map(size, data)), "back_1": median(size(back(x, 1)) for x in data),
                     "back_8": median(size(back(x, 8)) for x in data), "split": median(size(split(x, 8)) for x in data),
                     "split_then_back_1": median(size(back(split(x, 8), 1)) for x in data)}

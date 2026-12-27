@@ -6,6 +6,8 @@ Independent research in mathematics and computing. Each record says what was pro
 
 **[Open the interactive site](https://neckermen.github.io/Neckermen-Research/docs/en/index.html)**
 
+[Method](guides/METHOD.md) · [Learn](guides/LEARN.md) · [Progress](guides/PROGRESS.md) · [Reproductions](guides/REPRODUCTIONS.md)
+
 ## Browse the archive
 
 <details>
@@ -321,12 +323,102 @@ Worked example. Known result, rederived or explained here.
 </details>
 
 <details>
-<summary><strong>Data compression</strong> (5)</summary>
+<summary><strong>Computational physics</strong> (1)</summary>
 <br>
 
 <blockquote>
 <details>
-<summary>Codecs (3)</summary>
+<summary>Simulation (1)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>Why does a simulated spring swing wider and wider?</summary>
+<br>
+
+**The spring that gains energy by itself**
+
+The method adds energy at every step. Using the new speed instead of the old one stops the growth.
+
+Proved. Known result, rederived or explained here.
+
+[Read the full study, NKR-PRP-007](studies/NKR-PRP-007/README.md)
+
+[Problem](studies/NKR-PRP-007/README.md#problem), [foundation](studies/NKR-PRP-007/README.md#foundation), [proof](studies/NKR-PRP-007/README.md#proof), [results](studies/NKR-PRP-007/README.md#results), [limits](studies/NKR-PRP-007/README.md#limits), [open questions](studies/NKR-PRP-007/README.md#open-questions), [references](studies/NKR-PRP-007/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+</details>
+
+<details>
+<summary><strong>Information theory</strong> (2)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>What cannot be done (1)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>Can a perfect compressor shrink any file?</summary>
+<br>
+
+**No compressor shortens everything**
+
+No. At most 0.4% of the files of a given size can lose even one byte.
+
+Proved. Known result, rederived or explained here.
+
+[Read the full study, NKR-PRP-008](studies/NKR-PRP-008/README.md)
+
+[Problem](studies/NKR-PRP-008/README.md#problem), [foundation](studies/NKR-PRP-008/README.md#foundation), [proof](studies/NKR-PRP-008/README.md#proof), [results](studies/NKR-PRP-008/README.md#results), [limits](studies/NKR-PRP-008/README.md#limits), [open questions](studies/NKR-PRP-008/README.md#open-questions), [references](studies/NKR-PRP-008/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>The cost of a guess (1)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>How much does it cost to believe the wrong chance?</summary>
+<br>
+
+**The price of a wrong guess**
+
+Always something, never a gain. Learning the right chance on the way costs only a few bits.
+
+Proved. Known result, rederived or explained here.
+
+[Read the full study, NKR-PRP-009](studies/NKR-PRP-009/README.md)
+
+[Problem](studies/NKR-PRP-009/README.md#problem), [foundation](studies/NKR-PRP-009/README.md#foundation), [proof](studies/NKR-PRP-009/README.md#proof), [results](studies/NKR-PRP-009/README.md#results), [limits](studies/NKR-PRP-009/README.md#limits), [open questions](studies/NKR-PRP-009/README.md#open-questions), [references](studies/NKR-PRP-009/README.md#references)
+
+</details>
+</blockquote>
+
+</details>
+</blockquote>
+
+</details>
+
+<details>
+<summary><strong>Data compression</strong> (7)</summary>
+<br>
+
+<blockquote>
+<details>
+<summary>Codecs (5)</summary>
 <br>
 
 <blockquote>
@@ -383,6 +475,42 @@ Measured. Original measurements of known techniques.
 </details>
 </blockquote>
 
+<blockquote>
+<details>
+<summary>Is predicting every bit better than choosing the best transform?</summary>
+<br>
+
+**BSL5: learning while reading**
+
+In size, yes: 22.5% below XZ on 86 files never opened before. In exchange, it extracts tens of times more slowly.
+
+Measured. Original measurements of known techniques.
+
+[Read the full study, NKR-EXP-007](studies/NKR-EXP-007/README.md)
+
+[Problem](studies/NKR-EXP-007/README.md#problem), [foundation](studies/NKR-EXP-007/README.md#foundation), [evidence](studies/NKR-EXP-007/README.md#evidence), [results](studies/NKR-EXP-007/README.md#results), [limits](studies/NKR-EXP-007/README.md#limits), [open questions](studies/NKR-EXP-007/README.md#open-questions), [references](studies/NKR-EXP-007/README.md#references)
+
+</details>
+</blockquote>
+
+<blockquote>
+<details>
+<summary>How does BSL5 compare with PAQ, cmix and specialised tools?</summary>
+<br>
+
+**BSL5 against its strongest rivals**
+
+PAQ makes smaller files in most cases. BSL5 wins on PNG images and progressive JPEG, and is over a hundred times faster.
+
+Measured. Original measurements of known techniques.
+
+[Read the full study, NKR-EXP-008](studies/NKR-EXP-008/README.md)
+
+[Problem](studies/NKR-EXP-008/README.md#problem), [foundation](studies/NKR-EXP-008/README.md#foundation), [evidence](studies/NKR-EXP-008/README.md#evidence), [results](studies/NKR-EXP-008/README.md#results), [limits](studies/NKR-EXP-008/README.md#limits), [open questions](studies/NKR-EXP-008/README.md#open-questions), [references](studies/NKR-EXP-008/README.md#references)
+
+</details>
+</blockquote>
+
 </details>
 </blockquote>
 
@@ -416,7 +544,7 @@ Measured. Original measurements of known techniques.
 
 **Which neighbour predicts best?**
 
-Eight. It cut the size by 72.6%, while one position back made it worse.
+Eight. It cut the size by about 70%, while one position back made it worse.
 
 Measured. Original measurements of known techniques.
 

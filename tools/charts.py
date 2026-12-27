@@ -20,10 +20,11 @@ def text(x, y, s, size=15, fill="{ink}", anchor="start", weight=400):
     return f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" fill="{fill}" text-anchor="{anchor}" font-weight="{weight}">{s}</text>'
 
 
-def svg(h, title, body):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 {W+32} {h+20}" role="img" aria-label="{title}" '
+def svg(h, title, body, w=W):
+    small = ' class="small"' if w < W else ""  # fits a phone without scrolling
+    return (f'<svg xmlns="http://www.w3.org/2000/svg"{small} viewBox="-16 -10 {w+32} {h+20}" role="img" aria-label="{title}" '
             f'font-family="Archivo, Helvetica, Arial, sans-serif"><title>{title}</title>'
-            f'<rect x="-16" y="-10" width="{W+32}" height="{h+20}" fill="{{bg}}"/>' + "".join(body) + "</svg>")
+            f'<rect x="-16" y="-10" width="{w+32}" height="{h+20}" fill="{{bg}}"/>' + "".join(body) + "</svg>")
 
 
 def bars(title, rows, lang, unit):
@@ -39,6 +40,24 @@ def bars(title, rows, lang, unit):
                 text(x0 + w + 8, y + 18, num(value, lang), 14, weight=700 if hot else 400)]
     out.append(text(x0, top + len(rows) * step + 14, unit, 13, "{soft}"))
     return svg(top + len(rows) * step + 28, title, out)
+
+
+def sides(title, rows, lang, left, right):
+    """rows: (label, percent). Bars grow from zero to either side."""
+    w0 = 440
+    x0, x1, top, step = 104, w0, 92, 34
+    low, high = max(-r[1] for r in rows), max(r[1] for r in rows)
+    k = (x1 - x0 - 124) / (low + high)
+    mid = x0 + 62 + low * k
+    out = [text(0, 22, title, 17, weight=600), text(mid - 10, 66, left, 13, "{main}", "end", 600), text(mid + 10, 66, right, 13, "{alt}", "start", 600)]
+    for i, (label, v) in enumerate(rows):
+        y, w = top + i * step, abs(v) * k
+        s = ("+" if v > 0 else "−") + num(abs(v), lang, 1) + "%"
+        out += [text(0, y + 16, label, 15), f'<rect x="{mid if v > 0 else mid - w:.1f}" y="{y}" width="{w:.1f}" height="22" fill="{{{"alt" if v > 0 else "main"}}}"/>',
+                text(mid + w + 8 if v > 0 else mid - w - 8, y + 16, s, 14, anchor="start" if v > 0 else "end", weight=600)]
+    end = top + len(rows) * step
+    out.append(f'<line x1="{mid:.1f}" x2="{mid:.1f}" y1="{top - 8}" y2="{end}" stroke="{{ink}}" stroke-width="1.5"/>')
+    return svg(end + 10, title, out, w0)
 
 
 def plot(title, xlabel, ylabel, series, xticks, yticks, xlog=False, ylog=False, hline=None, right=170, h=400):
@@ -133,6 +152,18 @@ def figures(lang):
           text(x0, base + 74, L(f"Dashed line: theoretical floor, {n(round(fl/1000,1),1)} thousand bytes", f"Linha tracejada: piso teórico, {n(round(fl/1000,1),1)} mil bytes"), 13, "{alt}"),
           text((x0 + W) / 2, base + 46, L("Distance back, in bytes", "Distância para trás, em bytes"), 13, "{soft}", "middle")]
     out["EXP-005"] = svg(base + 88, L("Compressed size by distance", "Tamanho comprimido por distância"), o)
+    p = data("EXP-007")["proofs"]["loose_files"]["encoded"]
+    out["EXP-007"] = bars(L("86 files never opened before", "86 arquivos nunca abertos antes"), [(m if k else m.replace("padrao", L("standard", "padrão")), p[m], not k) for k, m in enumerate(("BSL5 padrao", "BSL4", "XZ 9e", "Zstandard 22", "BSL3", "BSL2"))], lang, kb)
+    b = data("EXP-008")["duels"]["best PAQ, by type"]
+    names = {"program": ("Programs", "Programas"), "code": ("Source code", "Código"), "text": ("Text", "Texto"), "data": ("Data", "Dados"), "png": ("PNG", "PNG"), "jpeg": ("JPEG", "JPEG"), "sound": ("Sound", "Som"), "font": ("Fonts", "Fontes"), "package": ("Packages", "Pacotes")}
+    out["EXP-008"] = sides(L("BSL5 file size against the best PAQ result", "Tamanho no BSL5 contra o melhor do PAQ"), sorted(((L(*names[k]), v["change_percent"]) for k, v in b.items()), key=lambda r: r[1]), lang, L("BSL5 is smaller", "BSL5 é menor"), L("BSL5 is larger", "BSL5 é maior"))
+    e = data("PRP-007")["energy_after_turns"]
+    out["PRP-007"] = plot(L("Energy of a spring that should keep it forever", "Energia de uma mola que deveria conservá-la para sempre"), L("Turns", "Voltas"), L("Energy, starting from 1", "Energia, começando em 1"),
+        [(L("Old speed", "Velocidade antiga"), [(k, v) for k, v in e["euler"] if k <= 10], "alt", "", "circle", 0), (L("New speed", "Velocidade nova"), [(k, v) for k, v in e["symplectic"] if k <= 10], "main", "", "square", 0)],
+        [(1, "1"), (4, "4"), (7, "7"), (10, "10")], [(0.5, n(0.5, 1)), (1, "1"), (10, "10"), (100, "100"), (1000, n(1000))], ylog=True)
+    c = data("PRP-009")["cost_of_each_belief_when_the_truth_is_0.9"]
+    out["PRP-009"] = plot(L("What a belief costs when the real chance is 90%", "Quanto custa uma crença quando a chance real é 90%"), L("Chance you believe", "Chance em que você acredita"), L("Bits per event", "Bits por evento"),
+        [(L("Cost", "Custo"), c, "main", "", None, 0)], [(0, "0%"), (0.5, "50%"), (1, "100%")], [(0, "0"), (1, "1"), (2, "2"), (3, "3"), (4, "4")], hline=(0.469, L("Lowest: 0.469", "Mínimo: 0,469")))
     a = data("EXP-006")
     gap = {int(k): a["binary"][k] - a["best"][k] for k in a["best"]}
     shade = {0: ("{bg}", "{ink}", "{line}"), 1: ("{pale}", "{ink}", "{pale}"), 2: ("{main}", "{bg}", "{main}"), 4: ("{alt}", "{bg}", "{alt}")}

@@ -1,0 +1,17 @@
+{
+  "average_bits_saved_by_the_best_code": {
+    "8": 1.9609,
+    "16": 1.9997
+  },
+  "at_most_this_percent_shrinks_by_k_bytes": {
+    "1": 0.392,
+    "2": 0.00153,
+    "3": 5.98e-06
+  },
+  "random_files_4096_bytes": 1000,
+  "random_files_that_shrank": {
+    "zlib 9": 0,
+    "bzip2 9": 0,
+    "xz 9": 0
+  }
+}

@@ -1,6 +1,6 @@
 """Builds the README index, study headers, figures and the site in docs/. Usage: python tools/build.py
 
-Needs: pip install markdown
+Needs: python -m pip install --require-hashes -r tools/requirements.txt
 A new study needs only its folder in studies/. Nothing here has to change unless it opens a new field.
 """
 import base64, hashlib, html, json, pathlib, re
@@ -29,6 +29,11 @@ FIELDS = [
     ("dist", {"en": "Distributed systems", "pt": "Sistemas distribuídos"}, [
         ("rel", {"en": "Reliability", "pt": "Confiabilidade"}),
         ("ledger", {"en": "Incomplete records", "pt": "Registros incompletos"})]),
+    ("phys", {"en": "Computational physics", "pt": "Física computacional"}, [
+        ("sim", {"en": "Simulation", "pt": "Simulação"})]),
+    ("info", {"en": "Information theory", "pt": "Teoria da informação"}, [
+        ("bounds", {"en": "What cannot be done", "pt": "O que não dá para fazer"}),
+        ("cost", {"en": "The cost of a guess", "pt": "O custo de um palpite"})]),
     ("comp", {"en": "Data compression", "pt": "Compressão de dados"}, [
         ("codec", {"en": "Codecs", "pt": "Codificadores"}),
         ("limits", {"en": "Choices and limits", "pt": "Escolhas e limites"})]),
@@ -54,17 +59,21 @@ T = {
         clear="Clear filters", how="How to read a record", hownote="Every record states how its result is supported. The code in the name repeats it: HYP for a hypothesis, PRP for a proposition, CEX for a counterexample, EXP for an experiment and NTE for a note.",
         novel="A separate line says what is new. Most of what is here is known mathematics, explained and checked again. When we looked for an earlier source and did not find one, the record says so and still claims no priority.",
         join="Take part", joinnote="A failed replication is as useful as a successful one.", disc="Ask or discuss", issue="Report an error", contrib="Propose a study", rep="Repeat a compression test", home="Archive", theme="Theme", skip="Skip to content",
-        contents="In this study", recorded="Recorded on", src="Source on GitHub", check="Run the check", checknote="This program recomputes the numbers quoted here.", saved="saved results", prev="Previous", next="Next", cite="How to cite", foot="Maintained by Neckermen.",
+        onpage="On this page", contents="In this study", recorded="Recorded on", src="Source on GitHub", check="Run the check", checknote="This program recomputes the numbers quoted here.", saved="saved results", prev="Previous", next="Next", cite="How to cite", foot="Maintained by Neckermen.",
         field_cap="Combine the magenta numbers by adding and multiplying, as often as you like. Blue squares can be reached. Empty ones never can.", field_hint="Press any square to add or remove a starting number.", why="Why multiplying does not help", status="Evidence"),
     "pt": dict(lang="pt-BR", visit="Abrir o site interativo", menu="Menu principal", near="Outros estudos", other="English", tag="Pesquisa independente em matemática e computação", lead="Cada registro diz o que foi provado, o que foi medido e onde o resultado deixa de valer.",
         browse="Explore o acervo", search="Buscar no acervo", all="Todos", record="registro", records="registros", read="Ler o estudo completo", none="Nenhum registro corresponde. Limpe a busca ou escolha outro tipo de evidência.",
         clear="Limpar filtros", how="Como ler um registro", hownote="Todo registro informa como seu resultado se sustenta. O código no nome repete a informação: HYP para hipótese, PRP para proposição, CEX para contraexemplo, EXP para experimento e NTE para nota.",
         novel="Uma linha separada diz o que há de novo. A maior parte do que está aqui é matemática conhecida, explicada e conferida de novo. Quando procuramos uma fonte anterior e não achamos, o registro diz isso e ainda assim não reivindica prioridade.",
         join="Participe", joinnote="Uma reprodução que falha é tão útil quanto uma que dá certo.", disc="Perguntar ou discutir", issue="Apontar um erro", contrib="Propor um estudo", rep="Repetir um teste de compressão", home="Acervo", theme="Tema", skip="Ir para o conteúdo",
-        contents="Neste estudo", recorded="Registrado em", src="Fonte no GitHub", check="Rodar a verificação", checknote="Este programa recalcula os números citados aqui.", saved="resultados salvos", prev="Anterior", next="Próximo", cite="Como citar", foot="Mantido por Neckermen.",
+        onpage="Nesta página", contents="Neste estudo", recorded="Registrado em", src="Fonte no GitHub", check="Rodar a verificação", checknote="Este programa recalcula os números citados aqui.", saved="resultados salvos", prev="Anterior", next="Próximo", cite="Como citar", foot="Mantido por Neckermen.",
         field_cap="Combine os números em magenta somando e multiplicando, quantas vezes quiser. Os quadrados azuis são alcançáveis. Os vazios nunca são.", field_hint="Toque em qualquer quadrado para incluir ou retirar um número inicial.", why="Por que multiplicar não ajuda", status="Evidência"),
 }
-WIDGETS = {"NKR-HYP-001": "dial", "NKR-PRP-002": "field", "NKR-PRP-004": "chain", "NKR-PRP-005": "euclid", "NKR-PRP-006": "machines", "NKR-CEX-001": "bound"}
+WIDGETS = {"NKR-HYP-001": "dial", "NKR-PRP-002": "field", "NKR-PRP-004": "chain", "NKR-PRP-005": "euclid", "NKR-PRP-006": "machines", "NKR-CEX-001": "bound", "NKR-PRP-007": "spring", "NKR-PRP-009": "coin", "NKR-EXP-007": "guess"}
+# Pages written in guides/ and shown on the site: file, address, menu label.
+PAGES = [("METHOD", "method", {"en": "Method", "pt": "Método"}), ("LEARN", "learn", {"en": "Learn", "pt": "Aprender"}),
+         ("PROGRESS", "progress", {"en": "Progress", "pt": "Andamento"}), ("REPRODUCTIONS", "reproductions", {"en": "Reproductions", "pt": "Reproduções"})]
+MENU = ("method", "learn", "progress")
 esc = html.escape
 THEME_JS = 'try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}'
 GATE_JS = 'location.replace(BASE((navigator.language||"").toLowerCase().indexOf("pt")===0?"pt":"en")+"/index.html"+location.hash)'
@@ -142,6 +151,8 @@ def home_readmes(studies):
         p = [picture("assets/", "banner", l, "Neckermen Research Lab. " + t["tag"]), f"\n[{t['other']}]({FILE[o]})\n", f"{t['tag']}. {t['lead']}\n"]
         if SITE_LIVE:
             p.append(f"**[{t['visit']}]({SITE}/{l}/index.html)**\n")
+        c = "" if l == "en" else ".pt-BR"
+        p.append(" · ".join(f"[{n[l]}](guides/{f}{c}.md)" for f, _, n in PAGES) + "\n")
         p.append(f"## {t['browse']}\n")
         for f, name, subs in FIELDS:
             mine = [s for s in studies if s["field"] == f]
@@ -179,18 +190,74 @@ LOGO = '<svg class="logo" viewBox="0 0 31 31" aria-hidden="true">' + "".join(
     f'<rect x="{k%3*11+.75}" y="{k//3*11+.75}" width="7.5" height="7.5" class="{"s" if k+1 in (3,5) else "r" if charts.reach({3,5},9)[k+1] else "g"}"/>' for k in range(9)) + "</svg>"
 
 
-def to_html(md, l):
+def to_html(md, l, ident=""):
     def link(m):
         text, url = m.group(1), m.group(2)
         k = re.match(r"\.\./(NKR-[A-Z]+-\d+)/README", url)
         if k:
             return f"[{text}]({k.group(1)}.html)"
+        g = {f"../../guides/{f}{'' if l == 'en' else '.pt-BR'}.md": a for f, a, _ in PAGES}
+        if url in g:
+            return f"[{text}]({g[url]}.html)"
         if url.startswith("../../"):
             return f"[{text}]({REPO}/blob/main/{url[6:]})"
+        if re.fullmatch(r"[\w.-]+\.(json|py)", url):
+            return f"[{text}]({REPO}/blob/main/studies/{ident}/{url})"
         return m.group(0)
     h = markdown.markdown(re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, md), extensions=["tables", "sane_lists"])
     h = re.sub(r' style="text-align: (\w+);"', r' class="\1"', h)
     return h.replace("<table>", '<div class="table"><table>').replace("</table>", "</table></div>")
+
+
+def guide_html(md, l):
+    """Links from guides/ point to the site when the target has a page there, otherwise to GitHub."""
+    pages = {f"{f}{'' if l == 'en' else '.pt-BR'}.md": f"{a}.html" for f, a, _ in PAGES}
+    def link(m):
+        text, url = m.group(1), m.group(2)
+        path, _, frag = url.partition("#")
+        k = re.match(r"\.\./studies/(NKR-[A-Z]+-\d+)/README", path)
+        if k:
+            return f"[{text}]({k.group(1)}.html)"
+        if path in pages:
+            return f"[{text}]({pages[path]}{'#' + frag if frag else ''})"
+        if path.startswith("../"):
+            return f"[{text}]({REPO}/blob/main/{url[3:]})"
+        return f"[{text}]({REPO}/blob/main/guides/{url})" if path and "://" not in path else m.group(0)
+    md = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, md)
+    h = markdown.markdown(md, extensions=["tables", "sane_lists", "fenced_code"])
+    h = re.sub(r' style="text-align: (\w+);"', r' class="\1"', h)
+    h = re.sub(r"<!-- widget: (\w+) -->", r'<div class="play" data-widget="\1"></div>', h)
+    return h.replace("<table>", '<div class="table"><table>').replace("</table>", "</table></div>")
+
+
+def reproductions():
+    """Writes the generated table of guides/REPRODUCTIONS from studies/reproductions.json."""
+    d = json.loads((STUDIES / "reproductions.json").read_text(encoding="utf-8"))
+    word = {"en": {"same": "same", "alternative": "same as the other saved version", "differs": "different", "failed": "failed"},
+            "pt": {"same": "igual", "alternative": "igual à outra versão salva", "differs": "diferente", "failed": "falhou"}}
+    head = {"en": ["Environment", "Python", "NumPy", "zlib", "Programs", "Same numbers", "Divergent"], "pt": ["Ambiente", "Python", "NumPy", "zlib", "Programas", "Números iguais", "Divergentes"]}
+    for l in LANGS:
+        rows = ["| " + " | ".join(head[l]) + " |", "|:--|:--|:--|:--|--:|--:|:--|"]
+        for r in d["runs"]:
+            odd = [f"{k[4:]}: {word[l][v]}" for k, v in r["studies"].items() if v != "same"]
+            rows.append(f"| {r['where'][l]} | {r['python']} | {r['numpy']} | {r['zlib']} | {len(r['studies'])} | {sum(v == 'same' for v in r['studies'].values())} | {', '.join(odd) or '0'} |")
+        path = ROOT / "guides" / f"REPRODUCTIONS{'' if l == 'en' else '.pt-BR'}.md"
+        write(path, re.sub(r"<!-- table -->.*?<!-- /table -->", lambda m: "<!-- table -->\n" + "\n".join(rows) + "\n<!-- /table -->", path.read_text(encoding="utf-8"), flags=re.S))
+
+
+def guide_pages():
+    for l in LANGS:
+        for f, address, _ in PAGES:
+            md = (ROOT / "guides" / f"{f}{'' if l == 'en' else '.pt-BR'}.md").read_text(encoding="utf-8")
+            md = re.sub(r"<!-- github -->.*?<!-- /github -->", "", md, flags=re.S)  # makes sense only on GitHub
+            title = re.search(r"^# (.+)$", md, re.M).group(1)
+            intro, *_ = md[md.index("\n", md.index("# " + title)):].split("\n## ")
+            secs = re.findall(r"^## (.+?)\n(.*?)(?=^## |\Z)", md, re.S | re.M)
+            toc = "".join(f'<li><a href="#{slug(h)}">{esc(h)}</a></li>' for h, _ in secs)
+            text = "".join(f'<details class="sec" id="{slug(h)}" open><summary><h2>{esc(h)}</h2></summary><div class="prose">{guide_html(b, l)}</div></details>' for h, b in secs)
+            body = f"""<article><header class="top"><p class="crumb"><a href="index.html">Neckermen Research Lab</a> / {esc(title)}</p><h1>{esc(title)}</h1><div class="lead">{guide_html(intro.strip(), l)}</div></header>
+<div class="cols"><nav class="toc" aria-label="{T[l]['onpage']}"><p>{T[l]['onpage']}</p><ol>{toc}</ol></nav><div class="text">{text}</div></div></article>"""
+            write(DOCS / l / f"{address}.html", page(l, f"{address}.html", f"{title} | Neckermen Research Lab", re.sub(r"[*\[\]]|\(.*?\)", "", intro.strip().split("\n\n")[0]), body))
 
 
 def page(l, name, title, desc, body, depth=1):
@@ -210,7 +277,7 @@ def page(l, name, title, desc, body, depth=1):
 <body>
 <a class="skip" href="#main">{t['skip']}</a>
 <header class="bar"><a class="brand" href="index.html">{LOGO}<span>Neckermen Research Lab</span></a>
-<nav aria-label="{t['menu']}"><a href="index.html#archive">{t['home']}</a><a href="index.html#how">{t['how']}</a><a href="{REPO}">GitHub</a></nav>
+<nav aria-label="{t['menu']}"><a href="index.html#archive">{t['home']}</a>{"".join(f'<a href="{a}.html">{n[l]}</a>' for _, a, n in PAGES if a in MENU)}<a href="{REPO}">GitHub</a></nav>
 <div class="tools"><a href="../{o}/{name}" lang="{T[o]['lang']}" hreflang="{T[o]['lang']}">{t['other']}</a><button type="button" id="theme">{t['theme']}</button></div></header>
 <main id="main">
 {body}
@@ -237,7 +304,7 @@ def site(studies, figs):
                 rows = []
                 for s in these:
                     ev = EVIDENCE[s["evidence"]][0][l]
-                    parts = "".join(f'<details class="part"><summary>{esc(h)}</summary><div class="prose">{to_html(b, l)}</div></details>' for h, b in s["sections"][l])
+                    parts = "".join(f'<details class="part"><summary>{esc(h)}</summary><div class="prose">{to_html(b, l, s["id"])}</div></details>' for h, b in s["sections"][l])
                     find = esc(" ".join([s["id"], s["title"][l], s["question"][l], s["answer"][l], name[l], sname[l], ev]).lower())
                     rows.append(f'<details class="study" data-evidence="{s["evidence"]}" data-find="{find}"><summary>{mark(s["evidence"])}<span class="q">{esc(s["question"][l])}</span><span class="ev">{ev}</span></summary>'
                                 f'<div class="open"><p class="answer">{esc(s["answer"][l])}</p><a class="go" href="{s["id"]}.html">{t["read"]}</a><span class="id">{s["id"]}</span><div class="parts">{parts}</div></div></details>')
@@ -266,7 +333,7 @@ def site(studies, figs):
                     show = f'<div class="play" data-widget="{w}"></div>'
                 if key in figs[l]:
                     show += f'<figure class="chart">{charts.paint(figs[l][key], "site")}</figure>'
-            secs = "".join(f'<details class="sec" id="{slug(h)}" open><summary><h2>{esc(h)}</h2></summary><div class="prose">{to_html(b, l)}</div></details>' + (show if n == 0 else "") for n, (h, b) in enumerate(s["sections"][l]))
+            secs = "".join(f'<details class="sec" id="{slug(h)}" open><summary><h2>{esc(h)}</h2></summary><div class="prose">{to_html(b, l, s["id"])}</div></details>' + (show if n == 0 else "") for n, (h, b) in enumerate(s["sections"][l]))
             if (s["dir"] / "verify.py").exists():
                 base = f"{REPO}/blob/main/studies/{s['id']}"
                 secs += f'<details class="sec" id="check" open><summary><h2>{t["check"]}</h2></summary><div class="prose"><p>{t["checknote"]} <a href="{base}/verify.py">verify.py</a>, <a href="{base}/results.json">{t["saved"]}</a>.</p><pre><code>python studies/{s["id"]}/verify.py</code></pre></div></details>'
@@ -307,6 +374,8 @@ def main():
                 write(ASSETS / "figures" / f"NKR-{key}-{l}-{th}.svg", charts.paint(drawing, th))
     study_readmes(studies, figs)
     home_readmes(studies)
+    reproductions()
+    guide_pages()
     site(studies, figs)
     print(f"{len(studies)} studies built")
 

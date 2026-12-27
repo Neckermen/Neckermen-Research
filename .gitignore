@@ -5,4 +5,4 @@ __pycache__/
 benchmark.json
 libbsl5_nucleo.*
 *.bsl5
-corpus/files/
+compression/corpus/files/

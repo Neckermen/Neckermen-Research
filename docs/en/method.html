@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-YuRQ4nuJ0uF0ixaggZuwo3yVDxI5myY9Vvw+RHwMG8k='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How we work | Neckermen Research Lab</title><meta name="description" content="A result enters the archive only when a reader can check it. These are the rules we follow, and the points where they are still not enough.">
+<meta property="og:title" content="How we work | Neckermen Research Lab"><meta property="og:description" content="A result enters the archive only when a reader can check it. These are the rules we follow, and the points where they are still not enough."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/docs/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/docs/pt/method.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/docs/en/method.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
+<nav aria-label="Main menu"><a href="index.html#archive">Archive</a><a href="method.html">Method</a><a href="learn.html">Learn</a><a href="progress.html">Progress</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<div class="tools"><a href="../pt/method.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
+<main id="main">
+<article><header class="top"><p class="crumb"><a href="index.html">Neckermen Research Lab</a> / How we work</p><h1>How we work</h1><div class="lead"><p>A result enters the archive only when a reader can check it. These are the rules we follow, and the points where they are still not enough.</p></div></header>
+<div class="cols"><nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#the-question-comes-first">The question comes first</a></li><li><a href="#before-measuring">Before measuring</a></li><li><a href="#every-number-has-a-program">Every number has a program</a></li><li><a href="#what-is-new">What is new</a></li><li><a href="#being-wrong">Being wrong</a></li><li><a href="#what-this-method-does-not-guarantee">What this method does not guarantee</a></li></ol></nav><div class="text"><details class="sec" id="the-question-comes-first" open><summary><h2>The question comes first</h2></summary><div class="prose"><p>Each study answers one question, written before the method. The answer is one of five kinds:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th class="left">Kind</th>
+<th class="left">What it needs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="left">Proved</td>
+<td class="left">A complete argument, valid in every case it covers</td>
+</tr>
+<tr>
+<td class="left">Refuted</td>
+<td class="left">One counterexample that anyone can check</td>
+</tr>
+<tr>
+<td class="left">Measured</td>
+<td class="left">Data, conditions and limits. It describes what was tested</td>
+</tr>
+<tr>
+<td class="left">Open hypothesis</td>
+<td class="left">A statement clear enough to fail</td>
+</tr>
+<tr>
+<td class="left">Worked example</td>
+<td class="left">Illustrative numbers. It is not evidence</td>
+</tr>
+</tbody>
+</table></div></div></details><details class="sec" id="before-measuring" open><summary><h2>Before measuring</h2></summary><div class="prose"><ol>
+<li>Write the rule that chooses the data.</li>
+<li>Say what will be compared and which question each number answers.</li>
+<li>Freeze the program.</li>
+<li>Publish all this, then open the data once.</li>
+</ol>
+<p>The <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/corpus/PROTOCOL.md">blind test of BSL5</a> follows these four steps. The order of its files depends on the identifier of the commit that published the protocol, so nobody could know it beforehand.</p>
+<p>If the data shows a defect, the correction is welcome, but those files become development files. A new claim needs new files.</p></div></details><details class="sec" id="every-number-has-a-program" open><summary><h2>Every number has a program</h2></summary><div class="prose"><p>Each study with numbers has a <code>verify.py</code> that recalculates them. We run it again on other versions and other systems and publish <a href="reproductions.html">every reproduction</a>, including the ones that did not match.</p>
+<p>Versions of the libraries are fixed in the requirements files, with the SHA-256 of each package. An automatic check runs the programs, the tests and the links at every change.</p></div></details><details class="sec" id="what-is-new" open><summary><h2>What is new</h2></summary><div class="prose"><p>We look for an earlier source before writing. The study then says whether the result is known, elementary or a measurement of our own. Most are known. Not finding a source is not proof of novelty, so we claim no priority.</p></div></details><details class="sec" id="being-wrong" open><summary><h2>Being wrong</h2></summary><div class="prose"><ul>
+<li>A failed idea stays recorded, with the size of the failure.</li>
+<li>A published mistake is corrected in the text and listed in the <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/CHANGELOG.md">change log</a>.</li>
+<li>A comparison includes the strongest rival we can run. If we cannot run it, we quote its published number and say so.</li>
+<li>A result that depends on data nobody else can see is not published as evidence.</li>
+</ul></div></details><details class="sec" id="what-this-method-does-not-guarantee" open><summary><h2>What this method does not guarantee</h2></summary><div class="prose"><p>The studies have not been reviewed by outside experts. A program that repeats a number confirms the calculation, not the interpretation. A reproduction by the same team is weaker than one by a stranger, and yours is <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/CONTRIBUTING.md">welcome</a>.</p></div></details></div></div></article>
+</main>
+<footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
+</body>
+</html>

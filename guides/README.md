@@ -2,7 +2,7 @@
 
 # First experiment
 
-On Linux or WSL, use Python 3.12 or 3.13 with venv, NumPy and the system libzstd shared library. Debian and Ubuntu package the library as `libzstd1`. The audio comparison additionally uses the `flac` command. Use trusted local inputs only. These experimental decoders have not been security audited.
+On Linux or WSL, use Python 3.12, 3.13 or 3.14 with venv, NumPy and the system libzstd shared library. Debian and Ubuntu package the library as `libzstd1`. The audio comparison additionally uses the `flac` command. Use trusted local inputs only. These experimental decoders have not been security audited.
 
 Start at the repository root. The smoke test compresses a copy of the BSL3 report in a temporary directory. A successful `cmp` prints nothing. It checks exact restoration, not compression performance.
 
@@ -10,7 +10,7 @@ Start at the repository root. The smoke test compresses a copy of the BSL3 repor
 cd compression
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install --require-hashes -r requirements.txt
 python -m unittest -v
 work=$(mktemp -d)
 python bsl3.py encode BSL3_RESEARCH.md "$work/sample.bsl3"
