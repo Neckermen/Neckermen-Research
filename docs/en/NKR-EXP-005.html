@@ -1,18 +1,19 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-YuRQ4nuJ0uF0ixaggZuwo3yVDxI5myY9Vvw+RHwMG8k='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Which neighbour predicts best? | Neckermen Research Lab</title><meta name="description" content="With eight interleaved sensors, how far back should you look? Eight. It cut the size by 72.6%, while one position back made it worse.">
 <meta property="og:title" content="Which neighbour predicts best? | Neckermen Research Lab"><meta property="og:description" content="With eight interleaved sensors, how far back should you look? Eight. It cut the size by 72.6%, while one position back made it worse."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/docs/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/docs/pt/NKR-EXP-005.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/docs/en/NKR-EXP-005.html">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
-<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 <script src="../assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
-<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<nav aria-label="Main menu"><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
 <div class="tools"><a href="../pt/NKR-EXP-005.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
 <main id="main">
 <article><header class="top"><p class="crumb"><a href="index.html#archive">Archive</a> / Data compression / NKR-EXP-005</p><h1>Which neighbour predicts best?</h1><p class="ask">With eight interleaved sensors, how far back should you look?</p><p class="answer">Eight. It cut the size by 72.6%, while one position back made it worse.</p>
@@ -22,36 +23,36 @@
 <div class="table"><table>
 <thead>
 <tr>
-<th style="text-align: left;">Treatment</th>
-<th style="text-align: right;">Eight sensors</th>
-<th style="text-align: right;">One sensor</th>
-<th style="text-align: right;">Pure noise</th>
+<th class="left">Treatment</th>
+<th class="right">Eight sensors</th>
+<th class="right">One sensor</th>
+<th class="right">Pure noise</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">None</td>
-<td style="text-align: right;">57,230.5</td>
-<td style="text-align: right;">28,368</td>
-<td style="text-align: right;">65,564</td>
+<td class="left">None</td>
+<td class="right">57,230.5</td>
+<td class="right">28,368</td>
+<td class="right">65,564</td>
 </tr>
 <tr>
-<td style="text-align: left;">Difference, 1 back</td>
-<td style="text-align: right;">60,278</td>
-<td style="text-align: right;"><strong>15,660</strong></td>
-<td style="text-align: right;">65,564</td>
+<td class="left">Difference, 1 back</td>
+<td class="right">60,278</td>
+<td class="right"><strong>15,660</strong></td>
+<td class="right">65,564</td>
 </tr>
 <tr>
-<td style="text-align: left;">Difference, 8 back</td>
-<td style="text-align: right;"><strong>15,684</strong></td>
-<td style="text-align: right;">23,374.5</td>
-<td style="text-align: right;">65,564</td>
+<td class="left">Difference, 8 back</td>
+<td class="right"><strong>15,684</strong></td>
+<td class="right">23,374.5</td>
+<td class="right">65,564</td>
 </tr>
 <tr>
-<td style="text-align: left;">Separate sensors, then 1 back</td>
-<td style="text-align: right;"><strong>15,684</strong></td>
-<td style="text-align: right;">31,019</td>
-<td style="text-align: right;">65,564</td>
+<td class="left">Separate sensors, then 1 back</td>
+<td class="right"><strong>15,684</strong></td>
+<td class="right">31,019</td>
+<td class="right">65,564</td>
 </tr>
 </tbody>
 </table></div></div></details><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><p>Only multiples of eight help with eight sensors: 15,684 bytes at 8, 21,823 at 16 and 24,961 at 24. Every other distance up to 23 stayed between 59,982 and 60,712.</p>
@@ -61,7 +62,7 @@
 <li><a href="https://www.w3.org/TR/PNG-Filters.html">PNG specification. Filter algorithms</a></li>
 <li><a href="https://doi.org/10.1016/j.ascom.2015.07.002">Masui et al. (2015). A compression scheme for radio data in high performance computing</a></li>
 </ul></div></details><details class="sec" id="check" open><summary><h2>Run the check</h2></summary><div class="prose"><p>This program recomputes the numbers quoted here. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-005/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-005/results.json">saved results</a>.</p><pre><code>python studies/NKR-EXP-005/verify.py</code></pre></div></details></div></div>
-<nav class="near"><a class="prev" href="NKR-EXP-004.html"><span>Previous</span>A bad sample in the middle</a></nav></article>
+<nav class="near" aria-label="Other studies"><a class="prev" href="NKR-EXP-004.html"><span>Previous</span>A bad sample in the middle</a></nav></article>
 </main>
 <footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
 </body>

@@ -1,5 +1,11 @@
 [Neckermen Research](README.md) / **Archive history** · [Português](CHANGELOG.pt-BR.md)
 
+## 26 December 2026 · Site security and stability
+
+- Pages now carry a content policy: only this site's own scripts, styles, fonts and images load, and pages cannot send data elsewhere.
+- The page no longer jumps while the interactive parts load.
+- Menus and tables are clearly labelled for screen readers.
+
 ## 25 December 2026 · The archive becomes a laboratory
 
 - Every study now has an identifier, a stated kind of evidence and the same structure in both languages. See [studies/](studies/).

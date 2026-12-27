@@ -46,7 +46,7 @@
     }, { rootMargin: "-10% 0px -75% 0px" });
     $$(".sec").forEach(function (s) { see.observe(s); });
   }
-  toc.forEach(function (a) { a.addEventListener("click", function () { var d = document.getElementById(decodeURIComponent(a.hash.slice(1))); if (d) d.open = true; }); });
+  toc.forEach(function (a) { a.addEventListener("click", function () { var d = document.getElementById(a.getAttribute("href").slice(1)); if (d) d.open = true; }); });
 
   var slider = function (label, id, min, max, step, value) {
     return '<label class="row"><span>' + label + '</span><input type="range" id="' + id + '" min="' + min + '" max="' + max + '" step="' + step + '" value="' + value + '"><output></output></label>';

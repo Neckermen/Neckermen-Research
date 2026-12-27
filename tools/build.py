@@ -3,7 +3,7 @@
 Needs: pip install markdown
 A new study needs only its folder in studies/. Nothing here has to change unless it opens a new field.
 """
-import html, json, pathlib, re
+import base64, hashlib, html, json, pathlib, re
 import markdown
 import charts
 
@@ -49,14 +49,14 @@ NOVELTY = {
 MONTHS = {"en": "January February March April May June July August September October November December".split(),
           "pt": "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()}
 T = {
-    "en": dict(lang="en", visit="Open the interactive site", other="Português", tag="Independent research in mathematics and computing", lead="Each record says what was proved, what was measured, and where it stops holding.",
+    "en": dict(lang="en", visit="Open the interactive site", menu="Main menu", near="Other studies", other="Português", tag="Independent research in mathematics and computing", lead="Each record says what was proved, what was measured, and where it stops holding.",
         browse="Browse the archive", search="Search the archive", all="All", record="record", records="records", read="Read the full study", none="No record matches. Clear the search or choose another kind of evidence.",
         clear="Clear filters", how="How to read a record", hownote="Every record states how its result is supported. The code in the name repeats it: HYP for a hypothesis, PRP for a proposition, CEX for a counterexample, EXP for an experiment and NTE for a note.",
         novel="A separate line says what is new. Most of what is here is known mathematics, explained and checked again. When we looked for an earlier source and did not find one, the record says so and still claims no priority.",
         join="Take part", joinnote="A failed replication is as useful as a successful one.", disc="Ask or discuss", issue="Report an error", contrib="Propose a study", rep="Repeat a compression test", home="Archive", theme="Theme", skip="Skip to content",
         contents="In this study", recorded="Recorded on", src="Source on GitHub", check="Run the check", checknote="This program recomputes the numbers quoted here.", saved="saved results", prev="Previous", next="Next", cite="How to cite", foot="Maintained by Neckermen.",
         field_cap="Combine the magenta numbers by adding and multiplying, as often as you like. Blue squares can be reached. Empty ones never can.", field_hint="Press any square to add or remove a starting number.", why="Why multiplying does not help", status="Evidence"),
-    "pt": dict(lang="pt-BR", visit="Abrir o site interativo", other="English", tag="Pesquisa independente em matemática e computação", lead="Cada registro diz o que foi provado, o que foi medido e onde o resultado deixa de valer.",
+    "pt": dict(lang="pt-BR", visit="Abrir o site interativo", menu="Menu principal", near="Outros estudos", other="English", tag="Pesquisa independente em matemática e computação", lead="Cada registro diz o que foi provado, o que foi medido e onde o resultado deixa de valer.",
         browse="Explore o acervo", search="Buscar no acervo", all="Todos", record="registro", records="registros", read="Ler o estudo completo", none="Nenhum registro corresponde. Limpe a busca ou escolha outro tipo de evidência.",
         clear="Limpar filtros", how="Como ler um registro", hownote="Todo registro informa como seu resultado se sustenta. O código no nome repete a informação: HYP para hipótese, PRP para proposição, CEX para contraexemplo, EXP para experimento e NTE para nota.",
         novel="Uma linha separada diz o que há de novo. A maior parte do que está aqui é matemática conhecida, explicada e conferida de novo. Quando procuramos uma fonte anterior e não achamos, o registro diz isso e ainda assim não reivindica prioridade.",
@@ -66,6 +66,24 @@ T = {
 }
 WIDGETS = {"NKR-HYP-001": "dial", "NKR-PRP-002": "field", "NKR-PRP-004": "chain", "NKR-PRP-005": "euclid", "NKR-PRP-006": "machines", "NKR-CEX-001": "bound"}
 esc = html.escape
+THEME_JS = 'try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}'
+GATE_JS = 'location.replace(BASE((navigator.language||"").toLowerCase().indexOf("pt")===0?"pt":"en")+"/index.html"+location.hash)'
+
+
+def policy(inline):
+    """Content policy: only files of this site and this exact inline script may run. Nothing can be sent out."""
+    digest = base64.b64encode(hashlib.sha256(inline.encode()).digest()).decode()
+    return (f'<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'self\' \'sha256-{digest}\'; style-src \'self\'; '
+            f'img-src \'self\'; font-src \'self\'; base-uri \'none\'; form-action \'none\'">\n<meta name="referrer" content="strict-origin-when-cross-origin">')
+
+
+def board(l, n, seeds):
+    """The number board as static HTML, so the page does not jump when the script starts."""
+    ok = charts.reach(set(seeds), n)
+    last = max(k for k in range(1, n + 1) if not ok[k])
+    cells = "".join(f'<button type="button" class="{"s" if k in seeds else "r" if ok[k] else ""}">{k}</button>' for k in range(1, n + 1))
+    text = {"en": f"The last gap is {last}. Everything after it can be reached.", "pt": f"A última lacuna é {last}. Depois dela, tudo pode ser alcançado."}[l]
+    return f'<div data-widget="field" data-n="{n}" data-seeds="{" ".join(map(str, seeds))}"><div class="cells">{cells}</div><p class="sum" aria-live="polite">{text}</p></div>'
 
 
 def write(path, content):
@@ -171,6 +189,7 @@ def to_html(md, l):
             return f"[{text}]({REPO}/blob/main/{url[6:]})"
         return m.group(0)
     h = markdown.markdown(re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, md), extensions=["tables", "sane_lists"])
+    h = re.sub(r' style="text-align: (\w+);"', r' class="\1"', h)
     return h.replace("<table>", '<div class="table"><table>').replace("</table>", "</table></div>")
 
 
@@ -180,18 +199,18 @@ def page(l, name, title, desc, body, depth=1):
     return f"""<!doctype html>
 <html lang="{t['lang']}">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">{policy(THEME_JS)}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="{SITE}/assets/share-{l}.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="{T[o]['lang']}" href="{SITE}/{o}/{name}"><link rel="canonical" href="{SITE}/{l}/{name}">
 <link rel="icon" href="{up}assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}assets/site.css">
-<script>try{{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
+<script>{THEME_JS}</script>
 <script src="{up}assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">{t['skip']}</a>
 <header class="bar"><a class="brand" href="index.html">{LOGO}<span>Neckermen Research Lab</span></a>
-<nav><a href="index.html#archive">{t['home']}</a><a href="index.html#how">{t['how']}</a><a href="{REPO}">GitHub</a></nav>
+<nav aria-label="{t['menu']}"><a href="index.html#archive">{t['home']}</a><a href="index.html#how">{t['how']}</a><a href="{REPO}">GitHub</a></nav>
 <div class="tools"><a href="../{o}/{name}" lang="{T[o]['lang']}" hreflang="{T[o]['lang']}">{t['other']}</a><button type="button" id="theme">{t['theme']}</button></div></header>
 <main id="main">
 {body}
@@ -229,7 +248,7 @@ def site(studies, figs):
         chips = f'<button type="button" class="chip" data-kind="" aria-pressed="true">{t["all"]}</button>' + "".join(f'<button type="button" class="chip" data-kind="{e}" aria-pressed="false">{mark(e)}{EVIDENCE[e][0][l]}</button>' for e in used)
         defs = "".join(f"<div><dt>{mark(e)}{EVIDENCE[e][0][l]}</dt><dd>{EVIDENCE[e][1][l]}</dd></div>" for e in EVIDENCE)
         body = f"""<section class="hero"><div class="say"><h1>{t['tag']}</h1><p>{t['lead']}</p><a class="button" href="#archive">{t['browse']}</a></div>
-<figure class="play"><div data-widget="field" data-n="96" data-seeds="11 15 24"></div><figcaption>{t['field_cap']} <span class="hint">{t['field_hint']}</span> <a href="NKR-PRP-002.html">{t['why']}</a></figcaption></figure></section>
+<figure class="play">{board(l, 96, (11, 15, 24))}<figcaption>{t['field_cap']} <span class="hint">{t['field_hint']}</span> <a href="NKR-PRP-002.html">{t['why']}</a></figcaption></figure></section>
 <section id="archive"><h2>{t['browse']}</h2><div class="filters"><label class="find"><span>{t['search']}</span><input type="search" id="q" autocomplete="off"></label><div class="chips" role="group" aria-label="{t['status']}">{chips}</div></div>
 <div class="tree">{"".join(tree)}</div><p class="empty" hidden>{t['none']} <button type="button" id="clear">{t['clear']}</button></p></section>
 <section id="how"><h2>{t['how']}</h2><p class="wide">{t['hownote']}</p><dl class="kinds">{defs}</dl><p class="wide">{t['novel']}</p></section>
@@ -241,7 +260,7 @@ def site(studies, figs):
             w, key = WIDGETS.get(s["id"]), s["id"][4:]
             show = ""
             if w == "field":
-                show = f'<figure class="play"><div data-widget="field" data-n="96"></div><figcaption>{t["field_cap"]} <span class="hint">{t["field_hint"]}</span></figcaption></figure>'
+                show = f'<figure class="play">{board(l, 96, (6, 10, 15))}<figcaption>{t["field_cap"]} <span class="hint">{t["field_hint"]}</span></figcaption></figure>'
             else:
                 if w:
                     show = f'<div class="play" data-widget="{w}"></div>'
@@ -259,15 +278,16 @@ def site(studies, figs):
             body = f"""<article><header class="top"><p class="crumb"><a href="index.html#archive">{t['home']}</a> / {fname} / {s['id']}</p><h1>{esc(s['title'][l])}</h1><p class="ask">{esc(s['question'][l])}</p><p class="answer">{esc(s['answer'][l])}</p>
 <p class="state">{mark(s['evidence'])}<strong>{EVIDENCE[s['evidence']][0][l]}.</strong> {NOVELTY[s['novelty']][l]}. {t['recorded']} {date(s['date'], l)}. <a href="{REPO}/blob/main/studies/{s['id']}/{FILE[l]}">{t['src']}</a></p></header>
 <div class="cols"><nav class="toc" aria-label="{t['contents']}"><p>{t['contents']}</p><ol>{toc}</ol></nav><div class="text">{secs}</div></div>
-<nav class="near">{near}</nav></article>"""
+<nav class="near" aria-label="{t['near']}">{near}</nav></article>"""
             write(DOCS / l / f"{s['id']}.html", page(l, f"{s['id']}.html", f"{s['title'][l]} | Neckermen Research Lab", s["question"][l] + " " + s["answer"][l], body))
-    write(DOCS / "index.html", f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Neckermen Research Lab</title>
-<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/site.css"><script>location.replace(((navigator.language||"").toLowerCase().indexOf("pt")===0?"pt":"en")+"/index.html"+location.hash)</script></head>
-<body><main class="gate"><h1>Neckermen Research Lab</h1><p><a href="pt/index.html" lang="pt-BR">Português</a></p><p><a href="en/index.html">English</a></p></main></body></html>""")
+    for where, up in ((DOCS, ""), (ROOT, "docs/")):
+        js = GATE_JS.replace("BASE", f'"{up}"+')
+        write(where / "index.html", f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">{policy(js)}<meta name="viewport" content="width=device-width,initial-scale=1"><title>Neckermen Research Lab</title>
+<link rel="icon" href="{up}assets/icon.svg"><link rel="stylesheet" href="{up}assets/site.css"><script>{js}</script></head>
+<body><main class="gate"><h1>Neckermen Research Lab</h1><p><a href="{up}pt/index.html" lang="pt-BR">Português</a></p><p><a href="{up}en/index.html">English</a></p></main></body></html>""")
     write(DOCS / ".nojekyll", "")
     write(ROOT / ".nojekyll", "")
-    write(ROOT / "index.html", (DOCS / "index.html").read_text(encoding="utf-8").replace('href="', 'href="docs/').replace('location.replace((', 'location.replace("docs/"+('))
     write(DOCS / "catalogue.json", json.dumps([{k: s[k] for k in ("id", "field", "subfield", "evidence", "novelty", "date", "title", "question", "answer")} for s in studies], ensure_ascii=False, indent=1))
     tones = charts.THEMES
     css = lambda th: "".join(f"--{k}:{v};" for k, v in tones[th].items())

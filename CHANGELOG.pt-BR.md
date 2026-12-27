@@ -1,5 +1,11 @@
 [Início](README.pt-BR.md) · [English](CHANGELOG.md)
 
+## 26 de dezembro de 2026 · Segurança e estabilidade do site
+
+- As páginas agora têm uma política de conteúdo: só carregam programas, estilos, fontes e imagens do próprio site, e não conseguem enviar dados para fora.
+- A página não pula mais enquanto as partes interativas carregam.
+- Menus e tabelas têm nomes claros para leitores de tela.
+
 ## 25 de dezembro de 2026 · O acervo vira laboratório
 
 - Todo estudo agora tem um identificador, um tipo de evidência declarado e a mesma estrutura nos dois idiomas. Veja [studies/](studies/).

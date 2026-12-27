@@ -34,7 +34,7 @@ A fair test fixes tasks, measures and budgets in advance. It separates developme
 **Zero information each, everything together.** Let X and Y be independent fair bits and Z = X XOR Y. Knowing X alone leaves Z a fair bit, and the same holds for Y, so I(X; Z) = I(Y; Z) = 0. Knowing both determines Z, so I((X, Y); Z) = 1 bit. ∎
 
 ## Results
-| | Usefulness |
+| Move | Usefulness |
 |:--|--:|
 | One step forward | −1/4 |
 | One step back | −1/4 |

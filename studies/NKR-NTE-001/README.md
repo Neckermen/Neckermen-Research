@@ -20,7 +20,7 @@ A person or a program is allowed to skip. How should its results be compared wit
 Report two rates. **Accuracy** is right answers divided by attempted ones. **Coverage** is attempted questions divided by all of them.
 
 ## Results
-| | Attempted | Right | Wrong | Accuracy | Coverage |
+| Strategy | Attempted | Right | Wrong | Accuracy | Coverage |
 |:--|--:|--:|--:|--:|--:|
 | Cautious | 10 | 10 | 0 | 100% | 10% |
 | Bold | 80 | 72 | 8 | 90% | 80% |

@@ -1,18 +1,19 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-YuRQ4nuJ0uF0ixaggZuwo3yVDxI5myY9Vvw+RHwMG8k='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The shortest way to a power | Neckermen Research Lab</title><meta name="description" content="How far is the usual method from the fewest multiplications? At most four steps up to exponent 256, and none for 121 of them.">
 <meta property="og:title" content="The shortest way to a power | Neckermen Research Lab"><meta property="og:description" content="How far is the usual method from the fewest multiplications? At most four steps up to exponent 256, and none for 121 of them."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/docs/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/docs/pt/NKR-EXP-006.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/docs/en/NKR-EXP-006.html">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
-<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 <script src="../assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
-<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<nav aria-label="Main menu"><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
 <div class="tools"><a href="../pt/NKR-EXP-006.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
 <main id="main">
 <article><header class="top"><p class="crumb"><a href="index.html#archive">Archive</a> / Mathematics / NKR-EXP-006</p><h1>The shortest way to a power</h1><p class="ask">How far is the usual method from the fewest multiplications?</p><p class="answer">At most four steps up to exponent 256, and none for 121 of them.</p>
@@ -22,26 +23,26 @@
 <div class="table"><table>
 <thead>
 <tr>
-<th style="text-align: right;">Extra steps of the binary method</th>
-<th style="text-align: right;">Exponents from 1 to 256</th>
+<th class="right">Extra steps of the binary method</th>
+<th class="right">Exponents from 1 to 256</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">121</td>
+<td class="right">0</td>
+<td class="right">121</td>
 </tr>
 <tr>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">100</td>
+<td class="right">1</td>
+<td class="right">100</td>
 </tr>
 <tr>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">34</td>
+<td class="right">2</td>
+<td class="right">34</td>
 </tr>
 <tr>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">1</td>
+<td class="right">4</td>
+<td class="right">1</td>
 </tr>
 </tbody>
 </table></div></div></details><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><p>On average the binary method uses 9.04 steps and the shortest chain 8.37. The first exponent where it wastes a step is 15. The worst up to 256 is 255, with 14 steps against 10.</p>
@@ -52,7 +53,7 @@
 <li><a href="https://doi.org/10.1137/0210047">Downey, Leong and Sethi (1981). Computing sequences with addition chains</a></li>
 <li><a href="https://wwwhomes.uni-bielefeld.de/achim/addition_chain.html">Flammenkamp. Shortest addition chains</a></li>
 </ul></div></details><details class="sec" id="check" open><summary><h2>Run the check</h2></summary><div class="prose"><p>This program recomputes the numbers quoted here. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-006/verify.py">verify.py</a>, <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/studies/NKR-EXP-006/results.json">saved results</a>.</p><pre><code>python studies/NKR-EXP-006/verify.py</code></pre></div></details></div></div>
-<nav class="near"><a class="prev" href="NKR-PRP-001.html"><span>Previous</span>What testing in pairs cannot see</a><a class="next" href="NKR-HYP-001.html"><span>Next</span>Two wrong moves, one right answer</a></nav></article>
+<nav class="near" aria-label="Other studies"><a class="prev" href="NKR-PRP-001.html"><span>Previous</span>What testing in pairs cannot see</a><a class="next" href="NKR-HYP-001.html"><span>Next</span>Two wrong moves, one right answer</a></nav></article>
 </main>
 <footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
 </body>

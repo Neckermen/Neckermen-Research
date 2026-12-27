@@ -1,18 +1,19 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-YuRQ4nuJ0uF0ixaggZuwo3yVDxI5myY9Vvw+RHwMG8k='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BSL2: one file, 24 disguises | Neckermen Research Lab</title><meta name="description" content="Can rearranging bytes help a general compressor? Yes against Zstandard, by 11.85%. No against XZ or, for audio, FLAC.">
 <meta property="og:title" content="BSL2: one file, 24 disguises | Neckermen Research Lab"><meta property="og:description" content="Can rearranging bytes help a general compressor? Yes against Zstandard, by 11.85%. No against XZ or, for audio, FLAC."><meta property="og:image" content="https://neckermen.github.io/Neckermen-Research/docs/assets/share-en.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="pt-BR" href="https://neckermen.github.io/Neckermen-Research/docs/pt/NKR-EXP-001.html"><link rel="canonical" href="https://neckermen.github.io/Neckermen-Research/docs/en/NKR-EXP-001.html">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css">
-<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 <script src="../assets/site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 31 31" aria-hidden="true"><rect x="0.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="0.75" width="7.5" height="7.5" class="g"/><rect x="22.75" y="0.75" width="7.5" height="7.5" class="s"/><rect x="0.75" y="11.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="11.75" width="7.5" height="7.5" class="s"/><rect x="22.75" y="11.75" width="7.5" height="7.5" class="r"/><rect x="0.75" y="22.75" width="7.5" height="7.5" class="g"/><rect x="11.75" y="22.75" width="7.5" height="7.5" class="r"/><rect x="22.75" y="22.75" width="7.5" height="7.5" class="r"/></svg><span>Neckermen Research Lab</span></a>
-<nav><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
+<nav aria-label="Main menu"><a href="index.html#archive">Archive</a><a href="index.html#how">How to read a record</a><a href="https://github.com/Neckermen/Neckermen-Research">GitHub</a></nav>
 <div class="tools"><a href="../pt/NKR-EXP-001.html" lang="pt-BR" hreflang="pt-BR">Português</a><button type="button" id="theme">Theme</button></div></header>
 <main id="main">
 <article><header class="top"><p class="crumb"><a href="index.html#archive">Archive</a> / Data compression / NKR-EXP-001</p><h1>BSL2: one file, 24 disguises</h1><p class="ask">Can rearranging bytes help a general compressor?</p><p class="answer">Yes against Zstandard, by 11.85%. No against XZ or, for audio, FLAC.</p>
@@ -21,30 +22,30 @@
 <div class="table"><table>
 <thead>
 <tr>
-<th style="text-align: left;">Method</th>
-<th style="text-align: right;">Bytes</th>
+<th class="left">Method</th>
+<th class="right">Bytes</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">XZ, preset 6</td>
-<td style="text-align: right;">4,338,632</td>
+<td class="left">XZ, preset 6</td>
+<td class="right">4,338,632</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>BSL2</strong></td>
-<td style="text-align: right;"><strong>4,983,832</strong></td>
+<td class="left"><strong>BSL2</strong></td>
+<td class="right"><strong>4,983,832</strong></td>
 </tr>
 <tr>
-<td style="text-align: left;">Zstandard, level 9</td>
-<td style="text-align: right;">5,278,203</td>
+<td class="left">Zstandard, level 9</td>
+<td class="right">5,278,203</td>
 </tr>
 <tr>
-<td style="text-align: left;">Zstandard, level 3</td>
-<td style="text-align: right;">5,654,046</td>
+<td class="left">Zstandard, level 3</td>
+<td class="right">5,654,046</td>
 </tr>
 <tr>
-<td style="text-align: left;">Zstandard, level 3, same blocks</td>
-<td style="text-align: right;">5,896,140</td>
+<td class="left">Zstandard, level 3, same blocks</td>
+<td class="right">5,896,140</td>
 </tr>
 </tbody>
 </table></div></div></details><details class="sec" id="results" open><summary><h2>Results</h2></summary><div class="prose"><p>The gain came mostly from two audio recordings, where taking differences between neighbouring samples works well. On a CSV, a Python source file and a PDF, no transform helped and BSL2 stored exactly what the block baseline stored.</p></div></details><details class="sec" id="limits" open><summary><h2>Limits</h2></summary><div class="prose"><p>The eight files are a small and convenient sample. FLAC produced 645,287 and 87,348 bytes on the two recordings, against 920,279 and 163,630 for BSL2. Timings were single observations. The decoder is a research prototype for trusted files.</p></div></details><details class="sec" id="open-questions" open><summary><h2>Open questions</h2></summary><div class="prose"><ul>
@@ -54,7 +55,7 @@
 <li><a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/results.json">Measurements</a> and <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/compression/bsl_v2.py">code</a></li>
 <li><a href="https://doi.org/10.1016/j.ascom.2015.07.002">Masui et al. (2015). A compression scheme for radio data in high performance computing</a></li>
 </ul></div></details></div></div>
-<nav class="near"><a class="prev" href="NKR-NTE-002.html"><span>Previous</span>Missing is not zero</a><a class="next" href="NKR-EXP-002.html"><span>Next</span>BSA: storing only the surprise</a></nav></article>
+<nav class="near" aria-label="Other studies"><a class="prev" href="NKR-NTE-002.html"><span>Previous</span>Missing is not zero</a><a class="next" href="NKR-EXP-002.html"><span>Next</span>BSA: storing only the surprise</a></nav></article>
 </main>
 <footer><p>Maintained by Neckermen. <a href="https://github.com/Neckermen/Neckermen-Research/blob/main/AUTHORS.md">How to cite</a></p></footer>
 </body>

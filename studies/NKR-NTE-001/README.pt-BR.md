@@ -20,7 +20,7 @@ Uma pessoa ou um programa pode deixar perguntas em branco. Como comparar seus re
 Informe duas taxas. **Acerto** é o número de respostas certas dividido pelo de tentativas. **Cobertura** é o número de tentativas dividido pelo total de perguntas.
 
 ## Resultados
-| | Tentativas | Certas | Erradas | Acerto | Cobertura |
+| Estratégia | Tentativas | Certas | Erradas | Acerto | Cobertura |
 |:--|--:|--:|--:|--:|--:|
 | Cautelosa | 10 | 10 | 0 | 100% | 10% |
 | Ousada | 80 | 72 | 8 | 90% | 80% |

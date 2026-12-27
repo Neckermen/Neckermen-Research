@@ -34,7 +34,7 @@ Um teste justo fixa tarefas, medidas e orçamentos antes de começar. Ele separa
 **Nenhuma informação em cada um, toda a informação nos dois.** Sejam X e Y bits justos e independentes e Z = X XOR Y. Conhecer só X deixa Z como um bit justo, e o mesmo vale para Y, então I(X; Z) = I(Y; Z) = 0. Conhecer os dois determina Z, logo I((X, Y); Z) = 1 bit. ∎
 
 ## Resultados
-| | Utilidade |
+| Movimento | Utilidade |
 |:--|--:|
 | Um passo à frente | −1/4 |
 | Um passo atrás | −1/4 |
